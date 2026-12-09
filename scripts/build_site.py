@@ -5,7 +5,7 @@ import json
 ROOT=Path(__file__).resolve().parents[1]
 LOCALES=('en','zh-Hant','zh-Hans','ja','ko','de','fr','es','hi')
 CV='https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link'
-BASE='https://ashut90.github.io/ashutoshtiwari.github.io/'
+BASE='https://ashut90.github.io/ashutosh-tiwari/'
 UI=json.loads((ROOT/'content/ui.json').read_text())
 SKILLS=json.loads((ROOT/'content/skills.json').read_text())
 PROJECTS=json.loads((ROOT/'content/projects.json').read_text())
@@ -128,5 +128,5 @@ for lang in LOCALES:
     for page in PAGES:(dest/(page+'.html')).write_text(build(lang,page))
 urls=[BASE+('' if l=='en' else 'locales/'+l+'/')+p+'.html' for l in LOCALES for p in PAGES if p!='admin']
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>\n')
-(ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /ashutoshtiwari.github.io/admin.html\nSitemap: '+BASE+'sitemap.xml\n')
+(ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /ashutosh-tiwari/admin.html\nSitemap: '+BASE+'sitemap.xml\n')
 print(f'Built {len(PAGES)*len(LOCALES)} static pages; {len(SKILLS)} skills; {len(PROJECTS)} project studies; all locale fields validated')
