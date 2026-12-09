@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プロジェクト · Ashutosh Tiwari</title>
+<meta name="description" content="組み込みソフトウェアエンジニア — Embedded Linux | Firmware | BSP | Device Drivers | システム検証 | 自動化">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/projects.html">
+<meta property="og:title" content="プロジェクト · Ashutosh Tiwari">
+<meta property="og:description" content="Embedded Linux | Firmware | BSP | Device Drivers | システム検証 | 自動化">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "組み込みソフトウェアエンジニア", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/projects.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/projects.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/projects.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/projects.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/projects.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/projects.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/projects.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/projects.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/v2.css">
+</head>
+<body data-page="projects" data-root="../../">
+<a class="skip-link" href="#main">本文へ移動</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>組み込みソフトウェアエンジニア</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">言語</label>
+<select id="language">
+<option value="en">English</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja" selected>日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="hi">हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="アニメーションを停止" data-off="アニメーションを再開">アニメーションを停止</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">CVを見る</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">メニュー</button>
+<nav id="primary-nav" aria-label="専門分野を見る">
+<a href="index.html">ホーム</a>
+<a href="about.html">プロフィール</a>
+<a href="skills.html">技術スキル</a>
+<a href="about.html#experience">職務経歴</a>
+<a href="projects.html" aria-current="page">プロジェクト</a>
+<a href="resume.html">経歴書</a>
+<a href="contact.html">お問い合わせ</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">$ projects</p>
+<h1>プロジェクト</h1>
+</header>
+<p class="lead">主なエンジニアリング実績</p>
+<div class="project-index">
+<a href="#eaedk">EAEDK</a>
+<a href="#bsp">Embedded Linux BSPとボード立ち上げ</a>
+<a href="#wifi">USB Wi-Fiドライバ統合</a>
+<a href="#audio">Linux音声とストリーミング</a>
+<a href="#pdf-tutor">PDF Tutor</a>
+<a href="#yt-dubber">YouTube Dubber</a>
+<a href="#mongo-pkg">MongoDB Connector</a>
+</div>
+<label class="project-filter">カテゴリ<select id="project-category">
+<option value="all">すべてのカテゴリ</option>
+<option value="embedded">組み込みシステム</option>
+<option value="software">ソフトウェアと開発ツール</option>
+</select>
+</label>
+<div class="case-studies">
+<article class="case-study" data-category="software" id="eaedk">
+<p class="eyebrow">Python · FastAPI · SQLite · Ollama</p>
+<h2>EAEDK</h2>
+<h3>取り組んだ課題</h3>
+<p>生成されたハードウェアの説明に頼らず、ファームウェア検証を支援。</p>
+<details>
+<summary>技術詳細</summary>
+<h3>私の貢献</h3>
+<p>ローカルの検証・リスクエンジンを中心に、FastAPIとSQLiteを使用。Ollamaによる説明は検証処理と分離し、ボード設定、ログ解析、ビルドファイル出力を扱います。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#web">Flask / FastAPI</a>
+<a class="skill-tag-pill" href="skills.html#sqlite">SQLite</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+<a class="skill-tag-pill" href="skills.html#evaluation">AI Model Evaluation</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/eaedk" target="_blank" rel="noopener">ソースリポジトリ</a>
+<button type="button" class="repo-load" data-repo="eaedk" data-loading="読み込み中…" data-error="リポジトリ情報を取得できません。ソースへのリンクをご利用ください。" data-updated="最新の公開更新">公開GitHub情報を取得</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="bsp">
+<p class="eyebrow">Yocto 5.0 · ADSP-SC598 · Linux · JTAG</p>
+<h2>Embedded Linux BSPとボード立ち上げ</h2>
+<h3>取り組んだ課題</h3>
+<p>ボードとLinuxスタックを統合し、デバッグ可能な環境を構築。</p>
+<details>
+<summary>技術詳細</summary>
+<h3>私の貢献</h3>
+<p>ADSP-SC598のYocto BSPとレシピレイヤー、ボード立ち上げ、ドライバ統合に取り組みました。ボード設定、起動ログ、ハードウェアデバッグを組み合わせています。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#kernel">Linux Kernel</a>
+<a class="skill-tag-pill" href="skills.html#devicetree">Device Tree</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="wifi">
+<p class="eyebrow">BCM4373 · brcmfmac · USB · Yocto</p>
+<h2>USB Wi-Fiドライバ統合</h2>
+<h3>取り組んだ課題</h3>
+<p>BCM4373 USB Wi-Fiを組み込みLinux音声プラットフォームへ統合。</p>
+<details>
+<summary>技術詳細</summary>
+<h3>私の貢献</h3>
+<p>ADSP-SC598でbrcmfmac移植とYocto統合を担当。USB認識、ファームウェア読み込み、ネットワーク接続を段階別に調査します。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#wifi">brcmfmac / Wi-Fi</a>
+<a class="skill-tag-pill" href="skills.html#drivers">Device Drivers</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="audio">
+<p class="eyebrow">ALSA · SHARC · AirPlay · ADSP-SC598</p>
+<h2>Linux音声とストリーミング</h2>
+<h3>取り組んだ課題</h3>
+<p>Linux、DSP、ネットワーク間の音声経路を統合・調査。</p>
+<details>
+<summary>技術詳細</summary>
+<h3>私の貢献</h3>
+<p>SHARC-ALSAとAirPlayストリームのデバッグ経験を記載。PCM経路、バッファ境界、クロックを調査対象とします。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#audio">ALSA / ASoC</a>
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#dma">DMA / Interrupts</a>
+</div>
+</article>
+<article class="case-study" data-category="software" id="pdf-tutor">
+<p class="eyebrow">Python · Tkinter · Ollama · PDF</p>
+<h2>PDF Tutor</h2>
+<h3>取り組んだ課題</h3>
+<p>技術PDFを複数の学習・復習形式に変換。</p>
+<details>
+<summary>技術詳細</summary>
+<h3>私の貢献</h3>
+<p>Python/Tkinterのデスクトップツール。章を視覚・音声・読み書き・実践形式に整理し、OllamaとAnki/Markdown出力を利用します。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#pdf">PyMuPDF</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/pdf-tutor" target="_blank" rel="noopener">ソースリポジトリ</a>
+<button type="button" class="repo-load" data-repo="pdf-tutor" data-loading="読み込み中…" data-error="リポジトリ情報を取得できません。ソースへのリンクをご利用ください。" data-updated="最新の公開更新">公開GitHub情報を取得</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="software" id="yt-dubber">
+<p class="eyebrow">Python · Electron · Whisper · edge-TTS · mpv</p>
+<h2>YouTube Dubber</h2>
+<h3>取り組んだ課題</h3>
+<p>動画の音声を翻訳・合成し、再生と同期。</p>
+<details>
+<summary>技術詳細</summary>
+<h3>私の貢献</h3>
+<p>字幕取得または文字起こし、区間翻訳、音声合成、mpv再生のパイプライン。区間キャッシュで再処理を削減します。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/youtube-dubber" target="_blank" rel="noopener">ソースリポジトリ</a>
+<button type="button" class="repo-load" data-repo="youtube-dubber" data-loading="読み込み中…" data-error="リポジトリ情報を取得できません。ソースへのリンクをご利用ください。" data-updated="最新の公開更新">公開GitHub情報を取得</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="software" id="mongo-pkg">
+<p class="eyebrow">Python · MongoDB Atlas · pytest · tox</p>
+<h2>MongoDB Connector</h2>
+<h3>取り組んだ課題</h3>
+<p>MongoDB CRUD操作を再利用・テストしやすく整理。</p>
+<details>
+<summary>技術詳細</summary>
+<h3>私の貢献</h3>
+<p>mymongoo-automateはPythonで挿入・検索・更新・削除を提供。pyproject.tomlによるパッケージ化とtox、pytest/unittestを使用します。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#ci">Jenkins / CI/CD</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/mongodb_connectorpkg" target="_blank" rel="noopener">ソースリポジトリ</a>
+<button type="button" class="repo-load" data-repo="mongodb_connectorpkg" data-loading="読み込み中…" data-error="リポジトリ情報を取得できません。ソースへのリンクをご利用ください。" data-updated="最新の公開更新">公開GitHub情報を取得</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+</div>
+<p class="muted">公開リポジトリ情報は要求時のみ取得します。アカウントやトークンは不要です。</p>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">Ashutoshにメッセージ</button>
+<section id="chat-panel" class="chat-panel" aria-label="Ashutoshにメッセージ" hidden data-ready="メッセージを送信できます。返信はここに表示されます。返信時間は状況によります。" data-error="接続できません。下書きは保持されています。再試行するかメールをご利用ください。" data-sending="送信中…" data-sent="AshutoshのTelegramに届きました。">
+<div class="chat-heading">
+<h2>Ashutoshにメッセージ</h2>
+<button type="button" id="chat-close" aria-label="閉じる">×</button>
+</div>
+<p id="chat-status" role="status">ライブメッセージは利用できません。メールをご利用ください。</p>
+<p>
+<a href="mailto:ash945512@gmail.com">メールを作成</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">お名前</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">メールアドレス（任意）</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">メッセージ</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">お名前とメッセージは Telegram を通じて Ashutosh に共有されます。メールアドレスは任意です。サイト上のコピーは7日後に期限切れとなり、Telegram のコピーには別の保存方針が適用されます。機密情報は送信しないでください。</p>
+<button type="submit" id="chat-send">メッセージを送信</button>
+<button type="button" id="chat-delete">会話を削除</button>
+</form>
+<button type="button" id="chat-retry" hidden>接続を再試行</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>ハードウェアを基盤に、ソフトウェアで検証。</span>
+<a href="contact.html">お問い合わせ</a>
+</footer>
+<script src="../../js/matrix.js">
+</script>
+<script src="../../js/site.js">
+</script>
+<script src="../../js/chat-config.js">
+</script>
+<script src="../../js/chat.js">
+</script>
+<script src="../../js/projects.js">
+</script>
+</body>
+</html>

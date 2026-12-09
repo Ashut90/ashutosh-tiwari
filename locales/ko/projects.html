@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>프로젝트 · Ashutosh Tiwari</title>
+<meta name="description" content="임베디드 소프트웨어 엔지니어 — Embedded Linux | Firmware | BSP | Device Drivers | 시스템 검증 | 자동화">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/projects.html">
+<meta property="og:title" content="프로젝트 · Ashutosh Tiwari">
+<meta property="og:description" content="Embedded Linux | Firmware | BSP | Device Drivers | 시스템 검증 | 자동화">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "임베디드 소프트웨어 엔지니어", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/projects.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/projects.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/projects.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/projects.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/projects.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/projects.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/projects.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/projects.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/v2.css">
+</head>
+<body data-page="projects" data-root="../../">
+<a class="skip-link" href="#main">본문으로 이동</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>임베디드 소프트웨어 엔지니어</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">언어</label>
+<select id="language">
+<option value="en">English</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja">日本語</option>
+<option value="ko" selected>한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="hi">हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="애니메이션 정지" data-off="애니메이션 재개">애니메이션 정지</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">CV 보기</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">메뉴</button>
+<nav id="primary-nav" aria-label="전문 분야 보기">
+<a href="index.html">홈</a>
+<a href="about.html">소개</a>
+<a href="skills.html">기술 역량</a>
+<a href="about.html#experience">경력</a>
+<a href="projects.html" aria-current="page">프로젝트</a>
+<a href="resume.html">이력서</a>
+<a href="contact.html">연락처</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">$ projects</p>
+<h1>프로젝트</h1>
+</header>
+<p class="lead">주요 엔지니어링 작업</p>
+<div class="project-index">
+<a href="#eaedk">EAEDK</a>
+<a href="#bsp">Embedded Linux BSP 및 보드 브링업</a>
+<a href="#wifi">USB Wi-Fi 드라이버 통합</a>
+<a href="#audio">Linux 오디오 및 스트리밍</a>
+<a href="#pdf-tutor">PDF Tutor</a>
+<a href="#yt-dubber">YouTube Dubber</a>
+<a href="#mongo-pkg">MongoDB Connector</a>
+</div>
+<label class="project-filter">범주<select id="project-category">
+<option value="all">모든 범주</option>
+<option value="embedded">임베디드 시스템</option>
+<option value="software">소프트웨어 및 개발 도구</option>
+</select>
+</label>
+<div class="case-studies">
+<article class="case-study" data-category="software" id="eaedk">
+<p class="eyebrow">Python · FastAPI · SQLite · Ollama</p>
+<h2>EAEDK</h2>
+<h3>해결 과제</h3>
+<p>생성된 하드웨어 설명에 의존하지 않고 펌웨어 검증을 지원.</p>
+<details>
+<summary>기술 상세</summary>
+<h3>나의 기여</h3>
+<p>로컬 검증·위험 엔진에 FastAPI와 SQLite를 사용합니다. Ollama 설명은 검증과 분리하며 보드 프로필, 로그 분석 및 빌드 파일 출력을 다룹니다.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#web">Flask / FastAPI</a>
+<a class="skill-tag-pill" href="skills.html#sqlite">SQLite</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+<a class="skill-tag-pill" href="skills.html#evaluation">AI Model Evaluation</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/eaedk" target="_blank" rel="noopener">소스 저장소</a>
+<button type="button" class="repo-load" data-repo="eaedk" data-loading="불러오는 중…" data-error="저장소 정보를 가져올 수 없습니다. 소스 링크를 이용하세요." data-updated="최근 공개 업데이트">공개 GitHub 정보 불러오기</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="bsp">
+<p class="eyebrow">Yocto 5.0 · ADSP-SC598 · Linux · JTAG</p>
+<h2>Embedded Linux BSP 및 보드 브링업</h2>
+<h3>해결 과제</h3>
+<p>보드와 Linux 스택을 통합해 디버깅 가능한 환경 구성.</p>
+<details>
+<summary>기술 상세</summary>
+<h3>나의 기여</h3>
+<p>ADSP-SC598의 Yocto BSP와 레시피 레이어, 보드 브링업 및 드라이버 통합을 수행했습니다. 보드 설정, 부팅 로그 및 하드웨어 디버깅을 활용했습니다.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#kernel">Linux Kernel</a>
+<a class="skill-tag-pill" href="skills.html#devicetree">Device Tree</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="wifi">
+<p class="eyebrow">BCM4373 · brcmfmac · USB · Yocto</p>
+<h2>USB Wi-Fi 드라이버 통합</h2>
+<h3>해결 과제</h3>
+<p>BCM4373 USB Wi-Fi를 임베디드 Linux 오디오 플랫폼에 통합.</p>
+<details>
+<summary>기술 상세</summary>
+<h3>나의 기여</h3>
+<p>ADSP-SC598에서 brcmfmac 포팅과 Yocto 통합을 수행했습니다. USB 인식, 펌웨어 로딩 및 네트워크 연결을 단계별로 조사합니다.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#wifi">brcmfmac / Wi-Fi</a>
+<a class="skill-tag-pill" href="skills.html#drivers">Device Drivers</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="audio">
+<p class="eyebrow">ALSA · SHARC · AirPlay · ADSP-SC598</p>
+<h2>Linux 오디오 및 스트리밍</h2>
+<h3>해결 과제</h3>
+<p>Linux, DSP 및 네트워크 간 오디오 경로 통합·분석.</p>
+<details>
+<summary>기술 상세</summary>
+<h3>나의 기여</h3>
+<p>SHARC-ALSA와 AirPlay 스트림 디버깅 경험이 기록되어 있습니다. PCM 경로, 버퍼 경계 및 클록을 조사합니다.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#audio">ALSA / ASoC</a>
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#dma">DMA / Interrupts</a>
+</div>
+</article>
+<article class="case-study" data-category="software" id="pdf-tutor">
+<p class="eyebrow">Python · Tkinter · Ollama · PDF</p>
+<h2>PDF Tutor</h2>
+<h3>해결 과제</h3>
+<p>기술 PDF를 다양한 학습·복습 형식으로 변환.</p>
+<details>
+<summary>기술 상세</summary>
+<h3>나의 기여</h3>
+<p>Python/Tkinter 데스크톱 도구입니다. 장을 시각·청각·읽기·실습 형식으로 구성하며 Ollama와 Anki/Markdown 내보내기를 지원합니다.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#pdf">PyMuPDF</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/pdf-tutor" target="_blank" rel="noopener">소스 저장소</a>
+<button type="button" class="repo-load" data-repo="pdf-tutor" data-loading="불러오는 중…" data-error="저장소 정보를 가져올 수 없습니다. 소스 링크를 이용하세요." data-updated="최근 공개 업데이트">공개 GitHub 정보 불러오기</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="software" id="yt-dubber">
+<p class="eyebrow">Python · Electron · Whisper · edge-TTS · mpv</p>
+<h2>YouTube Dubber</h2>
+<h3>해결 과제</h3>
+<p>영상 음성을 번역·합성하고 재생과 동기화.</p>
+<details>
+<summary>기술 상세</summary>
+<h3>나의 기여</h3>
+<p>자막 수집 또는 전사, 구간 번역, 음성 합성 및 mpv 재생 파이프라인입니다. 구간 캐시로 재처리를 줄입니다.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/youtube-dubber" target="_blank" rel="noopener">소스 저장소</a>
+<button type="button" class="repo-load" data-repo="youtube-dubber" data-loading="불러오는 중…" data-error="저장소 정보를 가져올 수 없습니다. 소스 링크를 이용하세요." data-updated="최근 공개 업데이트">공개 GitHub 정보 불러오기</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="software" id="mongo-pkg">
+<p class="eyebrow">Python · MongoDB Atlas · pytest · tox</p>
+<h2>MongoDB Connector</h2>
+<h3>해결 과제</h3>
+<p>MongoDB CRUD 작업의 재사용 및 테스트를 단순화.</p>
+<details>
+<summary>기술 상세</summary>
+<h3>나의 기여</h3>
+<p>mymongoo-automate는 Python으로 삽입·조회·수정·삭제를 제공합니다. pyproject.toml 패키징과 tox, pytest/unittest를 사용합니다.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#ci">Jenkins / CI/CD</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/mongodb_connectorpkg" target="_blank" rel="noopener">소스 저장소</a>
+<button type="button" class="repo-load" data-repo="mongodb_connectorpkg" data-loading="불러오는 중…" data-error="저장소 정보를 가져올 수 없습니다. 소스 링크를 이용하세요." data-updated="최근 공개 업데이트">공개 GitHub 정보 불러오기</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+</div>
+<p class="muted">요청 시에만 공개 저장소 정보를 불러옵니다. 계정이나 토큰은 사용하지 않습니다.</p>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">Ashutosh에게 메시지</button>
+<section id="chat-panel" class="chat-panel" aria-label="Ashutosh에게 메시지" hidden data-ready="메시지를 보낼 수 있습니다. 답변은 여기에 표시됩니다. 응답 시간은 상황에 따라 다릅니다." data-error="연결할 수 없습니다. 초안은 유지됩니다. 다시 시도하거나 이메일을 이용하세요." data-sending="보내는 중…" data-sent="Ashutosh의 Telegram에 전달되었습니다.">
+<div class="chat-heading">
+<h2>Ashutosh에게 메시지</h2>
+<button type="button" id="chat-close" aria-label="닫기">×</button>
+</div>
+<p id="chat-status" role="status">실시간 메시지를 사용할 수 없습니다. 이메일을 이용하세요.</p>
+<p>
+<a href="mailto:ash945512@gmail.com">이메일 작성</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">이름</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">이메일 (선택)</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">메시지</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">이름과 메시지는 Telegram을 통해 Ashutosh에게 전달됩니다. 이메일은 선택 사항입니다. 웹사이트 사본은 7일 후 만료되며 Telegram 사본에는 별도의 보관 정책이 적용됩니다. 민감한 정보는 보내지 마세요.</p>
+<button type="submit" id="chat-send">메시지 보내기</button>
+<button type="button" id="chat-delete">대화 삭제</button>
+</form>
+<button type="button" id="chat-retry" hidden>다시 연결</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>하드웨어를 기반으로, 소프트웨어로 검증.</span>
+<a href="contact.html">연락처</a>
+</footer>
+<script src="../../js/matrix.js">
+</script>
+<script src="../../js/site.js">
+</script>
+<script src="../../js/chat-config.js">
+</script>
+<script src="../../js/chat.js">
+</script>
+<script src="../../js/projects.js">
+</script>
+</body>
+</html>

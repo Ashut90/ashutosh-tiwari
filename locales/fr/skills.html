@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compétences · Ashutosh Tiwari</title>
+<meta name="description" content="Ingénieur logiciel embarqué — Embedded Linux | Firmware | BSP | Device Drivers | Validation système | Automatisation">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/skills.html">
+<meta property="og:title" content="Compétences · Ashutosh Tiwari">
+<meta property="og:description" content="Embedded Linux | Firmware | BSP | Device Drivers | Validation système | Automatisation">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "Ingénieur logiciel embarqué", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/skills.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/skills.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/skills.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/skills.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/skills.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/skills.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/skills.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/skills.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/skills.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/skills.html">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/skills.css">
+<link rel="stylesheet" href="../../css/v2.css">
+</head>
+<body data-page="skills" data-root="../../">
+<a class="skip-link" href="#main">Aller au contenu</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>Ingénieur logiciel embarqué</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">Langue</label>
+<select id="language">
+<option value="en">English</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr" selected>Français</option>
+<option value="es">Español</option>
+<option value="hi">हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="Suspendre les animations" data-off="Reprendre les animations">Suspendre les animations</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">Consulter le CV</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<nav id="primary-nav" aria-label="Explorer les domaines techniques">
+<a href="index.html">Accueil</a>
+<a href="about.html">À propos</a>
+<a href="skills.html" aria-current="page">Compétences</a>
+<a href="about.html#experience">Expérience</a>
+<a href="projects.html">Projets</a>
+<a href="resume.html">CV</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">$ lsmod --explore</p>
+<h1>Compétences</h1>
+</header>
+<p class="lead">Sélectionnez une technologie pour voir mon expérience et ses liens. La recherche couvre aussi les outils.</p>
+<div class="skill-filters">
+<label>Rechercher une technologie, un outil ou un usage<input type="search" id="skill-search">
+</label>
+<label>Catégorie<select id="skill-category">
+<option value="all">Toutes les catégories</option>
+<option value="kernel">Noyau et BSP</option>
+<option value="hardware">Matériel et interfaces</option>
+<option value="software">Logiciel et automatisation</option>
+<option value="validation">Validation et DevOps</option>
+<option value="ai">IA et outils d’ingénierie</option>
+</select>
+</label>
+</div>
+<p id="skill-count" aria-live="polite">
+</p>
+<p id="skill-empty" hidden>Aucune compétence trouvée. Essayez un autre terme.</p>
+<svg id="pcb-traces" aria-hidden="true">
+</svg>
+<div class="skills-map">
+<details class="skill-node" id="yocto" data-category="kernel" data-related="kernel devicetree uboot">
+<summary class="skill-chip">Yocto / OpenEmbedded<span>Noyau et BSP</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Travaux documentés : BSP et couches Yocto 5.0, mise en service Linux et intégration Device Tree sur ADSP-SC598.</p>
+<h3>Rôle technique</h3>
+<p>Configurer les images Linux et le support matériel par recettes et couches.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>BitBake, OpenEmbedded, Linux</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#kernel">Linux Kernel</a>
+<a href="#devicetree">Device Tree</a>
+<a href="#uboot">U-Boot</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">BSP Linux embarqué et mise en service de cartes</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="kernel" data-category="kernel" data-related="drivers dma devicetree">
+<summary class="skill-chip">Linux Kernel<span>Noyau et BSP</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Travaux documentés : BSP et couches Yocto 5.0, mise en service Linux et intégration Device Tree sur ADSP-SC598.</p>
+<h3>Rôle technique</h3>
+<p>Noyau gérant mémoire, processus et matériel.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>dmesg, Kconfig, make</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#drivers">Device Drivers</a>
+<a href="#dma">DMA / Interrupts</a>
+<a href="#devicetree">Device Tree</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">BSP Linux embarqué et mise en service de cartes</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="drivers" data-category="kernel" data-related="kernel usb jtag">
+<summary class="skill-chip">Device Drivers<span>Noyau et BSP</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Travaux documentés : mise en service USB Wi-Fi BCM4373 et portage brcmfmac pour ADSP-SC598.</p>
+<h3>Rôle technique</h3>
+<p>Relier noyau et périphériques, gérer les E/S et ressources.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Linux, C, sysfs</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#kernel">Linux Kernel</a>
+<a href="#usb">USB</a>
+<a href="#jtag">JTAG / GDB</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">Intégration de pilote USB Wi-Fi</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="wifi" data-category="kernel" data-related="usb drivers network">
+<summary class="skill-chip">brcmfmac / Wi-Fi<span>Noyau et BSP</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Travaux documentés : mise en service USB Wi-Fi BCM4373 et portage brcmfmac pour ADSP-SC598.</p>
+<h3>Rôle technique</h3>
+<p>Intégrer le chargement du firmware et la connexion Wi-Fi Broadcom.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>brcmfmac, iw, dmesg</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#usb">USB</a>
+<a href="#drivers">Device Drivers</a>
+<a href="#network">Networking / iperf3</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">Intégration de pilote USB Wi-Fi</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="devicetree" data-category="kernel" data-related="drivers yocto uboot">
+<summary class="skill-chip">Device Tree<span>Noyau et BSP</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Travaux documentés : BSP et couches Yocto 5.0, mise en service Linux et intégration Device Tree sur ADSP-SC598.</p>
+<h3>Rôle technique</h3>
+<p>Décrire les périphériques, horloges et broches au système.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>dtc, DTS, Linux</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#drivers">Device Drivers</a>
+<a href="#yocto">Yocto / OpenEmbedded</a>
+<a href="#uboot">U-Boot</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">BSP Linux embarqué et mise en service de cartes</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="uboot" data-category="kernel" data-related="devicetree kernel">
+<summary class="skill-chip">U-Boot<span>Noyau et BSP</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience d’utilisation à confirmer</p>
+<p>Technologie pertinente, sans affirmation d’usage personnel en l’absence de preuve.</p>
+<h3>Rôle technique</h3>
+<p>Initialiser le matériel et charger le système.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>U-Boot, serial console</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#devicetree">Device Tree</a>
+<a href="#kernel">Linux Kernel</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">BSP Linux embarqué et mise en service de cartes</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="audio" data-category="kernel" data-related="soc dma usb">
+<summary class="skill-chip">ALSA / ASoC<span>Noyau et BSP</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Expérience documentée en débogage SHARC-ALSA et AirPlay, portant sur les chemins PCM, buffers et horloges.</p>
+<h3>Rôle technique</h3>
+<p>Configurer les chemins PCM, horloges et audio SoC sous Linux.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>ALSA, aplay, arecord</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#soc">ADSP-SC598 / SHARC</a>
+<a href="#dma">DMA / Interrupts</a>
+<a href="#usb">USB</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#audio">Audio Linux et streaming</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="soc" data-category="hardware" data-related="yocto audio jtag">
+<summary class="skill-chip">ADSP-SC598 / SHARC<span>Matériel et interfaces</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Intégration USB Wi-Fi sur ADSP-SC598, BSP Yocto, portage brcmfmac, débogage JTAG/GDB et validation Python.</p>
+<h3>Rôle technique</h3>
+<p>Relier le traitement applicatif et audio DSP SHARC.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Yocto, JTAG, ALSA</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#yocto">Yocto / OpenEmbedded</a>
+<a href="#audio">ALSA / ASoC</a>
+<a href="#jtag">JTAG / GDB</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#audio">Audio Linux et streaming</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="arm" data-category="hardware" data-related="c dma jtag">
+<summary class="skill-chip">ARM Cortex-M<span>Matériel et interfaces</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Le CV existant décrit des travaux sur le bootloader ARM Cortex-M4, les interruptions, le DMA et la mémoire.</p>
+<h3>Rôle technique</h3>
+<p>Firmware de microcontrôleur et gestion des exceptions.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Embedded C, GDB, JTAG</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#c">C / Embedded C</a>
+<a href="#dma">DMA / Interrupts</a>
+<a href="#jtag">JTAG / GDB</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">BSP Linux embarqué et mise en service de cartes</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="usb" data-category="hardware" data-related="drivers wifi audio">
+<summary class="skill-chip">USB<span>Matériel et interfaces</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Travaux documentés : mise en service USB Wi-Fi BCM4373 et portage brcmfmac pour ADSP-SC598.</p>
+<h3>Rôle technique</h3>
+<p>Connexion et transfert via énumération et points de terminaison.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>lsusb, usbmon, Linux</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#drivers">Device Drivers</a>
+<a href="#wifi">brcmfmac / Wi-Fi</a>
+<a href="#audio">ALSA / ASoC</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">Intégration de pilote USB Wi-Fi</a>
+<a href="projects.html#audio">Audio Linux et streaming</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="interfaces" data-category="hardware" data-related="devicetree arm drivers">
+<summary class="skill-chip">I2C / SPI / UART / GPIO<span>Matériel et interfaces</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience d’utilisation à confirmer</p>
+<p>Technologie pertinente, sans affirmation d’usage personnel en l’absence de preuve.</p>
+<h3>Rôle technique</h3>
+<p>Communication périphérique par bus série et broches numériques.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Logic analyzer, serial console</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#devicetree">Device Tree</a>
+<a href="#arm">ARM Cortex-M</a>
+<a href="#drivers">Device Drivers</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">BSP Linux embarqué et mise en service de cartes</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="dma" data-category="hardware" data-related="arm kernel audio">
+<summary class="skill-chip">DMA / Interrupts<span>Matériel et interfaces</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Le CV existant décrit des travaux sur le bootloader ARM Cortex-M4, les interruptions, le DMA et la mémoire.</p>
+<h3>Rôle technique</h3>
+<p>Transfert à faible charge CPU et réponse aux événements matériels.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Embedded C, GDB</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#arm">ARM Cortex-M</a>
+<a href="#kernel">Linux Kernel</a>
+<a href="#audio">ALSA / ASoC</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">BSP Linux embarqué et mise en service de cartes</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="jtag" data-category="hardware" data-related="arm drivers soc">
+<summary class="skill-chip">JTAG / GDB<span>Matériel et interfaces</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Intégration USB Wi-Fi sur ADSP-SC598, BSP Yocto, portage brcmfmac, débogage JTAG/GDB et validation Python.</p>
+<h3>Rôle technique</h3>
+<p>Analyser les défauts par points d’arrêt, mémoire et état d’exécution.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>GDB, hardware debugger</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#arm">ARM Cortex-M</a>
+<a href="#drivers">Device Drivers</a>
+<a href="#soc">ADSP-SC598 / SHARC</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">BSP Linux embarqué et mise en service de cartes</a>
+<a href="projects.html#wifi">Intégration de pilote USB Wi-Fi</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="c" data-category="software" data-related="arm drivers dma">
+<summary class="skill-chip">C / Embedded C<span>Logiciel et automatisation</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Le CV existant décrit des travaux sur le bootloader ARM Cortex-M4, les interruptions, le DMA et la mémoire.</p>
+<h3>Rôle technique</h3>
+<p>Implémenter accès aux registres, mémoire et contrôle embarqué.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>GCC, GDB, make</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#arm">ARM Cortex-M</a>
+<a href="#drivers">Device Drivers</a>
+<a href="#dma">DMA / Interrupts</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">BSP Linux embarqué et mise en service de cartes</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="python" data-category="software" data-related="validation ci api">
+<summary class="skill-chip">Python / Pytest<span>Logiciel et automatisation</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Validation Python d’appareils Android IA, API GPS via ADB et CI/CD Linux.</p>
+<h3>Rôle technique</h3>
+<p>Automatiser tests, analyse de journaux et validation matérielle.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Python, pytest, tox</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#validation">Embedded System Validation</a>
+<a href="#ci">Jenkins / CI/CD</a>
+<a href="#api">API Testing / Postman</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+<a href="projects.html#mongo-pkg">MongoDB Connector</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="cpp" data-category="software" data-related="c python">
+<summary class="skill-chip">C++<span>Logiciel et automatisation</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Reconnaissance de motifs par CNN, traitement du signal et pipelines de données en Python et C++.</p>
+<h3>Rôle technique</h3>
+<p>Développement système et données avec types et durée de vie des ressources.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>C++, compiler, debugger</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#c">C / Embedded C</a>
+<a href="#python">Python / Pytest</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="shell" data-category="software" data-related="yocto ci network">
+<summary class="skill-chip">Bash / Linux CLI<span>Logiciel et automatisation</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Validation Python d’appareils Android IA, API GPS via ADB et CI/CD Linux.</p>
+<h3>Rôle technique</h3>
+<p>Automatiser journaux, diagnostic et builds en ligne de commande.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Bash, grep, journalctl</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#yocto">Yocto / OpenEmbedded</a>
+<a href="#ci">Jenkins / CI/CD</a>
+<a href="#network">Networking / iperf3</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">BSP Linux embarqué et mise en service de cartes</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="web" data-category="software" data-related="python sqlite api">
+<summary class="skill-chip">Flask / FastAPI<span>Logiciel et automatisation</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>FastAPI est documenté dans EAEDK. Flask figure dans la liste initiale, sans implémentation précise confirmée.</p>
+<h3>Rôle technique</h3>
+<p>Exposer les fonctions Python par des API HTTP validables.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Python, HTTP, OpenAPI</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#sqlite">SQLite</a>
+<a href="#api">API Testing / Postman</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="sqlite" data-category="software" data-related="python web">
+<summary class="skill-chip">SQLite<span>Logiciel et automatisation</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Moteurs locaux de validation et de risque avec FastAPI et SQLite. Les explications Ollama restent séparées des contrôles ; profils de cartes, analyse de logs et export de builds sont pris en charge.</p>
+<h3>Rôle technique</h3>
+<p>Stocker les données locales par transactions sans serveur distinct.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>SQL, Python sqlite3</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#web">Flask / FastAPI</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="validation" data-category="validation" data-related="python android ci">
+<summary class="skill-chip">Embedded System Validation<span>Validation et DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Validation Python d’appareils Android IA, API GPS via ADB et CI/CD Linux.</p>
+<h3>Rôle technique</h3>
+<p>Valider le comportement intégré du matériel et du logiciel.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Python, logs, test plans</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#android">Android / ADB</a>
+<a href="#ci">Jenkins / CI/CD</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">BSP Linux embarqué et mise en service de cartes</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="android" data-category="validation" data-related="validation python">
+<summary class="skill-chip">Android / ADB<span>Validation et DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Validation Python d’appareils Android IA, API GPS via ADB et CI/CD Linux.</p>
+<h3>Rôle technique</h3>
+<p>Diagnostiquer et tester Android avec ADB et les journaux.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>ADB, logcat, Python</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#validation">Embedded System Validation</a>
+<a href="#python">Python / Pytest</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="git" data-category="validation" data-related="ci yocto">
+<summary class="skill-chip">Git / Gerrit<span>Validation et DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience d’utilisation à confirmer</p>
+<p>Technologie pertinente, sans affirmation d’usage personnel en l’absence de preuve.</p>
+<h3>Rôle technique</h3>
+<p>Versionner les changements, revoir et intégrer les correctifs.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Git, Gerrit</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#ci">Jenkins / CI/CD</a>
+<a href="#yocto">Yocto / OpenEmbedded</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+<a href="projects.html#bsp">BSP Linux embarqué et mise en service de cartes</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="ci" data-category="validation" data-related="git python validation">
+<summary class="skill-chip">Jenkins / CI/CD<span>Validation et DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience d’utilisation à confirmer</p>
+<p>Technologie pertinente, sans affirmation d’usage personnel en l’absence de preuve.</p>
+<h3>Rôle technique</h3>
+<p>Exécuter builds et contrôles reproductibles à chaque changement.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Jenkins, Git, test runners</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#git">Git / Gerrit</a>
+<a href="#python">Python / Pytest</a>
+<a href="#validation">Embedded System Validation</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#mongo-pkg">MongoDB Connector</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="api" data-category="validation" data-related="web python validation">
+<summary class="skill-chip">API Testing / Postman<span>Validation et DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience d’utilisation à confirmer</p>
+<p>Technologie pertinente, sans affirmation d’usage personnel en l’absence de preuve.</p>
+<h3>Rôle technique</h3>
+<p>Vérifier contrats, erreurs et autorisations d’API par entrées contrôlées.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>HTTP, Postman, pytest</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#web">Flask / FastAPI</a>
+<a href="#python">Python / Pytest</a>
+<a href="#validation">Embedded System Validation</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="network" data-category="validation" data-related="wifi usb shell">
+<summary class="skill-chip">Networking / iperf3<span>Validation et DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience d’utilisation à confirmer</p>
+<p>Technologie pertinente, sans affirmation d’usage personnel en l’absence de preuve.</p>
+<h3>Rôle technique</h3>
+<p>Analyser la connectivité par adresses, routes et débit.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>ip, iw, iperf3</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#wifi">brcmfmac / Wi-Fi</a>
+<a href="#usb">USB</a>
+<a href="#shell">Bash / Linux CLI</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">Intégration de pilote USB Wi-Fi</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="llm" data-category="ai" data-related="evaluation python">
+<summary class="skill-chip">Ollama / Local LLMs<span>IA et outils d’ingénierie</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience pratique</p>
+<p>Moteurs locaux de validation et de risque avec FastAPI et SQLite. Les explications Ollama restent séparées des contrôles ; profils de cartes, analyse de logs et export de builds sont pris en charge.</p>
+<h3>Rôle technique</h3>
+<p>Utiliser des modèles locaux en séparant explication et validation déterministe.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Ollama, Python</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#evaluation">AI Model Evaluation</a>
+<a href="#python">Python / Pytest</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+<a href="projects.html#pdf-tutor">PDF Tutor</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="pdf" data-category="ai" data-related="python llm">
+<summary class="skill-chip">PyMuPDF<span>IA et outils d’ingénierie</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience d’utilisation à confirmer</p>
+<p>Technologie pertinente, sans affirmation d’usage personnel en l’absence de preuve.</p>
+<h3>Rôle technique</h3>
+<p>Extraire texte et structure PDF pour des outils de recherche et d’étude.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Python, PDF</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#llm">Ollama / Local LLMs</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#pdf-tutor">PDF Tutor</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="evaluation" data-category="ai" data-related="llm python validation">
+<summary class="skill-chip">AI Model Evaluation<span>IA et outils d’ingénierie</span>
+</summary>
+<div class="skill-description">
+<h3>Niveau d’expérience</h3>
+<p class="classification">Expérience d’utilisation à confirmer</p>
+<p>Technologie pertinente, sans affirmation d’usage personnel en l’absence de preuve.</p>
+<h3>Rôle technique</h3>
+<p>Évaluer qualité et fiabilité des sorties sur des cas définis.</p>
+<a href="resume.html">Expérience associée</a>
+<h3>Outils associés</h3>
+<p>Test datasets, Python</p>
+<h3>Compétences connexes</h3>
+<div class="tag-list">
+<a href="#llm">Ollama / Local LLMs</a>
+<a href="#python">Python / Pytest</a>
+<a href="#validation">Embedded System Validation</a>
+</div>
+<h3>Projets associés</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+</div>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">Écrire à Ashutosh</button>
+<section id="chat-panel" class="chat-panel" aria-label="Écrire à Ashutosh" hidden data-ready="Vous pouvez envoyer un message. Les réponses s’affichent ici ; le délai peut varier." data-error="Connexion indisponible. Votre brouillon est conservé. Réessayez ou utilisez l’e-mail." data-sending="Envoi…" data-sent="Transmis au Telegram d’Ashutosh.">
+<div class="chat-heading">
+<h2>Écrire à Ashutosh</h2>
+<button type="button" id="chat-close" aria-label="Fermer">×</button>
+</div>
+<p id="chat-status" role="status">La messagerie est indisponible. Utilisez l’e-mail.</p>
+<p>
+<a href="mailto:ash945512@gmail.com">Rédiger un e-mail</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">Nom</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">E-mail (facultatif)</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">Votre message</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">Votre nom et vos messages sont transmis à Ashutosh via Telegram. L’adresse e-mail est facultative. Les copies du site expirent après 7 jours ; celles de Telegram suivent une politique distincte. Ne partagez pas d’informations sensibles.</p>
+<button type="submit" id="chat-send">Envoyer le message</button>
+<button type="button" id="chat-delete">Supprimer la conversation</button>
+</form>
+<button type="button" id="chat-retry" hidden>Réessayer la connexion</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>Fondé sur le matériel. Validé par le logiciel.</span>
+<a href="contact.html">Contact</a>
+</footer>
+<script src="../../js/matrix.js">
+</script>
+<script src="../../js/site.js">
+</script>
+<script src="../../js/chat-config.js">
+</script>
+<script src="../../js/chat.js">
+</script>
+<script src="../../js/skills.js">
+</script>
+</body>
+</html>

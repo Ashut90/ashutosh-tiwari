@@ -1,220 +1,219 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ashutosh Tiwari — Firmware Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/home.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home · Ashutosh Tiwari</title>
+<meta name="description" content="Embedded Software Engineer — Embedded Linux | Firmware | BSP | Device Drivers | System Validation | Automation">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/index.html">
+<meta property="og:title" content="Home · Ashutosh Tiwari">
+<meta property="og:description" content="Embedded Linux | Firmware | BSP | Device Drivers | System Validation | Automation">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "Embedded Software Engineer", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/index.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/index.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/index.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/index.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/index.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/index.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/index.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/index.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/index.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/index.html">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/v2.css">
 </head>
-<body>
-
-  <canvas id="matrix-canvas"></canvas>
-
-  <!-- SVG connector overlay -->
-  <svg id="connectors" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="connector-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-        <stop offset="0%"   stop-color="#00FFCC" stop-opacity="0.9"/>
-        <stop offset="100%" stop-color="#00FF41" stop-opacity="0.2"/>
-      </linearGradient>
-    </defs>
-  </svg>
-
-  <!-- Floating monitor icon — CONNECTOR ORIGIN — fixed top right -->
-  <div class="floating-monitor" id="monitor-anchor">
-    <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="4" y="5" width="64" height="44" rx="6" stroke="#00FFCC" stroke-width="2" fill="rgba(0,255,204,0.05)"/>
-      <rect x="10" y="11" width="52" height="32" rx="2" stroke="#00FFCC" stroke-width="1" stroke-opacity="0.35"/>
-      <line x1="24" y1="49" x2="20" y2="62" stroke="#00FFCC" stroke-width="2" stroke-linecap="round"/>
-      <line x1="48" y1="49" x2="52" y2="62" stroke="#00FFCC" stroke-width="2" stroke-linecap="round"/>
-      <line x1="15" y1="62" x2="57" y2="62" stroke="#00FFCC" stroke-width="2" stroke-linecap="round"/>
-      <circle cx="36" cy="27" r="8" stroke="#00FFCC" stroke-width="1.5" fill="rgba(0,255,204,0.1)"/>
-      <circle cx="36" cy="27" r="3" fill="#00FFCC"/>
-    </svg>
-  </div>
-
-  <!-- ═══════════════════════════════════════════════
-       FIXED HEADER — locked to top, always above content
-  ═══════════════════════════════════════════════ -->
-  <header class="site-header">
-    <div class="site-logo">Ashutosh Tiwari</div>
-
-    <nav class="main-nav">
-      <a href="about.html"    class="nav-item active">About</a>
-      <a href="skills.html"   class="nav-item">Skills</a>
-      <a href="resume.html"   class="nav-item">Resume</a>
-      <a href="projects.html" class="nav-item">Projects</a>
-      <a href="contact.html"  class="nav-item">Contact</a>
-    </nav>
-
-    <a href="https://drive.google.com/uc?export=download&id=137VJWeKOUD20bLV9FzSIlnfJ-X73D0cB"
-       class="btn-cv-header" target="_blank" rel="noopener">Download CV</a>
-  </header>
-
-  <!-- ═══════════════════════════════════════════════
-       MAIN CONTENT — offset by header height (80px)
-  ═══════════════════════════════════════════════ -->
-  <main class="content-wrapper">
-
-    <!-- Hero section — normal document flow, left-aligned -->
-    <section class="hero-section">
-      <div class="hero">
-        <p class="hello">HELLO!</p>
-
-        <h1>I'm <span class="name-cyan">Ashutosh<br>Tiwari</span></h1>
-
-        <h3>Ashutosh Tiwari</h3>
-        <p class="role">Firmware Developer</p>
-
-        <div class="terminal-block">
-          BCM4373 USB WiFi bring-up &nbsp;·&nbsp; ADSP-SC598 Yocto 5.0 BSP<br>
-          brcmfmac driver porting &nbsp;·&nbsp; SHARC-ALSA &nbsp;·&nbsp; AirPlay<br>
-          stream debugging
-        </div>
-
-        <p class="open-to">• Open to BSP / Embedded Linux roles in Taiwan or remote</p>
-        <a class="btn-github" href="https://github.com/Ashut90" target="_blank" rel="noopener">GITHUB</a>
-      </div>
-    </section>
-
-    <!-- Portal cards — clearly separated below hero -->
-    <section class="portal-grid-section">
-      <div class="grid-title">// explore portfolio</div>
-
-      <div class="cards-grid" id="cards-grid">
-
-        <a href="about.html" class="term-card" id="card-0">
-          <span class="cmd">$ whoami</span>
-          <h4>About</h4>
-          <p>4.5 yrs · BSP + Embedded Linux
-New Taipei City, Taiwan</p>
-        </a>
-
-        <a href="skills.html" class="term-card" id="card-1">
-          <span class="cmd">$ lsmod</span>
-          <h4>Skills</h4>
-          <p>Yocto 5.0 · Linux kernel · JTAG
-Embedded C · ARM</p>
-        </a>
-
-        <a href="resume.html" class="term-card" id="card-2">
-          <span class="cmd">$ cat cv.txt</span>
-          <h4>Resume</h4>
-          <p>Elytone Electronics · 4.5 yrs
-3 jobs logged</p>
-        </a>
-
-        <a href="projects.html" class="term-card" id="card-3">
-          <span class="cmd">$ git log --all</span>
-          <h4>Projects</h4>
-          <p>SDO Emitter · Brcmfmac BSP
-AI tools · Python utils</p>
-        </a>
-
-        <a href="contact.html" class="term-card" id="card-4">
-          <span class="cmd">$ blog hire-me</span>
-          <h4>Contact</h4>
-          <p>Open to BSP / Embedded Linux
-Taiwan or remote</p>
-        </a>
-
-        <a href="https://drive.google.com/file/d/137VJWeKOUD20bLV9FzSIlnfJ-X73D0cB/view"
-           class="term-card" id="card-5" target="_blank" rel="noopener">
-          <span class="cmd">$ cat -o cv.pdf</span>
-          <h4>Download CV</h4>
-          <p>Resume · Updated Jun 2026
-Google Drive</p>
-        </a>
-
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Dim overlay — appears when Crisp chat opens -->
-  <div id="chat-overlay"></div>
-
-  <!-- Cyberpunk chat terminal — powered by Crisp -->
-  <div class="chat-terminal" id="chat-terminal" role="button" aria-label="Open live chat">
-    <div class="ct-titlebar">
-      <div class="ct-dots">
-        <span class="ct-dot ct-red"></span>
-        <span class="ct-dot ct-yellow"></span>
-        <span class="ct-dot ct-green"></span>
-      </div>
-      <span class="ct-title">ash@portfolio &mdash; chat</span>
-      <span class="ct-status">&#x25CF;&nbsp;ONLINE</span>
-    </div>
-    <div class="ct-body">
-      <div class="ct-line">
-        <span class="ct-prompt">root@chat:~$&nbsp;</span>
-        <span class="ct-text">connect --agent ashutosh</span>
-      </div>
-      <div class="ct-line ct-ok">
-        <span>[&nbsp;&nbsp;OK&nbsp;&nbsp;]</span>
-        <span>&nbsp;Agent online. Ready.</span>
-      </div>
-      <div class="ct-cursor-line">
-        <span class="ct-prompt">you@chat:~$&nbsp;</span>
-        <span class="ct-blink">_</span>
-      </div>
-      <button class="ct-btn" id="ct-btn">[ OPEN CHAT ]</button>
-    </div>
-    <div class="ct-scanlines"></div>
-  </div>
-
-  <!-- Contact panel — opens above terminal widget -->
-  <div id="contact-panel" class="cp-panel" aria-hidden="true">
-    <div class="cp-header">
-      <div class="ct-dots">
-        <span class="ct-dot ct-red"></span>
-        <span class="ct-dot ct-yellow"></span>
-        <span class="ct-dot ct-green"></span>
-      </div>
-      <span class="cp-title">ash@portfolio &mdash; contact</span>
-      <button class="cp-close" id="cp-close" aria-label="Close">&#x2715;</button>
-    </div>
-    <div class="cp-body">
-      <div class="cp-boot">
-        <span class="ct-prompt">root@net:~$&nbsp;</span><span class="ct-text">list --channels open</span>
-      </div>
-      <div class="cp-channels">
-        <a href="mailto:ash945512@gmail.com" class="cp-channel">
-          <span class="cp-ch-key">@ email</span>
-          <span class="cp-ch-arrow">&rarr;</span>
-          <span class="cp-ch-val">ash945512@gmail.com</span>
-        </a>
-        <a href="https://www.linkedin.com/in/ashutosh-tiwari94/" target="_blank" rel="noopener" class="cp-channel">
-          <span class="cp-ch-key">in linkedin</span>
-          <span class="cp-ch-arrow">&rarr;</span>
-          <span class="cp-ch-val">ashutosh-tiwari94</span>
-        </a>
-        <a href="https://github.com/Ashut90" target="_blank" rel="noopener" class="cp-channel">
-          <span class="cp-ch-key">gh github</span>
-          <span class="cp-ch-arrow">&rarr;</span>
-          <span class="cp-ch-val">Ashut90</span>
-        </a>
-      </div>
-      <div class="cp-divider">&#9472;&#9472; live chat &#9472;&#9472;</div>
-      <div class="cp-thread" id="cp-thread">
-        <span class="cp-thread-hint">send a message to start...</span>
-      </div>
-      <div class="cp-msg-row">
-        <span class="ct-prompt">you:~$&nbsp;</span>
-        <input type="text" id="cp-msg" class="cp-msg-input" placeholder="type your message..." autocomplete="off" spellcheck="false">
-      </div>
-    </div>
-    <div class="ct-scanlines"></div>
-  </div>
-
-  <script src="js/matrix.js"></script>
-  <script src="js/connectors.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
-  <script src="js/home.js"></script>
+<body data-page="index" data-root="">
+<a class="skip-link" href="#main">Skip to content</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>Embedded Software Engineer</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">Language</label>
+<select id="language">
+<option value="en" selected>English</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="hi">हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="Pause animations" data-off="Resume animations">Pause animations</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">View CV</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<nav id="primary-nav" aria-label="Explore the engineering stack">
+<a href="index.html" aria-current="page">Home</a>
+<a href="about.html">About</a>
+<a href="skills.html">Skills</a>
+<a href="about.html#experience">Experience</a>
+<a href="projects.html">Projects</a>
+<a href="resume.html">Resume</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<svg id="connectors" aria-hidden="true">
+</svg>
+<section class="hero-section hero-grid">
+<div class="hero">
+<p class="eyebrow">Embedded Software Engineer</p>
+<h1 class="personal-name">Ashutosh<br>Tiwari</h1>
+<p class="hero-role">Embedded Software Engineer</p>
+<p class="role">Embedded Linux | Firmware | BSP | Device Drivers | System Validation | Automation</p>
+<p class="lead">I am an Embedded Software Engineer with experience in embedded Linux integration, hardware-software interfaces, system debugging and test automation. My work includes Yocto-based platforms, kernel and device driver integration, board bring-up, system validation and Python-based engineering tools.</p>
+<p class="open-to">New Taipei, Taiwan · Open to Taiwan and remote opportunities</p>
+<div class="actions">
+<a class="primary" href="projects.html">View my work</a>
+<a class="button" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">View CV</a>
+<a class="button" href="contact.html">Contact me</a>
+</div>
+</div>
+<div class="processor" id="monitor-anchor" aria-hidden="true">
+<img class="processor-art" src="images/processor-pixel.svg" width="320" height="320" alt="">
+</div>
+</section>
+<section class="portal-grid-section">
+<h2>Technical expertise</h2>
+<div class="cards-grid">
+<article class="term-card">
+<h3>Kernel &amp; BSP</h3>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#kernel">Linux Kernel</a>
+<a class="skill-tag-pill" href="skills.html#drivers">Device Drivers</a>
+</div>
+</article>
+<article class="term-card">
+<h3>Hardware &amp; Interfaces</h3>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+</div>
+</article>
+<article class="term-card">
+<h3>Software &amp; Automation</h3>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#c">C / Embedded C</a>
+<a class="skill-tag-pill" href="skills.html#web">Flask / FastAPI</a>
+</div>
+</article>
+</div>
+</section>
+<section>
+<h2>Experience</h2>
+<div class="experience-preview">
+<article class="profile-card">
+<h3>Elytone Electronics</h3>
+<p>Software Engineer · Embedded Systems &amp; Validation</p>
+<a href="about.html#experience">Experience</a>
+</article>
+<article class="profile-card">
+<h3>Truetel Taiwan</h3>
+<p>Software Development Engineer · Test Automation</p>
+<a href="about.html#experience">Experience</a>
+</article>
+<article class="profile-card">
+<h3>CIeNET Technologies</h3>
+<p>SQA Engineer</p>
+<a href="about.html#experience">Experience</a>
+</article>
+</div>
+</section>
+<section>
+<h2>Engineering contributions</h2>
+<div class="contribution-list">
+<p>Recorded work: BCM4373 USB Wi-Fi bring-up and brcmfmac driver porting for the ADSP-SC598 platform.</p>
+<p>Recorded work: Yocto 5.0 BSP and recipe layers, Linux board bring-up and device-tree integration on ADSP-SC598.</p>
+<p>Python validation for Android AI devices, GPS APIs over ADB and Linux CI/CD workflows.</p>
+</div>
+</section>
+<section>
+<h2>Selected engineering work</h2>
+<div class="featured-grid">
+<article class="profile-card">
+<h3>EAEDK</h3>
+<p>Python · FastAPI · SQLite · Ollama</p>
+<p>Make firmware guidance useful without treating generated hardware statements as facts.</p>
+<a href="projects.html#eaedk">View project</a>
+</article>
+<article class="profile-card">
+<h3>USB Wi-Fi Driver Integration</h3>
+<p>BCM4373 · brcmfmac · USB · Yocto</p>
+<p>Integrate a BCM4373 USB wireless device with an embedded Linux audio platform.</p>
+<a href="projects.html#wifi">View project</a>
+</article>
+<article class="profile-card">
+<h3>PDF Tutor</h3>
+<p>Python · Tkinter · Ollama · PDF</p>
+<p>Turn technical PDF material into multiple forms of study and revision.</p>
+<a href="projects.html#pdf-tutor">View project</a>
+</article>
+</div>
+</section>
+<section class="recruiter-contact">
+<h2>Contact me</h2>
+<p>For embedded Linux, firmware and validation opportunities, reach me by email or LinkedIn.</p>
+<div class="actions">
+<a class="primary" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">View CV</a>
+<a class="button" href="mailto:ash945512@gmail.com">ash945512@gmail.com</a>
+<a href="contact.html">Contact options</a>
+</div>
+</section>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">Message Ashutosh</button>
+<section id="chat-panel" class="chat-panel" aria-label="Message Ashutosh" hidden data-ready="You can send a message. Replies appear here; response time may vary." data-error="Connection unavailable. Your draft is preserved. Retry or use email." data-sending="Sending…" data-sent="Delivered to Ashutosh’s Telegram.">
+<div class="chat-heading">
+<h2>Message Ashutosh</h2>
+<button type="button" id="chat-close" aria-label="Close">×</button>
+</div>
+<p id="chat-status" role="status">Live messaging is unavailable. Please use email.</p>
+<p>
+<a href="mailto:ash945512@gmail.com">Compose email</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">Name</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">Email (optional)</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">Your message</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">Your name and messages are shared with Ashutosh through Telegram. Email is optional. Website copies expire after 7 days; Telegram copies have separate retention. Do not share sensitive information.</p>
+<button type="submit" id="chat-send">Send message</button>
+<button type="button" id="chat-delete">Delete conversation</button>
+</form>
+<button type="button" id="chat-retry" hidden>Retry connection</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>Built around hardware. Validated through software.</span>
+<a href="contact.html">Contact</a>
+</footer>
+<script src="js/matrix.js">
+</script>
+<script src="js/site.js">
+</script>
+<script src="js/chat-config.js">
+</script>
+<script src="js/chat.js">
+</script>
+<script src="js/connectors.js">
+</script>
 </body>
 </html>

@@ -1,59 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Admin — Portfolio Chat</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/admin.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat administration unavailable · Ashutosh Tiwari</title>
+<meta name="description" content="Embedded Software Engineer — Embedded Linux | Firmware | BSP | Device Drivers | System Validation | Automation">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/admin.html">
+<meta property="og:title" content="Chat administration unavailable · Ashutosh Tiwari">
+<meta property="og:description" content="Embedded Linux | Firmware | BSP | Device Drivers | System Validation | Automation">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "Embedded Software Engineer", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/admin.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/admin.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/admin.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/admin.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/admin.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/admin.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/admin.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/admin.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/admin.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/admin.html">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/v2.css">
+<meta name="robots" content="noindex">
 </head>
-<body>
-
-  <!-- Auth gate -->
-  <div id="auth-gate" class="auth-gate">
-    <div class="auth-box">
-      <div class="auth-title">ash@admin:~$ authenticate</div>
-      <div class="auth-row">
-        <span class="auth-label">password:&nbsp;</span>
-        <input type="password" id="auth-pass" class="auth-input" autocomplete="off" autofocus>
-      </div>
-      <div class="auth-err" id="auth-err"></div>
-    </div>
-  </div>
-
-  <!-- Admin app -->
-  <div id="admin-app" class="admin-app">
-
-    <div class="adm-header">
-      <span class="adm-title">ash@admin:~$ monitor --sessions live</span>
-      <span class="adm-count" id="adm-count">0 sessions</span>
-    </div>
-
-    <div class="adm-layout">
-
-      <!-- Sessions list -->
-      <div class="sessions-col" id="sessions-col">
-        <div class="sess-empty" id="sess-empty">// no sessions yet</div>
-      </div>
-
-      <!-- Chat view -->
-      <div class="chat-col">
-        <div class="chat-empty" id="chat-empty">// select a session to reply</div>
-        <div class="chat-view" id="chat-view">
-          <div class="adm-thread" id="adm-thread"></div>
-          <div class="adm-input-row">
-            <span class="adm-prompt">ash:~$&nbsp;</span>
-            <input type="text" id="adm-msg" class="adm-input" placeholder="type reply + enter..." autocomplete="off">
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
-  <script src="js/admin.js"></script>
+<body data-page="admin" data-root="">
+<a class="skip-link" href="#main">Skip to content</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>Embedded Software Engineer</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">Language</label>
+<select id="language">
+<option value="en" selected>English</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="hi">हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="Pause animations" data-off="Resume animations">Pause animations</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">View CV</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<nav id="primary-nav" aria-label="Explore the engineering stack">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="skills.html">Skills</a>
+<a href="about.html#experience">Experience</a>
+<a href="projects.html">Projects</a>
+<a href="resume.html">Resume</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">
+</p>
+<h1>Chat administration unavailable</h1>
+</header>
+<p>Live messaging is unavailable. Please use email.</p>
+<a href="mailto:ash945512@gmail.com">Compose email</a>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">Message Ashutosh</button>
+<section id="chat-panel" class="chat-panel" aria-label="Message Ashutosh" hidden data-ready="You can send a message. Replies appear here; response time may vary." data-error="Connection unavailable. Your draft is preserved. Retry or use email." data-sending="Sending…" data-sent="Delivered to Ashutosh’s Telegram.">
+<div class="chat-heading">
+<h2>Message Ashutosh</h2>
+<button type="button" id="chat-close" aria-label="Close">×</button>
+</div>
+<p id="chat-status" role="status">Live messaging is unavailable. Please use email.</p>
+<p>
+<a href="mailto:ash945512@gmail.com">Compose email</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">Name</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">Email (optional)</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">Your message</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">Your name and messages are shared with Ashutosh through Telegram. Email is optional. Website copies expire after 7 days; Telegram copies have separate retention. Do not share sensitive information.</p>
+<button type="submit" id="chat-send">Send message</button>
+<button type="button" id="chat-delete">Delete conversation</button>
+</form>
+<button type="button" id="chat-retry" hidden>Retry connection</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>Built around hardware. Validated through software.</span>
+<a href="contact.html">Contact</a>
+</footer>
+<script src="js/matrix.js">
+</script>
+<script src="js/site.js">
+</script>
+<script src="js/chat-config.js">
+</script>
+<script src="js/chat.js">
+</script>
 </body>
 </html>

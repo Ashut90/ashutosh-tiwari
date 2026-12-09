@@ -1,156 +1,176 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resume — Ashutosh Tiwari</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/resume.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume · Ashutosh Tiwari</title>
+<meta name="description" content="Embedded Software Engineer — Embedded Linux | Firmware | BSP | Device Drivers | System Validation | Automation">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/resume.html">
+<meta property="og:title" content="Resume · Ashutosh Tiwari">
+<meta property="og:description" content="Embedded Linux | Firmware | BSP | Device Drivers | System Validation | Automation">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "Embedded Software Engineer", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/resume.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/resume.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/resume.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/resume.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/resume.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/resume.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/resume.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/resume.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/resume.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/resume.html">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/resume.css">
+<link rel="stylesheet" href="css/v2.css">
 </head>
-<body>
-  <canvas id="matrix-canvas"></canvas>
-  <a href="index.html" class="back-home">home</a>
-  <span class="page-indicator">resume.html [5/6]</span>
-  <span class="page-label">// DOCUMENT: RESUME — cat cv.txt</span>
-
-  <div class="subpage-wrapper">
-    <div class="resume-cols">
-
-      <!-- LEFT: Timeline -->
-      <div class="resume-left">
-        <div class="timeline">
-
-          <div class="tl-entry">
-            <span class="tl-date">Jun 2024 – May 2026</span>
-            <div class="tl-company">Elytone Electronics</div>
-            <div class="tl-role">Software Engineer – Embedded Systems &amp; Validation</div>
-            <div class="tl-loc">New Taipei City, Taiwan</div>
-            <ul>
-              <li>USB 2.0 WiFi driver for ADSP-SC598 (brcmfmac, Yocto 5.0)</li>
-              <li>Interrupt handling, DMA, memory management from scratch</li>
-              <li>Secure bootloader with rollback (ARM Cortex-M4)</li>
-              <li>Silicon debugging: JTAG, GDB, logic analyzers</li>
-              <li>Python automation: 85%+ coverage, 60% regression reduction</li>
-            </ul>
-          </div>
-
-          <div class="tl-entry">
-            <span class="tl-date">Sep 2021 – May 2023</span>
-            <div class="tl-company">Truetel Taiwan</div>
-            <div class="tl-role">Software Development Engineer – Test Automation</div>
-            <div class="tl-loc">Taipei City, Taiwan</div>
-            <ul>
-              <li>Python framework for Android AI device validation</li>
-              <li>GPS API via ADB, CI/CD pipeline on Linux</li>
-            </ul>
-          </div>
-
-          <div class="tl-entry">
-            <span class="tl-date">Nov 2020 – Sep 2021</span>
-            <div class="tl-company">CIeNET Technologies</div>
-            <div class="tl-role">SQA Engineer</div>
-            <div class="tl-loc">Taipei City, Taiwan</div>
-            <ul>
-              <li>GMC infotainment Android automotive validation</li>
-              <li>Performance testing, ADB, Python, defect analysis</li>
-            </ul>
-          </div>
-
-          <div class="tl-entry">
-            <span class="tl-date">Jul 2018 – Nov 2020</span>
-            <div class="tl-company">Tamkang University</div>
-            <div class="tl-role">Research Assistant – Deep Learning &amp; Computer Vision</div>
-            <div class="tl-loc">New Taipei City, Taiwan</div>
-            <ul>
-              <li>CNN pattern recognition, Python, C++</li>
-              <li>Signal processing and data pipeline development</li>
-            </ul>
-          </div>
-
-        </div>
-
-        <!-- Education -->
-        <div class="education">
-          <div class="edu-header">/* EDUCATION */</div>
-          <div class="edu-entry glass-card">
-            <div class="edu-icon">&#x25A3;</div>
-            <div class="edu-text">
-              <div class="edu-degree">M.Sc. ECE — Tamkang University</div>
-              <div class="edu-details">2020 &nbsp;·&nbsp; New Taipei City, Taiwan &nbsp;·&nbsp; First Class</div>
-            </div>
-          </div>
-          <div class="edu-entry glass-card">
-            <div class="edu-icon">&#x25A3;</div>
-            <div class="edu-text">
-              <div class="edu-degree">B.Tech ECE — Vel Tech University</div>
-              <div class="edu-details">2018 &nbsp;·&nbsp; Chennai, India &nbsp;·&nbsp; First Class</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- RIGHT: CV Download + Skills -->
-      <div class="resume-right">
-        <a class="cv-dl-btn" href="https://drive.google.com/uc?export=download&id=137VJWeKOUD20bLV9FzSIlnfJ-X73D0cB" target="_blank" rel="noopener">
-          &#11015; Download CV (PDF)
-        </a>
-
-        <div class="skill-group">
-          <div class="skill-group-label">Languages</div>
-          <div class="skill-tags">
-            <span class="skill-tag-pill">C</span>
-            <span class="skill-tag-pill">Python</span>
-            <span class="skill-tag-pill">C++</span>
-            <span class="skill-tag-pill">Bash</span>
-          </div>
-        </div>
-
-        <div class="skill-group">
-          <div class="skill-group-label">Platforms</div>
-          <div class="skill-tags">
-            <span class="skill-tag-pill">Yocto</span>
-            <span class="skill-tag-pill">ARM</span>
-            <span class="skill-tag-pill">ADSP-SC598</span>
-            <span class="skill-tag-pill">BCM4373</span>
-          </div>
-        </div>
-
-        <div class="skill-group">
-          <div class="skill-group-label">Tools</div>
-          <div class="skill-tags">
-            <span class="skill-tag-pill">JTAG</span>
-            <span class="skill-tag-pill">GDB</span>
-            <span class="skill-tag-pill">Git</span>
-            <span class="skill-tag-pill">Gerrit</span>
-            <span class="skill-tag-pill">ADB</span>
-          </div>
-        </div>
-
-        <div class="skill-group">
-          <div class="skill-group-label">Protocols</div>
-          <div class="skill-tags">
-            <span class="skill-tag-pill">USB 2.0</span>
-            <span class="skill-tag-pill">I2C</span>
-            <span class="skill-tag-pill">SPI</span>
-            <span class="skill-tag-pill">UART</span>
-            <span class="skill-tag-pill">GPIO</span>
-            <span class="skill-tag-pill">DMA</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <div class="prev-next">
-    <a href="projects.html">&#8592; Projects</a>
-    <a href="contact.html">Contact &#8594;</a>
-  </div>
-
-  <script src="js/matrix.js"></script>
-  <script src="js/resume.js"></script>
+<body data-page="resume" data-root="">
+<a class="skip-link" href="#main">Skip to content</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>Embedded Software Engineer</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">Language</label>
+<select id="language">
+<option value="en" selected>English</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="hi">हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="Pause animations" data-off="Resume animations">Pause animations</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">View CV</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<nav id="primary-nav" aria-label="Explore the engineering stack">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="skills.html">Skills</a>
+<a href="about.html#experience">Experience</a>
+<a href="projects.html">Projects</a>
+<a href="resume.html" aria-current="page">Resume</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">$ cat cv.txt</p>
+<h1>Resume</h1>
+</header>
+<p class="lead">Ashutosh Tiwari · Embedded Software Engineer</p>
+<p>Embedded Linux | Firmware | BSP | Device Drivers | System Validation | Automation</p>
+<p>
+<a href="mailto:ash945512@gmail.com">ash945512@gmail.com</a> · <a href="https://github.com/Ashut90">github.com/Ashut90</a>
+</p>
+<div class="actions no-print">
+<button type="button" id="print-resume">Print resume</button>
+<a class="button" href="https://drive.google.com/uc?export=download&amp;id=1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4" target="_blank" rel="noopener">Download CV</a>
+</div>
+<div class="resume-cols">
+<section class="resume-left">
+<h2>Experience</h2>
+<div class="timeline">
+<article class="tl-entry">
+<p class="tl-date">2024-06 — 2026-05</p>
+<h3>Elytone Electronics</h3>
+<p class="accent">Software Engineer · Embedded Systems &amp; Validation</p>
+<p>USB Wi-Fi integration on ADSP-SC598, Yocto BSP, brcmfmac porting, JTAG/GDB debugging and Python validation.</p>
+</article>
+<article class="tl-entry">
+<p class="tl-date">2021-09 — 2023-05</p>
+<h3>Truetel Taiwan</h3>
+<p class="accent">Software Development Engineer · Test Automation</p>
+<p>Python validation for Android AI devices, GPS APIs over ADB and Linux CI/CD workflows.</p>
+</article>
+<article class="tl-entry">
+<p class="tl-date">2020-11 — 2021-09</p>
+<h3>CIeNET Technologies</h3>
+<p class="accent">SQA Engineer</p>
+<p>Android automotive infotainment validation, performance testing and defect analysis with ADB and Python.</p>
+</article>
+<article class="tl-entry">
+<p class="tl-date">2018-07 — 2020-11</p>
+<h3>Tamkang University</h3>
+<p class="accent">Research Assistant · Deep Learning &amp; Computer Vision</p>
+<p>CNN pattern recognition, signal processing and data pipelines using Python and C++.</p>
+</article>
+</div>
+</section>
+<aside class="resume-right">
+<h2>Education</h2>
+<p>M.Sc. Electronics &amp; Communication Engineering · Tamkang University · 2018–2020</p>
+<p>B.Tech Electronics &amp; Communication Engineering · Vel Tech University · 2014–2018</p>
+<h2>Skills</h2>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#kernel">Linux Kernel</a>
+<a class="skill-tag-pill" href="skills.html#drivers">Device Drivers</a>
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+<a class="skill-tag-pill" href="skills.html#audio">ALSA / ASoC</a>
+</div>
+</aside>
+</div>
+<section class="cv-viewer no-print">
+<h2>CV preview</h2>
+<p>If the preview is unavailable, open the original CV in Google Drive. Access depends on the document sharing permissions.</p>
+<div class="actions">
+<button type="button" id="load-cv" data-title="CV preview">Load Google Drive preview</button>
+<a href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">View CV</a>
+</div>
+<div id="cv-frame">
+</div>
+</section>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">Message Ashutosh</button>
+<section id="chat-panel" class="chat-panel" aria-label="Message Ashutosh" hidden data-ready="You can send a message. Replies appear here; response time may vary." data-error="Connection unavailable. Your draft is preserved. Retry or use email." data-sending="Sending…" data-sent="Delivered to Ashutosh’s Telegram.">
+<div class="chat-heading">
+<h2>Message Ashutosh</h2>
+<button type="button" id="chat-close" aria-label="Close">×</button>
+</div>
+<p id="chat-status" role="status">Live messaging is unavailable. Please use email.</p>
+<p>
+<a href="mailto:ash945512@gmail.com">Compose email</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">Name</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">Email (optional)</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">Your message</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">Your name and messages are shared with Ashutosh through Telegram. Email is optional. Website copies expire after 7 days; Telegram copies have separate retention. Do not share sensitive information.</p>
+<button type="submit" id="chat-send">Send message</button>
+<button type="button" id="chat-delete">Delete conversation</button>
+</form>
+<button type="button" id="chat-retry" hidden>Retry connection</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>Built around hardware. Validated through software.</span>
+<a href="contact.html">Contact</a>
+</footer>
+<script src="js/matrix.js">
+</script>
+<script src="js/site.js">
+</script>
+<script src="js/chat-config.js">
+</script>
+<script src="js/chat.js">
+</script>
 </body>
 </html>
