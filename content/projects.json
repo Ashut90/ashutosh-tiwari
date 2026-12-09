@@ -1,0 +1,308 @@
+[
+  {
+    "id": "eaedk",
+    "name": {
+      "en": "EAEDK",
+      "zh-Hant": "EAEDK",
+      "zh-Hans": "EAEDK",
+      "hi": "EAEDK",
+      "ja": "EAEDK",
+      "ko": "EAEDK",
+      "de": "EAEDK",
+      "fr": "EAEDK",
+      "es": "EAEDK"
+    },
+    "stack": "Python · FastAPI · SQLite · Ollama",
+    "skills": [
+      "python",
+      "web",
+      "sqlite",
+      "llm",
+      "evaluation"
+    ],
+    "repo": "eaedk",
+    "problem": {
+      "en": "Make firmware guidance useful without treating generated hardware statements as facts.",
+      "zh-Hant": "讓韌體指引實用，同時避免將生成的硬體敘述視為事實。",
+      "zh-Hans": "让固件指导实用，同时避免将生成的硬件描述视为事实。",
+      "hi": "जनरेट किए हार्डवेयर कथनों को तथ्य माने बिना उपयोगी firmware मार्गदर्शन दें।",
+      "ja": "生成されたハードウェアの説明に頼らず、ファームウェア検証を支援。",
+      "ko": "생성된 하드웨어 설명에 의존하지 않고 펌웨어 검증을 지원.",
+      "de": "Firmwarevalidierung ohne ungeprüfte generierte Hardwareaussagen.",
+      "fr": "Assister la validation firmware sans s’appuyer sur des affirmations matérielles générées.",
+      "es": "Apoyar la validación de firmware sin depender de afirmaciones de hardware generadas."
+    },
+    "architecture": {
+      "en": "Deterministic validation and risk engines run locally. An optional Ollama model explains results outside the validation boundary. The recorded tool includes board profiles, boot-log triage and build-file export.",
+      "zh-Hant": "確定性驗證與風險引擎在本機執行；選用的 Ollama 模型在驗證邊界之外解釋結果。已記錄功能包括開發板設定檔、開機記錄分析及建置檔匯出。",
+      "zh-Hans": "确定性验证与风险引擎在本地运行；可选 Ollama 模型在验证边界之外解释结果。已记录功能包括开发板配置、启动日志分析及构建文件导出。",
+      "hi": "deterministic validation और risk engines स्थानीय चलती हैं। वैकल्पिक Ollama मॉडल सत्यापन सीमा के बाहर परिणाम समझाता है। दर्ज सुविधाओं में बोर्ड प्रोफ़ाइल, boot-log जाँच और build-file export हैं।",
+      "ja": "ローカルの検証・リスクエンジンを中心に、FastAPIとSQLiteを使用。Ollamaによる説明は検証処理と分離し、ボード設定、ログ解析、ビルドファイル出力を扱います。",
+      "ko": "로컬 검증·위험 엔진에 FastAPI와 SQLite를 사용합니다. Ollama 설명은 검증과 분리하며 보드 프로필, 로그 분석 및 빌드 파일 출력을 다룹니다.",
+      "de": "Lokale Prüf- und Risiko-Engines mit FastAPI und SQLite. Ollama-Erklärungen sind von der Validierung getrennt; unterstützt werden Boardprofile, Loganalyse und Build-Export.",
+      "fr": "Moteurs locaux de validation et de risque avec FastAPI et SQLite. Les explications Ollama restent séparées des contrôles ; profils de cartes, analyse de logs et export de builds sont pris en charge.",
+      "es": "Motores locales de validación y riesgo con FastAPI y SQLite. Las explicaciones Ollama se separan de los controles; incluye perfiles de placas, análisis de registros y exportación de compilaciones."
+    }
+  },
+  {
+    "id": "bsp",
+    "name": {
+      "en": "Embedded Linux BSP & Board Bring-up",
+      "zh-Hant": "嵌入式 Linux BSP 與開發板啟動",
+      "zh-Hans": "嵌入式 Linux BSP 与开发板启动",
+      "hi": "Embedded Linux BSP और बोर्ड ब्रिंग-अप",
+      "ja": "Embedded Linux BSPとボード立ち上げ",
+      "ko": "Embedded Linux BSP 및 보드 브링업",
+      "de": "Embedded-Linux-BSP und Board-Bring-up",
+      "fr": "BSP Linux embarqué et mise en service de cartes",
+      "es": "BSP Linux embebido y puesta en marcha de placas"
+    },
+    "stack": "Yocto 5.0 · ADSP-SC598 · Linux · JTAG",
+    "skills": [
+      "yocto",
+      "kernel",
+      "devicetree",
+      "jtag",
+      "soc"
+    ],
+    "repo": null,
+    "problem": {
+      "en": "Bring board hardware and the Linux software stack into a coherent, debuggable system.",
+      "zh-Hant": "整合板端硬體與 Linux 軟體堆疊，形成一致且可除錯的系統。",
+      "zh-Hans": "整合板端硬件与 Linux 软件栈，形成一致且可调试的系统。",
+      "hi": "बोर्ड हार्डवेयर और Linux स्टैक को सुसंगत, डिबग करने योग्य सिस्टम में जोड़ें।",
+      "ja": "ボードとLinuxスタックを統合し、デバッグ可能な環境を構築。",
+      "ko": "보드와 Linux 스택을 통합해 디버깅 가능한 환경 구성.",
+      "de": "Board und Linux-Stack zu einem debuggbaren System integrieren.",
+      "fr": "Intégrer la carte et Linux dans un système débogable.",
+      "es": "Integrar la placa y Linux en un sistema depurable."
+    },
+    "architecture": {
+      "en": "The existing experience record covers Yocto BSP and recipe layers, SoC bring-up and driver integration on ADSP-SC598. Board descriptions, boot logs and hardware debugging are the key boundaries to inspect.",
+      "zh-Hant": "既有經歷涵蓋 ADSP-SC598 的 Yocto BSP 與配方層、SoC 啟動及驅動整合。板端描述、開機記錄與硬體除錯是主要檢查邊界。",
+      "zh-Hans": "现有经历涵盖 ADSP-SC598 的 Yocto BSP 与配方层、SoC 启动及驱动集成。板端描述、启动日志与硬件调试是主要检查边界。",
+      "hi": "दर्ज अनुभव में ADSP-SC598 पर Yocto BSP, recipe layers, SoC bring-up और driver integration हैं। बोर्ड विवरण, boot logs और hardware debugging मुख्य जाँच बिंदु हैं।",
+      "ja": "ADSP-SC598のYocto BSPとレシピレイヤー、ボード立ち上げ、ドライバ統合に取り組みました。ボード設定、起動ログ、ハードウェアデバッグを組み合わせています。",
+      "ko": "ADSP-SC598의 Yocto BSP와 레시피 레이어, 보드 브링업 및 드라이버 통합을 수행했습니다. 보드 설정, 부팅 로그 및 하드웨어 디버깅을 활용했습니다.",
+      "de": "Dokumentierte Beiträge: Yocto-BSP und Rezept-Layer, Board-Bring-up und Treiberintegration auf ADSP-SC598 mit Boardkonfiguration, Bootlogs und Hardwaredebugging.",
+      "fr": "Contributions documentées : BSP et couches Yocto, mise en service et intégration de pilotes sur ADSP-SC598, avec configuration matérielle, logs et débogage.",
+      "es": "Contribuciones documentadas: BSP y capas Yocto, puesta en marcha e integración de controladores en ADSP-SC598 mediante configuración de placa, registros y depuración."
+    }
+  },
+  {
+    "id": "wifi",
+    "name": {
+      "en": "USB Wi-Fi Driver Integration",
+      "zh-Hant": "USB Wi-Fi 驅動整合",
+      "zh-Hans": "USB Wi-Fi 驱动集成",
+      "hi": "USB Wi-Fi ड्राइवर इंटीग्रेशन",
+      "ja": "USB Wi-Fiドライバ統合",
+      "ko": "USB Wi-Fi 드라이버 통합",
+      "de": "USB-Wi-Fi-Treiberintegration",
+      "fr": "Intégration de pilote USB Wi-Fi",
+      "es": "Integración del controlador USB Wi-Fi"
+    },
+    "stack": "BCM4373 · brcmfmac · USB · Yocto",
+    "skills": [
+      "wifi",
+      "drivers",
+      "usb",
+      "yocto",
+      "jtag"
+    ],
+    "repo": null,
+    "problem": {
+      "en": "Integrate a BCM4373 USB wireless device with an embedded Linux audio platform.",
+      "zh-Hant": "將 BCM4373 USB 無線裝置整合至嵌入式 Linux 音訊平台。",
+      "zh-Hans": "将 BCM4373 USB 无线设备集成至嵌入式 Linux 音频平台。",
+      "hi": "BCM4373 USB वायरलेस डिवाइस को एम्बेडेड Linux ऑडियो प्लेटफ़ॉर्म में जोड़ें।",
+      "ja": "BCM4373 USB Wi-Fiを組み込みLinux音声プラットフォームへ統合。",
+      "ko": "BCM4373 USB Wi-Fi를 임베디드 Linux 오디오 플랫폼에 통합.",
+      "de": "BCM4373-USB-Wi-Fi in eine Embedded-Linux-Audioplattform integrieren.",
+      "fr": "Intégrer le Wi-Fi USB BCM4373 dans une plateforme audio Linux embarquée.",
+      "es": "Integrar Wi-Fi USB BCM4373 en una plataforma de audio Linux embebida."
+    },
+    "architecture": {
+      "en": "Recorded work includes brcmfmac porting and Yocto integration on ADSP-SC598. USB enumeration, firmware loading and network association form separate diagnostic stages.",
+      "zh-Hant": "已記錄工作包含 ADSP-SC598 的 brcmfmac 移植與 Yocto 整合。USB 列舉、韌體載入及網路關聯分別構成診斷階段。",
+      "zh-Hans": "已记录工作包含 ADSP-SC598 的 brcmfmac 移植与 Yocto 集成。USB 枚举、固件加载及网络关联分别构成诊断阶段。",
+      "hi": "दर्ज कार्य में ADSP-SC598 पर brcmfmac पोर्टिंग और Yocto इंटीग्रेशन हैं। USB enumeration, firmware loading और network association अलग निदान चरण हैं।",
+      "ja": "ADSP-SC598でbrcmfmac移植とYocto統合を担当。USB認識、ファームウェア読み込み、ネットワーク接続を段階別に調査します。",
+      "ko": "ADSP-SC598에서 brcmfmac 포팅과 Yocto 통합을 수행했습니다. USB 인식, 펌웨어 로딩 및 네트워크 연결을 단계별로 조사합니다.",
+      "de": "brcmfmac-Portierung und Yocto-Integration auf ADSP-SC598. USB-Erkennung, Firmware-Laden und Netzverbindung werden getrennt untersucht.",
+      "fr": "Portage brcmfmac et intégration Yocto sur ADSP-SC598, avec diagnostic distinct de la détection USB, du firmware et de la connexion réseau.",
+      "es": "Adaptación de brcmfmac e integración Yocto en ADSP-SC598, separando el diagnóstico de detección USB, carga de firmware y conexión de red."
+    }
+  },
+  {
+    "id": "audio",
+    "name": {
+      "en": "Linux Audio & Streaming",
+      "zh-Hant": "Linux 音訊與串流",
+      "zh-Hans": "Linux 音频与流媒体",
+      "hi": "Linux ऑडियो और स्ट्रीमिंग",
+      "ja": "Linux音声とストリーミング",
+      "ko": "Linux 오디오 및 스트리밍",
+      "de": "Linux-Audio und Streaming",
+      "fr": "Audio Linux et streaming",
+      "es": "Audio Linux y streaming"
+    },
+    "stack": "ALSA · SHARC · AirPlay · ADSP-SC598",
+    "skills": [
+      "audio",
+      "soc",
+      "usb",
+      "dma"
+    ],
+    "repo": null,
+    "problem": {
+      "en": "Understand audio paths across Linux, DSP processing and network streaming.",
+      "zh-Hant": "理解 Linux、DSP 處理與網路串流之間的音訊路徑。",
+      "zh-Hans": "理解 Linux、DSP 处理与网络流媒体之间的音频路径。",
+      "hi": "Linux, DSP processing और नेटवर्क स्ट्रीमिंग के बीच ऑडियो पथ समझें।",
+      "ja": "Linux、DSP、ネットワーク間の音声経路を統合・調査。",
+      "ko": "Linux, DSP 및 네트워크 간 오디오 경로 통합·분석.",
+      "de": "Audiopfade zwischen Linux, DSP und Netzwerk integrieren und untersuchen.",
+      "fr": "Intégrer et diagnostiquer les chemins audio entre Linux, DSP et réseau.",
+      "es": "Integrar y analizar rutas de audio entre Linux, DSP y red."
+    },
+    "architecture": {
+      "en": "The existing portfolio records SHARC-ALSA and AirPlay stream debugging. PCM routing, buffer boundaries and clocks are useful investigation points; USB-specific implementation details still need confirmation.",
+      "zh-Hant": "既有作品集記錄 SHARC-ALSA 與 AirPlay 串流除錯。PCM 路由、緩衝區邊界及時脈是調查重點；USB 專屬實作細節仍待確認。",
+      "zh-Hans": "现有作品集记录 SHARC-ALSA 与 AirPlay 流调试。PCM 路由、缓冲区边界及时钟是调查重点；USB 专属实现细节仍待确认。",
+      "hi": "मौजूदा पोर्टफोलियो में SHARC-ALSA और AirPlay stream debugging दर्ज है। PCM routing, buffer boundaries और clocks जाँच बिंदु हैं; USB-विशिष्ट कार्यान्वयन की पुष्टि शेष है।",
+      "ja": "SHARC-ALSAとAirPlayストリームのデバッグ経験を記載。PCM経路、バッファ境界、クロックを調査対象とします。",
+      "ko": "SHARC-ALSA와 AirPlay 스트림 디버깅 경험이 기록되어 있습니다. PCM 경로, 버퍼 경계 및 클록을 조사합니다.",
+      "de": "Dokumentierte Erfahrung mit SHARC-ALSA und AirPlay-Stream-Debugging, mit Fokus auf PCM-Pfade, Puffergrenzen und Takte.",
+      "fr": "Expérience documentée en débogage SHARC-ALSA et AirPlay, portant sur les chemins PCM, buffers et horloges.",
+      "es": "Experiencia documentada en depuración SHARC-ALSA y AirPlay, centrada en rutas PCM, buffers y relojes."
+    }
+  },
+  {
+    "id": "pdf-tutor",
+    "name": {
+      "en": "PDF Tutor",
+      "zh-Hant": "PDF Tutor",
+      "zh-Hans": "PDF Tutor",
+      "hi": "PDF Tutor",
+      "ja": "PDF Tutor",
+      "ko": "PDF Tutor",
+      "de": "PDF Tutor",
+      "fr": "PDF Tutor",
+      "es": "PDF Tutor"
+    },
+    "stack": "Python · Tkinter · Ollama · PDF",
+    "skills": [
+      "python",
+      "pdf",
+      "llm"
+    ],
+    "repo": "pdf-tutor",
+    "problem": {
+      "en": "Turn technical PDF material into multiple forms of study and revision.",
+      "zh-Hant": "將技術 PDF 內容轉為多種學習與複習方式。",
+      "zh-Hans": "将技术 PDF 内容转为多种学习与复习方式。",
+      "hi": "तकनीकी PDF सामग्री को अलग-अलग अध्ययन और पुनरावृत्ति रूपों में बदलें।",
+      "ja": "技術PDFを複数の学習・復習形式に変換。",
+      "ko": "기술 PDF를 다양한 학습·복습 형식으로 변환.",
+      "de": "Technische PDFs für verschiedene Lern- und Wiederholungsformen aufbereiten.",
+      "fr": "Transformer les PDF techniques en différents supports d’étude.",
+      "es": "Transformar PDF técnicos en distintos formatos de estudio."
+    },
+    "architecture": {
+      "en": "A desktop application organizes chapters into visual, auditory, reading/writing and practical study modes. Local Ollama support and Anki/Markdown exports are described in the existing portfolio.",
+      "zh-Hant": "桌面應用程式依視覺、聽覺、讀寫及實作模式整理章節。既有作品集記錄本機 Ollama 支援及 Anki/Markdown 匯出。",
+      "zh-Hans": "桌面应用按视觉、听觉、读写及实践模式整理章节。现有作品集记录本地 Ollama 支持及 Anki/Markdown 导出。",
+      "hi": "डेस्कटॉप ऐप अध्यायों को दृश्य, श्रवण, पढ़ने/लिखने और व्यावहारिक अध्ययन में बाँटता है। स्थानीय Ollama और Anki/Markdown export मौजूदा पोर्टफोलियो में दर्ज हैं।",
+      "ja": "Python/Tkinterのデスクトップツール。章を視覚・音声・読み書き・実践形式に整理し、OllamaとAnki/Markdown出力を利用します。",
+      "ko": "Python/Tkinter 데스크톱 도구입니다. 장을 시각·청각·읽기·실습 형식으로 구성하며 Ollama와 Anki/Markdown 내보내기를 지원합니다.",
+      "de": "Python/Tkinter-Desktopwerkzeug mit visuellen, auditiven, schriftlichen und praktischen Lernformen, Ollama sowie Anki/Markdown-Export.",
+      "fr": "Outil de bureau Python/Tkinter offrant des modes visuel, auditif, écrit et pratique, avec Ollama et export Anki/Markdown.",
+      "es": "Herramienta de escritorio Python/Tkinter con modos visual, auditivo, escrito y práctico, Ollama y exportación Anki/Markdown."
+    }
+  },
+  {
+    "id": "yt-dubber",
+    "name": {
+      "en": "YouTube Dubber",
+      "zh-Hant": "YouTube Dubber",
+      "zh-Hans": "YouTube Dubber",
+      "hi": "YouTube Dubber",
+      "ja": "YouTube Dubber",
+      "ko": "YouTube Dubber",
+      "de": "YouTube Dubber",
+      "fr": "YouTube Dubber",
+      "es": "YouTube Dubber"
+    },
+    "stack": "Python · Electron · Whisper · edge-TTS · mpv",
+    "skills": [
+      "python",
+      "llm"
+    ],
+    "repo": "youtube-dubber",
+    "problem": {
+      "en": "Translate and synthesize video speech while keeping playback aligned.",
+      "zh-Hant": "翻譯並合成影片語音，同時維持播放同步。",
+      "zh-Hans": "翻译并合成视频语音，同时维持播放同步。",
+      "hi": "प्लेबैक तालमेल रखते हुए वीडियो भाषण का अनुवाद और संश्लेषण करें।",
+      "ja": "動画の音声を翻訳・合成し、再生と同期。",
+      "ko": "영상 음성을 번역·합성하고 재생과 동기화.",
+      "de": "Videosprache übersetzen, synthetisieren und mit der Wiedergabe synchronisieren.",
+      "fr": "Traduire et synthétiser la parole vidéo en synchronisant la lecture.",
+      "es": "Traducir y sintetizar voz de vídeo manteniendo la sincronización."
+    },
+    "architecture": {
+      "en": "The recorded pipeline retrieves captions or transcribes speech, translates segments, synthesizes audio and plays through mpv. Cached segments reduce repeated processing.",
+      "zh-Hant": "已記錄流程擷取字幕或轉錄語音、翻譯片段、合成音訊並透過 mpv 播放；快取片段可減少重複處理。",
+      "zh-Hans": "已记录流程获取字幕或转录语音、翻译片段、合成音频并通过 mpv 播放；缓存片段可减少重复处理。",
+      "hi": "दर्ज पाइपलाइन captions लेती या speech transcribe करती है, segments अनुवाद करती है, ऑडियो बनाती है और mpv से चलाती है। cache दोबारा प्रोसेसिंग घटाता है।",
+      "ja": "字幕取得または文字起こし、区間翻訳、音声合成、mpv再生のパイプライン。区間キャッシュで再処理を削減します。",
+      "ko": "자막 수집 또는 전사, 구간 번역, 음성 합성 및 mpv 재생 파이프라인입니다. 구간 캐시로 재처리를 줄입니다.",
+      "de": "Pipeline aus Untertiteln oder Transkription, Segmentübersetzung, Sprachsynthese und mpv-Wiedergabe. Segment-Caches vermeiden Wiederholungsarbeit.",
+      "fr": "Pipeline de sous-titres ou transcription, traduction par segments, synthèse vocale et lecture mpv. Un cache limite le retraitement.",
+      "es": "Flujo de subtítulos o transcripción, traducción por segmentos, síntesis de voz y reproducción mpv. La caché reduce el reprocesamiento."
+    }
+  },
+  {
+    "id": "mongo-pkg",
+    "name": {
+      "en": "MongoDB Connector",
+      "zh-Hant": "MongoDB Connector",
+      "zh-Hans": "MongoDB Connector",
+      "hi": "MongoDB Connector",
+      "ja": "MongoDB Connector",
+      "ko": "MongoDB Connector",
+      "de": "MongoDB Connector",
+      "fr": "MongoDB Connector",
+      "es": "MongoDB Connector"
+    },
+    "stack": "Python · MongoDB Atlas · pytest · tox",
+    "skills": [
+      "python",
+      "ci"
+    ],
+    "repo": "mongodb_connectorpkg",
+    "problem": {
+      "en": "Make repeated MongoDB CRUD operations easier to reuse and test.",
+      "zh-Hant": "讓重複的 MongoDB CRUD 操作更容易重用與測試。",
+      "zh-Hans": "让重复的 MongoDB CRUD 操作更容易复用与测试。",
+      "hi": "दोहराए MongoDB CRUD कार्यों को पुनः उपयोग और परीक्षण में आसान बनाएँ।",
+      "ja": "MongoDB CRUD操作を再利用・テストしやすく整理。",
+      "ko": "MongoDB CRUD 작업의 재사용 및 테스트를 단순화.",
+      "de": "MongoDB-CRUD-Operationen wiederverwendbar und testbar gestalten.",
+      "fr": "Rendre les opérations CRUD MongoDB réutilisables et testables.",
+      "es": "Facilitar la reutilización y prueba de operaciones CRUD MongoDB."
+    },
+    "architecture": {
+      "en": "The mymongoo-automate package wraps insert, find, update and delete operations behind a Python interface. Packaging and tests use pyproject.toml, tox and pytest/unittest.",
+      "zh-Hant": "mymongoo-automate 套件透過 Python 介面封裝新增、查詢、更新及刪除操作；封裝與測試使用 pyproject.toml、tox 及 pytest/unittest。",
+      "zh-Hans": "mymongoo-automate 包通过 Python 接口封装插入、查询、更新及删除操作；打包与测试使用 pyproject.toml、tox 及 pytest/unittest。",
+      "hi": "mymongoo-automate पैकेज Python इंटरफ़ेस में insert, find, update और delete समेटता है। packaging और tests में pyproject.toml, tox और pytest/unittest हैं।",
+      "ja": "mymongoo-automateはPythonで挿入・検索・更新・削除を提供。pyproject.tomlによるパッケージ化とtox、pytest/unittestを使用します。",
+      "ko": "mymongoo-automate는 Python으로 삽입·조회·수정·삭제를 제공합니다. pyproject.toml 패키징과 tox, pytest/unittest를 사용합니다.",
+      "de": "mymongoo-automate kapselt Einfügen, Suchen, Aktualisieren und Löschen in Python. Paketierung mit pyproject.toml; Tests mit tox und pytest/unittest.",
+      "fr": "mymongoo-automate expose insertion, recherche, mise à jour et suppression en Python. Packaging pyproject.toml et tests tox, pytest/unittest.",
+      "es": "mymongoo-automate ofrece inserción, búsqueda, actualización y borrado en Python. Empaquetado con pyproject.toml y pruebas tox, pytest/unittest."
+    }
+  }
+]

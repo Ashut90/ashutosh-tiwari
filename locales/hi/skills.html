@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>कौशल · Ashutosh Tiwari</title>
+<meta name="description" content="एम्बेडेड सॉफ़्टवेयर इंजीनियर — Embedded Linux | Firmware | BSP | Device Drivers | सिस्टम सत्यापन | ऑटोमेशन">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/skills.html">
+<meta property="og:title" content="कौशल · Ashutosh Tiwari">
+<meta property="og:description" content="Embedded Linux | Firmware | BSP | Device Drivers | सिस्टम सत्यापन | ऑटोमेशन">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "एम्बेडेड सॉफ़्टवेयर इंजीनियर", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/skills.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/skills.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/skills.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/skills.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/skills.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/skills.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/skills.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/skills.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/skills.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/skills.html">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/skills.css">
+<link rel="stylesheet" href="../../css/v2.css">
+</head>
+<body data-page="skills" data-root="../../">
+<a class="skip-link" href="#main">मुख्य सामग्री पर जाएँ</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>एम्बेडेड सॉफ़्टवेयर इंजीनियर</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">भाषा</label>
+<select id="language">
+<option value="en">English</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="hi" selected>हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="एनिमेशन रोकें" data-off="एनिमेशन चलाएँ">एनिमेशन रोकें</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">CV देखें</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">मेन्यू</button>
+<nav id="primary-nav" aria-label="इंजीनियरिंग स्टैक देखें">
+<a href="index.html">मुखपृष्ठ</a>
+<a href="about.html">परिचय</a>
+<a href="skills.html" aria-current="page">कौशल</a>
+<a href="about.html#experience">अनुभव</a>
+<a href="projects.html">परियोजनाएँ</a>
+<a href="resume.html">अनुभव</a>
+<a href="contact.html">संपर्क</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">$ lsmod --explore</p>
+<h1>कौशल</h1>
+</header>
+<p class="lead">किसी चिप को चुनकर उसका उपयोग और जुड़ी तकनीक देखें। टूल के नाम से भी खोजें।</p>
+<div class="skill-filters">
+<label>तकनीक, टूल या उपयोग खोजें<input type="search" id="skill-search">
+</label>
+<label>श्रेणी<select id="skill-category">
+<option value="all">सभी श्रेणियाँ</option>
+<option value="kernel">Kernel और BSP</option>
+<option value="hardware">हार्डवेयर और इंटरफ़ेस</option>
+<option value="software">सॉफ़्टवेयर और ऑटोमेशन</option>
+<option value="validation">सत्यापन और DevOps</option>
+<option value="ai">AI और इंजीनियरिंग टूल</option>
+</select>
+</label>
+</div>
+<p id="skill-count" aria-live="polite">
+</p>
+<p id="skill-empty" hidden>कोई कौशल नहीं मिला। दूसरा शब्द खोजें।</p>
+<svg id="pcb-traces" aria-hidden="true">
+</svg>
+<div class="skills-map">
+<details class="skill-node" id="yocto" data-category="kernel" data-related="kernel devicetree uboot">
+<summary class="skill-chip">Yocto / OpenEmbedded<span>Kernel और BSP</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>दर्ज कार्य: ADSP-SC598 पर Yocto 5.0 BSP और recipe layers, Linux board bring-up और device-tree इंटीग्रेशन।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>रेसिपी और लेयर से दोहराने योग्य Linux इमेज बनाएँ; पैकेज और बोर्ड सपोर्ट अनुकूलित करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>BitBake, OpenEmbedded, Linux</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#kernel">Linux Kernel</a>
+<a href="#devicetree">Device Tree</a>
+<a href="#uboot">U-Boot</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="kernel" data-category="kernel" data-related="drivers dma devicetree">
+<summary class="skill-chip">Linux Kernel<span>Kernel और BSP</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>दर्ज कार्य: ADSP-SC598 पर Yocto 5.0 BSP और recipe layers, Linux board bring-up और device-tree इंटीग्रेशन।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>प्रोसेस, मेमोरी और हार्डवेयर संसाधन सँभालें; लक्ष्य बोर्ड के लिए OS कॉन्फ़िगर और डिबग करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>dmesg, Kconfig, make</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#drivers">Device Drivers</a>
+<a href="#dma">DMA / Interrupts</a>
+<a href="#devicetree">Device Tree</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="drivers" data-category="kernel" data-related="kernel usb jtag">
+<summary class="skill-chip">Device Drivers<span>Kernel और BSP</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>दर्ज कार्य: ADSP-SC598 प्लेटफ़ॉर्म पर BCM4373 USB Wi-Fi bring-up और brcmfmac driver पोर्टिंग।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>कर्नेल सबसिस्टम को हार्डवेयर से जोड़ें; probing, I/O और संसाधन सफ़ाई लागू करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Linux, C, sysfs</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#kernel">Linux Kernel</a>
+<a href="#usb">USB</a>
+<a href="#jtag">JTAG / GDB</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">USB Wi-Fi ड्राइवर इंटीग्रेशन</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="wifi" data-category="kernel" data-related="usb drivers network">
+<summary class="skill-chip">brcmfmac / Wi-Fi<span>Kernel और BSP</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>दर्ज कार्य: ADSP-SC598 प्लेटफ़ॉर्म पर BCM4373 USB Wi-Fi bring-up और brcmfmac driver पोर्टिंग।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>Broadcom full-MAC वायरलेस डिवाइस जोड़ें; firmware loading, association और कनेक्टिविटी जाँचें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>brcmfmac, iw, dmesg</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#usb">USB</a>
+<a href="#drivers">Device Drivers</a>
+<a href="#network">Networking / iperf3</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">USB Wi-Fi ड्राइवर इंटीग्रेशन</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="devicetree" data-category="kernel" data-related="drivers yocto uboot">
+<summary class="skill-chip">Device Tree<span>Kernel और BSP</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>दर्ज कार्य: ADSP-SC598 पर Yocto 5.0 BSP और recipe layers, Linux board bring-up और device-tree इंटीग्रेशन।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>OS को बोर्ड हार्डवेयर का वर्णन दें; peripherals, clocks और pin multiplexing कॉन्फ़िगर करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>dtc, DTS, Linux</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#drivers">Device Drivers</a>
+<a href="#yocto">Yocto / OpenEmbedded</a>
+<a href="#uboot">U-Boot</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="uboot" data-category="kernel" data-related="devicetree kernel">
+<summary class="skill-chip">U-Boot<span>Kernel और BSP</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">अनुभव की पुष्टि शेष</p>
+<p>यह संबंधित तकनीक है; प्रमाण के बिना व्यक्तिगत उपयोग का दावा नहीं किया गया है।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>बोर्ड आरंभ करके OS लोड करें; boot arguments और image loading जाँचें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>U-Boot, serial console</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#devicetree">Device Tree</a>
+<a href="#kernel">Linux Kernel</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="audio" data-category="kernel" data-related="soc dma usb">
+<summary class="skill-chip">ALSA / ASoC<span>Kernel और BSP</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>मौजूदा पोर्टफोलियो में SHARC-ALSA और AirPlay stream debugging दर्ज है। PCM routing, buffer boundaries और clocks जाँच बिंदु हैं; USB-विशिष्ट कार्यान्वयन की पुष्टि शेष है।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>Linux ऑडियो इंटरफ़ेस और SoC ऑडियो इंटीग्रेशन दें; PCM paths, clocks और routing जाँचें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>ALSA, aplay, arecord</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#soc">ADSP-SC598 / SHARC</a>
+<a href="#dma">DMA / Interrupts</a>
+<a href="#usb">USB</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#audio">Linux ऑडियो और स्ट्रीमिंग</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="soc" data-category="hardware" data-related="yocto audio jtag">
+<summary class="skill-chip">ADSP-SC598 / SHARC<span>हार्डवेयर और इंटरफ़ेस</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>ADSP-SC598 पर USB Wi-Fi इंटीग्रेशन, Yocto BSP, brcmfmac पोर्टिंग, JTAG/GDB डिबगिंग और Python सत्यापन।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>एप्लिकेशन प्रोसेसिंग और DSP कार्य जोड़ें; बोर्ड सॉफ़्टवेयर और ऑडियो डेटा पथ एकीकृत करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Yocto, JTAG, ALSA</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#yocto">Yocto / OpenEmbedded</a>
+<a href="#audio">ALSA / ASoC</a>
+<a href="#jtag">JTAG / GDB</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#audio">Linux ऑडियो और स्ट्रीमिंग</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="arm" data-category="hardware" data-related="c dma jtag">
+<summary class="skill-chip">ARM Cortex-M<span>हार्डवेयर और इंटरफ़ेस</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>मौजूदा अनुभव में ARM Cortex-M4 बूटलोडर, interrupt handling, DMA और memory management दर्ज हैं।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>माइक्रोकंट्रोलर firmware चलाएँ; exceptions, peripherals और interrupt व्यवहार सँभालें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Embedded C, GDB, JTAG</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#c">C / Embedded C</a>
+<a href="#dma">DMA / Interrupts</a>
+<a href="#jtag">JTAG / GDB</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="usb" data-category="hardware" data-related="drivers wifi audio">
+<summary class="skill-chip">USB<span>हार्डवेयर और इंटरफ़ेस</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>दर्ज कार्य: ADSP-SC598 प्लेटफ़ॉर्म पर BCM4373 USB Wi-Fi bring-up और brcmfmac driver पोर्टिंग।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>enumeration और endpoints से होस्ट और डिवाइस जोड़ें; ट्रांसफ़र और पहचान की समस्याएँ जाँचें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>lsusb, usbmon, Linux</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#drivers">Device Drivers</a>
+<a href="#wifi">brcmfmac / Wi-Fi</a>
+<a href="#audio">ALSA / ASoC</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">USB Wi-Fi ड्राइवर इंटीग्रेशन</a>
+<a href="projects.html#audio">Linux ऑडियो और स्ट्रीमिंग</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="interfaces" data-category="hardware" data-related="devicetree arm drivers">
+<summary class="skill-chip">I2C / SPI / UART / GPIO<span>हार्डवेयर और इंटरफ़ेस</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">अनुभव की पुष्टि शेष</p>
+<p>यह संबंधित तकनीक है; प्रमाण के बिना व्यक्तिगत उपयोग का दावा नहीं किया गया है।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>सीरियल बस और डिजिटल पिन से peripheral संचार, बोर्ड नियंत्रण और debug console चलाएँ।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Logic analyzer, serial console</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#devicetree">Device Tree</a>
+<a href="#arm">ARM Cortex-M</a>
+<a href="#drivers">Device Drivers</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="dma" data-category="hardware" data-related="arm kernel audio">
+<summary class="skill-chip">DMA / Interrupts<span>हार्डवेयर और इंटरफ़ेस</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>मौजूदा अनुभव में ARM Cortex-M4 बूटलोडर, interrupt handling, DMA और memory management दर्ज हैं।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>कम CPU हस्तक्षेप से डेटा स्थानांतरित करें और हार्डवेयर इवेंट पर प्रतिक्रिया दें; buffers और interrupt handlers सँभालें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Embedded C, GDB</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#arm">ARM Cortex-M</a>
+<a href="#kernel">Linux Kernel</a>
+<a href="#audio">ALSA / ASoC</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="jtag" data-category="hardware" data-related="arm drivers soc">
+<summary class="skill-chip">JTAG / GDB<span>हार्डवेयर और इंटरफ़ेस</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>ADSP-SC598 पर USB Wi-Fi इंटीग्रेशन, Yocto BSP, brcmfmac पोर्टिंग, JTAG/GDB डिबगिंग और Python सत्यापन।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>लक्ष्य execution और memory देखें; breakpoints और हार्डवेयर एक्सेस से firmware दोष अलग करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>GDB, hardware debugger</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#arm">ARM Cortex-M</a>
+<a href="#drivers">Device Drivers</a>
+<a href="#soc">ADSP-SC598 / SHARC</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+<a href="projects.html#wifi">USB Wi-Fi ड्राइवर इंटीग्रेशन</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="c" data-category="software" data-related="arm drivers dma">
+<summary class="skill-chip">C / Embedded C<span>सॉफ़्टवेयर और ऑटोमेशन</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>मौजूदा अनुभव में ARM Cortex-M4 बूटलोडर, interrupt handling, DMA और memory management दर्ज हैं।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>लो-लेवल नियंत्रण और डेटा संरचना लिखें; firmware, register access और resource ownership लागू करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>GCC, GDB, make</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#arm">ARM Cortex-M</a>
+<a href="#drivers">Device Drivers</a>
+<a href="#dma">DMA / Interrupts</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="python" data-category="software" data-related="validation ci api">
+<summary class="skill-chip">Python / Pytest<span>सॉफ़्टवेयर और ऑटोमेशन</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>Android AI डिवाइस के लिए Python सत्यापन, ADB से GPS API परीक्षण और Linux CI/CD वर्कफ़्लो।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>fixtures और assertions से दोहराए जाने वाले परीक्षण स्वचालित करें; लॉग, API और हार्डवेयर वर्कफ़्लो जाँचें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Python, pytest, tox</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#validation">Embedded System Validation</a>
+<a href="#ci">Jenkins / CI/CD</a>
+<a href="#api">API Testing / Postman</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+<a href="projects.html#mongo-pkg">MongoDB Connector</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="cpp" data-category="software" data-related="c python">
+<summary class="skill-chip">C++<span>सॉफ़्टवेयर और ऑटोमेशन</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>Python और C++ से CNN पैटर्न पहचान, सिग्नल प्रोसेसिंग और डेटा पाइपलाइन विकास।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>सिस्टम सॉफ़्टवेयर में typed abstractions और resource lifetimes उपयोग करें; डेटा प्रोसेसिंग और native components बनाएँ।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>C++, compiler, debugger</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#c">C / Embedded C</a>
+<a href="#python">Python / Pytest</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="shell" data-category="software" data-related="yocto ci network">
+<summary class="skill-chip">Bash / Linux CLI<span>सॉफ़्टवेयर और ऑटोमेशन</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>Android AI डिवाइस के लिए Python सत्यापन, ADB से GPS API परीक्षण और Linux CI/CD वर्कफ़्लो।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>निरीक्षण और ऑटोमेशन के लिए कमांड-लाइन टूल जोड़ें; लॉग एकत्र करें और बिल्ड वर्कफ़्लो चलाएँ।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Bash, grep, journalctl</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#yocto">Yocto / OpenEmbedded</a>
+<a href="#ci">Jenkins / CI/CD</a>
+<a href="#network">Networking / iperf3</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="web" data-category="software" data-related="python sqlite api">
+<summary class="skill-chip">Flask / FastAPI<span>सॉफ़्टवेयर और ऑटोमेशन</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>EAEDK में FastAPI दर्ज है। Flask मूल कौशल सूची में है, लेकिन उसका विशिष्ट कार्यान्वयन सत्यापित नहीं है।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>HTTP सेवाओं से Python कार्यक्षमता उपलब्ध करें; request validation और API contracts परिभाषित करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Python, HTTP, OpenAPI</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#sqlite">SQLite</a>
+<a href="#api">API Testing / Postman</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="sqlite" data-category="software" data-related="python web">
+<summary class="skill-chip">SQLite<span>सॉफ़्टवेयर और ऑटोमेशन</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>deterministic validation और risk engines स्थानीय चलती हैं। वैकल्पिक Ollama मॉडल सत्यापन सीमा के बाहर परिणाम समझाता है। दर्ज सुविधाओं में बोर्ड प्रोफ़ाइल, boot-log जाँच और build-file export हैं।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>एम्बेडेड transactional database में संरचित डेटा रखें; अलग सर्वर के बिना स्थानीय एप्लिकेशन स्थिति क्वेरी करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>SQL, Python sqlite3</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#web">Flask / FastAPI</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="validation" data-category="validation" data-related="python android ci">
+<summary class="skill-chip">Embedded System Validation<span>सत्यापन और DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>Android AI डिवाइस के लिए Python सत्यापन, ADB से GPS API परीक्षण और Linux CI/CD वर्कफ़्लो।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>एकीकृत हार्डवेयर और सॉफ़्टवेयर को अपेक्षित व्यवहार से जाँचें; विफलता दोहराएँ और regression दर्ज करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Python, logs, test plans</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#android">Android / ADB</a>
+<a href="#ci">Jenkins / CI/CD</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="android" data-category="validation" data-related="validation python">
+<summary class="skill-chip">Android / ADB<span>सत्यापन और DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>Android AI डिवाइस के लिए Python सत्यापन, ADB से GPS API परीक्षण और Linux CI/CD वर्कफ़्लो।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>debug bridge से Android डिवाइस जाँचें; लॉग एकत्र करें और एप्लिकेशन या सिस्टम जाँच स्वचालित करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>ADB, logcat, Python</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#validation">Embedded System Validation</a>
+<a href="#python">Python / Pytest</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="git" data-category="validation" data-related="ci yocto">
+<summary class="skill-chip">Git / Gerrit<span>सत्यापन और DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">अनुभव की पुष्टि शेष</p>
+<p>यह संबंधित तकनीक है; प्रमाण के बिना व्यक्तिगत उपयोग का दावा नहीं किया गया है।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>बदलाव ट्रैक करें और patches की समीक्षा करें; विकास इतिहास और समीक्षा किए योगदान सुरक्षित रखें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Git, Gerrit</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#ci">Jenkins / CI/CD</a>
+<a href="#yocto">Yocto / OpenEmbedded</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+<a href="projects.html#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="ci" data-category="validation" data-related="git python validation">
+<summary class="skill-chip">Jenkins / CI/CD<span>सत्यापन और DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">अनुभव की पुष्टि शेष</p>
+<p>यह संबंधित तकनीक है; प्रमाण के बिना व्यक्तिगत उपयोग का दावा नहीं किया गया है।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>बदलाव के बाद बिल्ड और जाँच स्वचालित चलाएँ; release gates दोहराने योग्य और स्पष्ट बनाएँ।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Jenkins, Git, test runners</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#git">Git / Gerrit</a>
+<a href="#python">Python / Pytest</a>
+<a href="#validation">Embedded System Validation</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#mongo-pkg">MongoDB Connector</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="api" data-category="validation" data-related="web python validation">
+<summary class="skill-chip">API Testing / Postman<span>सत्यापन और DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">अनुभव की पुष्टि शेष</p>
+<p>यह संबंधित तकनीक है; प्रमाण के बिना व्यक्तिगत उपयोग का दावा नहीं किया गया है।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>API contracts, errors और authorization जाँचें; नियंत्रित इनपुट से endpoints परखें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>HTTP, Postman, pytest</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#web">Flask / FastAPI</a>
+<a href="#python">Python / Pytest</a>
+<a href="#validation">Embedded System Validation</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="network" data-category="validation" data-related="wifi usb shell">
+<summary class="skill-chip">Networking / iperf3<span>सत्यापन और DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">अनुभव की पुष्टि शेष</p>
+<p>यह संबंधित तकनीक है; प्रमाण के बिना व्यक्तिगत उपयोग का दावा नहीं किया गया है।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>addressing, routing और throughput जाँचें; link दोष को transport या application व्यवहार से अलग करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>ip, iw, iperf3</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#wifi">brcmfmac / Wi-Fi</a>
+<a href="#usb">USB</a>
+<a href="#shell">Bash / Linux CLI</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">USB Wi-Fi ड्राइवर इंटीग्रेशन</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="llm" data-category="ai" data-related="evaluation python">
+<summary class="skill-chip">Ollama / Local LLMs<span>AI और इंजीनियरिंग टूल</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">व्यावहारिक अनुभव</p>
+<p>deterministic validation और risk engines स्थानीय चलती हैं। वैकल्पिक Ollama मॉडल सत्यापन सीमा के बाहर परिणाम समझाता है। दर्ज सुविधाओं में बोर्ड प्रोफ़ाइल, boot-log जाँच और build-file export हैं।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>सहायता के लिए भाषा मॉडल स्थानीय रूप से चलाएँ; जनरेट किए विवरण को deterministic checks से अलग रखें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Ollama, Python</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#evaluation">AI Model Evaluation</a>
+<a href="#python">Python / Pytest</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+<a href="projects.html#pdf-tutor">PDF Tutor</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="pdf" data-category="ai" data-related="python llm">
+<summary class="skill-chip">PyMuPDF<span>AI और इंजीनियरिंग टूल</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">अनुभव की पुष्टि शेष</p>
+<p>यह संबंधित तकनीक है; प्रमाण के बिना व्यक्तिगत उपयोग का दावा नहीं किया गया है।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>PDF से पाठ और पृष्ठ संरचना निकालें; खोज और शिक्षण टूल के लिए सामग्री तैयार करें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Python, PDF</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#llm">Ollama / Local LLMs</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#pdf-tutor">PDF Tutor</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="evaluation" data-category="ai" data-related="llm python validation">
+<summary class="skill-chip">AI Model Evaluation<span>AI और इंजीनियरिंग टूल</span>
+</summary>
+<div class="skill-description">
+<h3>अनुभव वर्गीकरण</h3>
+<p class="classification">अनुभव की पुष्टि शेष</p>
+<p>यह संबंधित तकनीक है; प्रमाण के बिना व्यक्तिगत उपयोग का दावा नहीं किया गया है।</p>
+<h3>इंजीनियरिंग उद्देश्य और उपयोग</h3>
+<p>परिभाषित मामलों से मॉडल व्यवहार जाँचें; आउटपुट गुणवत्ता और दोहराने योग्य इंजीनियरिंग तथ्यों में अंतर रखें।</p>
+<a href="resume.html">दर्ज उपयोग</a>
+<h3>संबंधित टूल</h3>
+<p>Test datasets, Python</p>
+<h3>संबंधित कौशल</h3>
+<div class="tag-list">
+<a href="#llm">Ollama / Local LLMs</a>
+<a href="#python">Python / Pytest</a>
+<a href="#validation">Embedded System Validation</a>
+</div>
+<h3>संबंधित परियोजनाएँ</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+</div>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">Ashutosh को संदेश भेजें</button>
+<section id="chat-panel" class="chat-panel" aria-label="Ashutosh को संदेश भेजें" hidden data-ready="आप संदेश भेज सकते हैं। उत्तर यहाँ दिखेंगे; जवाब आने में समय लग सकता है।" data-error="कनेक्शन उपलब्ध नहीं। ड्राफ़्ट सुरक्षित है। फिर कोशिश करें या ईमेल करें।" data-sending="भेज रहे हैं…" data-sent="Ashutosh के Telegram पर पहुँच गया।">
+<div class="chat-heading">
+<h2>Ashutosh को संदेश भेजें</h2>
+<button type="button" id="chat-close" aria-label="बंद करें">×</button>
+</div>
+<p id="chat-status" role="status">लाइव मैसेजिंग उपलब्ध नहीं है। कृपया ईमेल उपयोग करें।</p>
+<p>
+<a href="mailto:ash945512@gmail.com">ईमेल लिखें</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">नाम</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">ईमेल (वैकल्पिक)</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">आपका संदेश</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">आपका नाम और संदेश Telegram के माध्यम से Ashutosh के साथ साझा किए जाते हैं। ईमेल वैकल्पिक है। वेबसाइट की प्रतियाँ 7 दिनों बाद समाप्त होती हैं; Telegram की प्रतियों के लिए अलग प्रतिधारण नीति है। संवेदनशील जानकारी साझा न करें।</p>
+<button type="submit" id="chat-send">संदेश भेजें</button>
+<button type="button" id="chat-delete">बातचीत हटाएँ</button>
+</form>
+<button type="button" id="chat-retry" hidden>फिर कनेक्ट करें</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>हार्डवेयर पर आधारित। सॉफ़्टवेयर से सत्यापित।</span>
+<a href="contact.html">संपर्क</a>
+</footer>
+<script src="../../js/matrix.js">
+</script>
+<script src="../../js/site.js">
+</script>
+<script src="../../js/chat-config.js">
+</script>
+<script src="../../js/chat.js">
+</script>
+<script src="../../js/skills.js">
+</script>
+</body>
+</html>

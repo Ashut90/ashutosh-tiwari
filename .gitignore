@@ -1,0 +1,13 @@
+.DS_Store
+.vs/
+__pycache__/
+node_modules/
+test-results/
+playwright-report/
+
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+artifacts/

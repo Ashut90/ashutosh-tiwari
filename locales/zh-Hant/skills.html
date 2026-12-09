@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術能力 · Ashutosh Tiwari</title>
+<meta name="description" content="嵌入式軟體工程師 — 嵌入式 Linux | 韌體 | BSP | 裝置驅動 | 系統驗證 | 自動化">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/skills.html">
+<meta property="og:title" content="技術能力 · Ashutosh Tiwari">
+<meta property="og:description" content="嵌入式 Linux | 韌體 | BSP | 裝置驅動 | 系統驗證 | 自動化">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "嵌入式軟體工程師", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/skills.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/skills.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/skills.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/skills.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/skills.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/skills.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/skills.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/skills.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/skills.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/skills.html">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/skills.css">
+<link rel="stylesheet" href="../../css/v2.css">
+</head>
+<body data-page="skills" data-root="../../">
+<a class="skip-link" href="#main">跳至主要內容</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>嵌入式軟體工程師</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">語言</label>
+<select id="language">
+<option value="en">English</option>
+<option value="zh-Hant" selected>繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="hi">हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="暫停動畫" data-off="恢復動畫">暫停動畫</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">查看履歷</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">選單</button>
+<nav id="primary-nav" aria-label="探索工程技術堆疊">
+<a href="index.html">首頁</a>
+<a href="about.html">關於我</a>
+<a href="skills.html" aria-current="page">技術能力</a>
+<a href="about.html#experience">工作經歷</a>
+<a href="projects.html">專案</a>
+<a href="resume.html">履歷</a>
+<a href="contact.html">聯絡</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">$ lsmod --explore</p>
+<h1>技術能力</h1>
+</header>
+<p class="lead">選取晶片以查看用途與關聯技術；搜尋也支援工具名稱。</p>
+<div class="skill-filters">
+<label>搜尋技術、工具或應用<input type="search" id="skill-search">
+</label>
+<label>類別<select id="skill-category">
+<option value="all">所有類別</option>
+<option value="kernel">核心與 BSP</option>
+<option value="hardware">硬體與介面</option>
+<option value="software">軟體與自動化</option>
+<option value="validation">驗證與 DevOps</option>
+<option value="ai">AI 與工程工具</option>
+</select>
+</label>
+</div>
+<p id="skill-count" aria-live="polite">
+</p>
+<p id="skill-empty" hidden>找不到符合的技術，請嘗試其他關鍵字。</p>
+<svg id="pcb-traces" aria-hidden="true">
+</svg>
+<div class="skills-map">
+<details class="skill-node" id="yocto" data-category="kernel" data-related="kernel devicetree uboot">
+<summary class="skill-chip">Yocto / OpenEmbedded<span>核心與 BSP</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>已記錄工作：ADSP-SC598 的 Yocto 5.0 BSP 與配方層、Linux 開發板啟動及裝置樹整合。</p>
+<h3>工程用途與應用</h3>
+<p>透過配方與層建置可重現的 Linux 映像，客製套件與開發板支援。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>BitBake, OpenEmbedded, Linux</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#kernel">Linux Kernel</a>
+<a href="#devicetree">Device Tree</a>
+<a href="#uboot">U-Boot</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="kernel" data-category="kernel" data-related="drivers dma devicetree">
+<summary class="skill-chip">Linux Kernel<span>核心與 BSP</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>已記錄工作：ADSP-SC598 的 Yocto 5.0 BSP 與配方層、Linux 開發板啟動及裝置樹整合。</p>
+<h3>工程用途與應用</h3>
+<p>管理行程、記憶體與硬體資源，為目標板設定及除錯作業系統。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>dmesg, Kconfig, make</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#drivers">Device Drivers</a>
+<a href="#dma">DMA / Interrupts</a>
+<a href="#devicetree">Device Tree</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="drivers" data-category="kernel" data-related="kernel usb jtag">
+<summary class="skill-chip">Device Drivers<span>核心與 BSP</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>已記錄工作：ADSP-SC598 平台的 BCM4373 USB Wi-Fi 啟動與 brcmfmac 驅動移植。</p>
+<h3>工程用途與應用</h3>
+<p>連接核心子系統與硬體，實作探測、輸入輸出及資源清理。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Linux, C, sysfs</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#kernel">Linux Kernel</a>
+<a href="#usb">USB</a>
+<a href="#jtag">JTAG / GDB</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">USB Wi-Fi 驅動整合</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="wifi" data-category="kernel" data-related="usb drivers network">
+<summary class="skill-chip">brcmfmac / Wi-Fi<span>核心與 BSP</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>已記錄工作：ADSP-SC598 平台的 BCM4373 USB Wi-Fi 啟動與 brcmfmac 驅動移植。</p>
+<h3>工程用途與應用</h3>
+<p>整合 Broadcom full-MAC 無線裝置，分析韌體載入、連線關聯與連通性。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>brcmfmac, iw, dmesg</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#usb">USB</a>
+<a href="#drivers">Device Drivers</a>
+<a href="#network">Networking / iperf3</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">USB Wi-Fi 驅動整合</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="devicetree" data-category="kernel" data-related="drivers yocto uboot">
+<summary class="skill-chip">Device Tree<span>核心與 BSP</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>已記錄工作：ADSP-SC598 的 Yocto 5.0 BSP 與配方層、Linux 開發板啟動及裝置樹整合。</p>
+<h3>工程用途與應用</h3>
+<p>向作業系統描述板端硬體，設定周邊、時脈與接腳多工。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>dtc, DTS, Linux</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#drivers">Device Drivers</a>
+<a href="#yocto">Yocto / OpenEmbedded</a>
+<a href="#uboot">U-Boot</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="uboot" data-category="kernel" data-related="devicetree kernel">
+<summary class="skill-chip">U-Boot<span>核心與 BSP</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">經驗尚待確認</p>
+<p>列為相關技術；缺乏佐證時不宣稱個人使用經驗。</p>
+<h3>工程用途與應用</h3>
+<p>初始化開發板並載入作業系統，檢查開機參數與映像載入。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>U-Boot, serial console</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#devicetree">Device Tree</a>
+<a href="#kernel">Linux Kernel</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="audio" data-category="kernel" data-related="soc dma usb">
+<summary class="skill-chip">ALSA / ASoC<span>核心與 BSP</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>既有作品集記錄 SHARC-ALSA 與 AirPlay 串流除錯。PCM 路由、緩衝區邊界及時脈是調查重點；USB 專屬實作細節仍待確認。</p>
+<h3>工程用途與應用</h3>
+<p>提供 Linux 音訊介面與 SoC 音訊整合，檢查 PCM 路徑、時脈與路由。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>ALSA, aplay, arecord</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#soc">ADSP-SC598 / SHARC</a>
+<a href="#dma">DMA / Interrupts</a>
+<a href="#usb">USB</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#audio">Linux 音訊與串流</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="soc" data-category="hardware" data-related="yocto audio jtag">
+<summary class="skill-chip">ADSP-SC598 / SHARC<span>硬體與介面</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>ADSP-SC598 USB Wi-Fi 整合、Yocto BSP、brcmfmac 移植、JTAG/GDB 除錯及 Python 驗證。</p>
+<h3>工程用途與應用</h3>
+<p>結合應用處理與 DSP 工作，整合板端軟體與音訊資料路徑。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Yocto, JTAG, ALSA</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#yocto">Yocto / OpenEmbedded</a>
+<a href="#audio">ALSA / ASoC</a>
+<a href="#jtag">JTAG / GDB</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#audio">Linux 音訊與串流</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="arm" data-category="hardware" data-related="c dma jtag">
+<summary class="skill-chip">ARM Cortex-M<span>硬體與介面</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>既有履歷記錄 ARM Cortex-M4 開機載入程式、中斷處理、DMA 與記憶體管理工作。</p>
+<h3>工程用途與應用</h3>
+<p>執行微控制器韌體，管理例外、周邊與可預期的中斷行為。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Embedded C, GDB, JTAG</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#c">C / Embedded C</a>
+<a href="#dma">DMA / Interrupts</a>
+<a href="#jtag">JTAG / GDB</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="usb" data-category="hardware" data-related="drivers wifi audio">
+<summary class="skill-chip">USB<span>硬體與介面</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>已記錄工作：ADSP-SC598 平台的 BCM4373 USB Wi-Fi 啟動與 brcmfmac 驅動移植。</p>
+<h3>工程用途與應用</h3>
+<p>透過列舉與端點連接主機及裝置，診斷傳輸與裝置探索。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>lsusb, usbmon, Linux</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#drivers">Device Drivers</a>
+<a href="#wifi">brcmfmac / Wi-Fi</a>
+<a href="#audio">ALSA / ASoC</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">USB Wi-Fi 驅動整合</a>
+<a href="projects.html#audio">Linux 音訊與串流</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="interfaces" data-category="hardware" data-related="devicetree arm drivers">
+<summary class="skill-chip">I2C / SPI / UART / GPIO<span>硬體與介面</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">經驗尚待確認</p>
+<p>列為相關技術；缺乏佐證時不宣稱個人使用經驗。</p>
+<h3>工程用途與應用</h3>
+<p>使用序列匯流排與數位接腳進行周邊通訊、板端控制及除錯主控台。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Logic analyzer, serial console</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#devicetree">Device Tree</a>
+<a href="#arm">ARM Cortex-M</a>
+<a href="#drivers">Device Drivers</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="dma" data-category="hardware" data-related="arm kernel audio">
+<summary class="skill-chip">DMA / Interrupts<span>硬體與介面</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>既有履歷記錄 ARM Cortex-M4 開機載入程式、中斷處理、DMA 與記憶體管理工作。</p>
+<h3>工程用途與應用</h3>
+<p>降低 CPU 介入的資料搬移並回應硬體事件，協調緩衝區與中斷處理。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Embedded C, GDB</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#arm">ARM Cortex-M</a>
+<a href="#kernel">Linux Kernel</a>
+<a href="#audio">ALSA / ASoC</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="jtag" data-category="hardware" data-related="arm drivers soc">
+<summary class="skill-chip">JTAG / GDB<span>硬體與介面</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>ADSP-SC598 USB Wi-Fi 整合、Yocto BSP、brcmfmac 移植、JTAG/GDB 除錯及 Python 驗證。</p>
+<h3>工程用途與應用</h3>
+<p>檢查目標執行與記憶體，透過中斷點及硬體存取定位韌體問題。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>GDB, hardware debugger</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#arm">ARM Cortex-M</a>
+<a href="#drivers">Device Drivers</a>
+<a href="#soc">ADSP-SC598 / SHARC</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+<a href="projects.html#wifi">USB Wi-Fi 驅動整合</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="c" data-category="software" data-related="arm drivers dma">
+<summary class="skill-chip">C / Embedded C<span>軟體與自動化</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>既有履歷記錄 ARM Cortex-M4 開機載入程式、中斷處理、DMA 與記憶體管理工作。</p>
+<h3>工程用途與應用</h3>
+<p>表達底層控制與資料結構，實作韌體、暫存器存取及資源管理。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>GCC, GDB, make</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#arm">ARM Cortex-M</a>
+<a href="#drivers">Device Drivers</a>
+<a href="#dma">DMA / Interrupts</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="python" data-category="software" data-related="validation ci api">
+<summary class="skill-chip">Python / Pytest<span>軟體與自動化</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>Android AI 裝置的 Python 驗證、透過 ADB 測試 GPS API 及 Linux CI/CD 流程。</p>
+<h3>工程用途與應用</h3>
+<p>透過測試前置設定與斷言自動化重複檢查，解析記錄並驗證 API 或硬體流程。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Python, pytest, tox</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#validation">Embedded System Validation</a>
+<a href="#ci">Jenkins / CI/CD</a>
+<a href="#api">API Testing / Postman</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+<a href="projects.html#mongo-pkg">MongoDB Connector</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="cpp" data-category="software" data-related="c python">
+<summary class="skill-chip">C++<span>軟體與自動化</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>使用 Python 與 C++ 進行 CNN 模式辨識、訊號處理及資料管線開發。</p>
+<h3>工程用途與應用</h3>
+<p>以型別抽象與資源生命週期開發系統軟體，支援資料處理及原生元件。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>C++, compiler, debugger</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#c">C / Embedded C</a>
+<a href="#python">Python / Pytest</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="shell" data-category="software" data-related="yocto ci network">
+<summary class="skill-chip">Bash / Linux CLI<span>軟體與自動化</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>Android AI 裝置的 Python 驗證、透過 ADB 測試 GPS API 及 Linux CI/CD 流程。</p>
+<h3>工程用途與應用</h3>
+<p>組合命令列工具以檢查及自動化重複作業，收集記錄並控制建置流程。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Bash, grep, journalctl</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#yocto">Yocto / OpenEmbedded</a>
+<a href="#ci">Jenkins / CI/CD</a>
+<a href="#network">Networking / iperf3</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="web" data-category="software" data-related="python sqlite api">
+<summary class="skill-chip">Flask / FastAPI<span>軟體與自動化</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>EAEDK 記錄使用 FastAPI。Flask 出現在原始技能清單，但尚未確認具體實作。</p>
+<h3>工程用途與應用</h3>
+<p>透過 HTTP 服務提供 Python 功能，定義請求驗證與 API 契約。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Python, HTTP, OpenAPI</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#sqlite">SQLite</a>
+<a href="#api">API Testing / Postman</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="sqlite" data-category="software" data-related="python web">
+<summary class="skill-chip">SQLite<span>軟體與自動化</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>確定性驗證與風險引擎在本機執行；選用的 Ollama 模型在驗證邊界之外解釋結果。已記錄功能包括開發板設定檔、開機記錄分析及建置檔匯出。</p>
+<h3>工程用途與應用</h3>
+<p>在嵌入式交易資料庫儲存結構化資料，不需獨立伺服器即可查詢本機應用狀態。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>SQL, Python sqlite3</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#web">Flask / FastAPI</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="validation" data-category="validation" data-related="python android ci">
+<summary class="skill-chip">Embedded System Validation<span>驗證與 DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>Android AI 裝置的 Python 驗證、透過 ADB 測試 GPS API 及 Linux CI/CD 流程。</p>
+<h3>工程用途與應用</h3>
+<p>依預期行為檢查整合後的硬體與軟體，重現問題並記錄迴歸。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Python, logs, test plans</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#android">Android / ADB</a>
+<a href="#ci">Jenkins / CI/CD</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="android" data-category="validation" data-related="validation python">
+<summary class="skill-chip">Android / ADB<span>驗證與 DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>Android AI 裝置的 Python 驗證、透過 ADB 測試 GPS API 及 Linux CI/CD 流程。</p>
+<h3>工程用途與應用</h3>
+<p>透過除錯橋接檢查 Android 裝置，收集記錄並自動化應用或系統檢查。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>ADB, logcat, Python</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#validation">Embedded System Validation</a>
+<a href="#python">Python / Pytest</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="git" data-category="validation" data-related="ci yocto">
+<summary class="skill-chip">Git / Gerrit<span>驗證與 DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">經驗尚待確認</p>
+<p>列為相關技術；缺乏佐證時不宣稱個人使用經驗。</p>
+<h3>工程用途與應用</h3>
+<p>追蹤變更並審查修補程式，保留開發歷史及整合已審核的貢獻。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Git, Gerrit</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#ci">Jenkins / CI/CD</a>
+<a href="#yocto">Yocto / OpenEmbedded</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+<a href="projects.html#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="ci" data-category="validation" data-related="git python validation">
+<summary class="skill-chip">Jenkins / CI/CD<span>驗證與 DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">經驗尚待確認</p>
+<p>列為相關技術；缺乏佐證時不宣稱個人使用經驗。</p>
+<h3>工程用途與應用</h3>
+<p>變更後自動執行建置與檢查，使發布關卡可重現且透明。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Jenkins, Git, test runners</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#git">Git / Gerrit</a>
+<a href="#python">Python / Pytest</a>
+<a href="#validation">Embedded System Validation</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#mongo-pkg">MongoDB Connector</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="api" data-category="validation" data-related="web python validation">
+<summary class="skill-chip">API Testing / Postman<span>驗證與 DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">經驗尚待確認</p>
+<p>列為相關技術；缺乏佐證時不宣稱個人使用經驗。</p>
+<h3>工程用途與應用</h3>
+<p>驗證 API 契約、錯誤與授權，以受控輸入測試端點。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>HTTP, Postman, pytest</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#web">Flask / FastAPI</a>
+<a href="#python">Python / Pytest</a>
+<a href="#validation">Embedded System Validation</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="network" data-category="validation" data-related="wifi usb shell">
+<summary class="skill-chip">Networking / iperf3<span>驗證與 DevOps</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">經驗尚待確認</p>
+<p>列為相關技術；缺乏佐證時不宣稱個人使用經驗。</p>
+<h3>工程用途與應用</h3>
+<p>檢查定址、路由及吞吐量，區分連線故障與傳輸層或應用行為。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>ip, iw, iperf3</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#wifi">brcmfmac / Wi-Fi</a>
+<a href="#usb">USB</a>
+<a href="#shell">Bash / Linux CLI</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">USB Wi-Fi 驅動整合</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="llm" data-category="ai" data-related="evaluation python">
+<summary class="skill-chip">Ollama / Local LLMs<span>AI 與工程工具</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">實際應用經驗</p>
+<p>確定性驗證與風險引擎在本機執行；選用的 Ollama 模型在驗證邊界之外解釋結果。已記錄功能包括開發板設定檔、開機記錄分析及建置檔匯出。</p>
+<h3>工程用途與應用</h3>
+<p>在本機執行語言模型以提供協助，將生成說明與確定性檢查分開。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Ollama, Python</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#evaluation">AI Model Evaluation</a>
+<a href="#python">Python / Pytest</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+<a href="projects.html#pdf-tutor">PDF Tutor</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="pdf" data-category="ai" data-related="python llm">
+<summary class="skill-chip">PyMuPDF<span>AI 與工程工具</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">經驗尚待確認</p>
+<p>列為相關技術；缺乏佐證時不宣稱個人使用經驗。</p>
+<h3>工程用途與應用</h3>
+<p>擷取 PDF 文件的文字及頁面結構，為搜尋與學習工具準備內容。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Python, PDF</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#llm">Ollama / Local LLMs</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#pdf-tutor">PDF Tutor</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="evaluation" data-category="ai" data-related="llm python validation">
+<summary class="skill-chip">AI Model Evaluation<span>AI 與工程工具</span>
+</summary>
+<div class="skill-description">
+<h3>經驗分類</h3>
+<p class="classification">經驗尚待確認</p>
+<p>列為相關技術；缺乏佐證時不宣稱個人使用經驗。</p>
+<h3>工程用途與應用</h3>
+<p>依定義的案例評估模型行為，區分輸出品質與可重現的工程事實。</p>
+<a href="resume.html">已記錄的應用</a>
+<h3>相關工具</h3>
+<p>Test datasets, Python</p>
+<h3>關聯技術</h3>
+<div class="tag-list">
+<a href="#llm">Ollama / Local LLMs</a>
+<a href="#python">Python / Pytest</a>
+<a href="#validation">Embedded System Validation</a>
+</div>
+<h3>相關專案</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+</div>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">傳訊給 Ashutosh</button>
+<section id="chat-panel" class="chat-panel" aria-label="傳訊給 Ashutosh" hidden data-ready="您可以傳送訊息，回覆將顯示於此；回覆時間可能不同。" data-error="連線無法使用，草稿已保留。請重試或使用電子郵件。" data-sending="傳送中…" data-sent="已送達 Ashutosh 的 Telegram。">
+<div class="chat-heading">
+<h2>傳訊給 Ashutosh</h2>
+<button type="button" id="chat-close" aria-label="關閉">×</button>
+</div>
+<p id="chat-status" role="status">即時訊息暫停使用，請透過電子郵件聯絡。</p>
+<p>
+<a href="mailto:ash945512@gmail.com">撰寫電子郵件</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">姓名</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">電子郵件（選填）</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">您的訊息</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">您的姓名與訊息會透過 Telegram 傳送給 Ashutosh。電子郵件為選填。網站副本會在 7 天後到期；Telegram 副本另有保留政策。請勿提供敏感資訊。</p>
+<button type="submit" id="chat-send">傳送訊息</button>
+<button type="button" id="chat-delete">刪除對話</button>
+</form>
+<button type="button" id="chat-retry" hidden>重新連線</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>以硬體為基礎，透過軟體驗證。</span>
+<a href="contact.html">聯絡</a>
+</footer>
+<script src="../../js/matrix.js">
+</script>
+<script src="../../js/site.js">
+</script>
+<script src="../../js/chat-config.js">
+</script>
+<script src="../../js/chat.js">
+</script>
+<script src="../../js/skills.js">
+</script>
+</body>
+</html>

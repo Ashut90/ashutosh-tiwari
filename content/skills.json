@@ -1,0 +1,724 @@
+[
+  {
+    "id": "yocto",
+    "name": "Yocto / OpenEmbedded",
+    "category": "kernel",
+    "tools": "BitBake, OpenEmbedded, Linux",
+    "projects": [
+      "bsp"
+    ],
+    "related": [
+      "kernel",
+      "devicetree",
+      "uboot"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Build reproducible Linux images with recipes and layers; customize packages and board support.",
+      "zh-Hant": "透過配方與層建置可重現的 Linux 映像，客製套件與開發板支援。",
+      "zh-Hans": "通过配方与层构建可复现的 Linux 镜像，定制软件包与开发板支持。",
+      "hi": "रेसिपी और लेयर से दोहराने योग्य Linux इमेज बनाएँ; पैकेज और बोर्ड सपोर्ट अनुकूलित करें।",
+      "ja": "レシピとレイヤーでLinuxイメージとボード対応を構成。",
+      "ko": "레시피와 레이어로 Linux 이미지와 보드 지원 구성.",
+      "de": "Linux-Images und Board-Unterstützung mit Rezepten und Layern konfigurieren.",
+      "fr": "Configurer les images Linux et le support matériel par recettes et couches.",
+      "es": "Configurar imágenes Linux y soporte de placas con recetas y capas."
+    }
+  },
+  {
+    "id": "kernel",
+    "name": "Linux Kernel",
+    "category": "kernel",
+    "tools": "dmesg, Kconfig, make",
+    "projects": [
+      "bsp"
+    ],
+    "related": [
+      "drivers",
+      "dma",
+      "devicetree"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Manage processes, memory and hardware resources; configure and debug the operating system for a target board.",
+      "zh-Hant": "管理行程、記憶體與硬體資源，為目標板設定及除錯作業系統。",
+      "zh-Hans": "管理进程、内存与硬件资源，为目标板配置及调试操作系统。",
+      "hi": "प्रोसेस, मेमोरी और हार्डवेयर संसाधन सँभालें; लक्ष्य बोर्ड के लिए OS कॉन्फ़िगर और डिबग करें।",
+      "ja": "メモリ、プロセス、ハードウェアを管理するOS基盤。",
+      "ko": "메모리, 프로세스, 하드웨어를 관리하는 OS 기반.",
+      "de": "Betriebssystemkern für Speicher, Prozesse und Hardware.",
+      "fr": "Noyau gérant mémoire, processus et matériel.",
+      "es": "Núcleo que gestiona memoria, procesos y hardware."
+    }
+  },
+  {
+    "id": "drivers",
+    "name": "Device Drivers",
+    "category": "kernel",
+    "tools": "Linux, C, sysfs",
+    "projects": [
+      "wifi"
+    ],
+    "related": [
+      "kernel",
+      "usb",
+      "jtag"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Connect kernel subsystems to hardware; implement probing, I/O and resource cleanup.",
+      "zh-Hant": "連接核心子系統與硬體，實作探測、輸入輸出及資源清理。",
+      "zh-Hans": "连接内核子系统与硬件，实现探测、输入输出及资源清理。",
+      "hi": "कर्नेल सबसिस्टम को हार्डवेयर से जोड़ें; probing, I/O और संसाधन सफ़ाई लागू करें।",
+      "ja": "カーネルと機器を接続し、I/Oとリソースを管理。",
+      "ko": "커널과 장치를 연결하고 I/O와 자원을 관리.",
+      "de": "Kernel und Geräte verbinden; E/A und Ressourcen verwalten.",
+      "fr": "Relier noyau et périphériques, gérer les E/S et ressources.",
+      "es": "Conectar kernel y dispositivos, gestionar E/S y recursos."
+    }
+  },
+  {
+    "id": "wifi",
+    "name": "brcmfmac / Wi-Fi",
+    "category": "kernel",
+    "tools": "brcmfmac, iw, dmesg",
+    "projects": [
+      "wifi"
+    ],
+    "related": [
+      "usb",
+      "drivers",
+      "network"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Integrate Broadcom full-MAC wireless devices; investigate firmware loading, association and connectivity.",
+      "zh-Hant": "整合 Broadcom full-MAC 無線裝置，分析韌體載入、連線關聯與連通性。",
+      "zh-Hans": "集成 Broadcom full-MAC 无线设备，分析固件加载、关联与连通性。",
+      "hi": "Broadcom full-MAC वायरलेस डिवाइस जोड़ें; firmware loading, association और कनेक्टिविटी जाँचें।",
+      "ja": "Broadcom Wi-Fi機器のファームウェア読み込みと接続を統合。",
+      "ko": "Broadcom Wi-Fi 장치의 펌웨어 로딩 및 연결 통합.",
+      "de": "Firmware-Laden und Verbindungen von Broadcom-Wi-Fi-Geräten integrieren.",
+      "fr": "Intégrer le chargement du firmware et la connexion Wi-Fi Broadcom.",
+      "es": "Integrar carga de firmware y conectividad Wi-Fi Broadcom."
+    }
+  },
+  {
+    "id": "devicetree",
+    "name": "Device Tree",
+    "category": "kernel",
+    "tools": "dtc, DTS, Linux",
+    "projects": [
+      "bsp"
+    ],
+    "related": [
+      "drivers",
+      "yocto",
+      "uboot"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Describe board hardware to the OS; configure peripherals, clocks and pin multiplexing.",
+      "zh-Hant": "向作業系統描述板端硬體，設定周邊、時脈與接腳多工。",
+      "zh-Hans": "向操作系统描述板端硬件，配置外设、时钟与引脚复用。",
+      "hi": "OS को बोर्ड हार्डवेयर का वर्णन दें; peripherals, clocks और pin multiplexing कॉन्फ़िगर करें।",
+      "ja": "周辺機器、クロック、ピンの構成をOSに記述。",
+      "ko": "주변 장치, 클록, 핀 구성을 OS에 기술.",
+      "de": "Peripherie, Takte und Pinbelegung für das OS beschreiben.",
+      "fr": "Décrire les périphériques, horloges et broches au système.",
+      "es": "Describir periféricos, relojes y pines al sistema."
+    }
+  },
+  {
+    "id": "uboot",
+    "name": "U-Boot",
+    "category": "kernel",
+    "tools": "U-Boot, serial console",
+    "projects": [
+      "bsp"
+    ],
+    "related": [
+      "devicetree",
+      "kernel"
+    ],
+    "applied": false,
+    "description": {
+      "en": "Initialize a board and load an operating system; inspect boot arguments and image loading.",
+      "zh-Hant": "初始化開發板並載入作業系統，檢查開機參數與映像載入。",
+      "zh-Hans": "初始化开发板并加载操作系统，检查启动参数与镜像加载。",
+      "hi": "बोर्ड आरंभ करके OS लोड करें; boot arguments और image loading जाँचें।",
+      "ja": "ハードウェアを初期化し、OSイメージを読み込む。",
+      "ko": "하드웨어를 초기화하고 OS 이미지를 로드.",
+      "de": "Hardware initialisieren und Betriebssystem-Images laden.",
+      "fr": "Initialiser le matériel et charger le système.",
+      "es": "Inicializar hardware y cargar el sistema operativo."
+    }
+  },
+  {
+    "id": "audio",
+    "name": "ALSA / ASoC",
+    "category": "kernel",
+    "tools": "ALSA, aplay, arecord",
+    "projects": [
+      "audio"
+    ],
+    "related": [
+      "soc",
+      "dma",
+      "usb"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Provide Linux audio interfaces and SoC audio integration; inspect PCM paths, clocks and routing.",
+      "zh-Hant": "提供 Linux 音訊介面與 SoC 音訊整合，檢查 PCM 路徑、時脈與路由。",
+      "zh-Hans": "提供 Linux 音频接口与 SoC 音频集成，检查 PCM 路径、时钟与路由。",
+      "hi": "Linux ऑडियो इंटरफ़ेस और SoC ऑडियो इंटीग्रेशन दें; PCM paths, clocks और routing जाँचें।",
+      "ja": "LinuxのPCM経路、クロック、SoC音声接続を構成。",
+      "ko": "Linux PCM 경로, 클록 및 SoC 오디오 연결 구성.",
+      "de": "Linux-PCM-Pfade, Takte und SoC-Audio konfigurieren.",
+      "fr": "Configurer les chemins PCM, horloges et audio SoC sous Linux.",
+      "es": "Configurar rutas PCM, relojes y audio SoC en Linux."
+    }
+  },
+  {
+    "id": "soc",
+    "name": "ADSP-SC598 / SHARC",
+    "category": "hardware",
+    "tools": "Yocto, JTAG, ALSA",
+    "projects": [
+      "audio"
+    ],
+    "related": [
+      "yocto",
+      "audio",
+      "jtag"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Combine application processing and DSP workloads; integrate board software and audio data paths.",
+      "zh-Hant": "結合應用處理與 DSP 工作，整合板端軟體與音訊資料路徑。",
+      "zh-Hans": "结合应用处理与 DSP 工作，集成板端软件与音频数据路径。",
+      "hi": "एप्लिकेशन प्रोसेसिंग और DSP कार्य जोड़ें; बोर्ड सॉफ़्टवेयर और ऑडियो डेटा पथ एकीकृत करें।",
+      "ja": "アプリケーション処理とSHARC DSPの音声処理を連携。",
+      "ko": "애플리케이션 처리와 SHARC DSP 오디오 처리 연계.",
+      "de": "Anwendungsverarbeitung mit SHARC-DSP-Audio verbinden.",
+      "fr": "Relier le traitement applicatif et audio DSP SHARC.",
+      "es": "Vincular procesamiento de aplicaciones y audio DSP SHARC."
+    }
+  },
+  {
+    "id": "arm",
+    "name": "ARM Cortex-M",
+    "category": "hardware",
+    "tools": "Embedded C, GDB, JTAG",
+    "projects": [
+      "bsp"
+    ],
+    "related": [
+      "c",
+      "dma",
+      "jtag"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Run microcontroller firmware; manage exceptions, peripherals and deterministic interrupt behavior.",
+      "zh-Hant": "執行微控制器韌體，管理例外、周邊與可預期的中斷行為。",
+      "zh-Hans": "运行微控制器固件，管理异常、外设与可预测的中断行为。",
+      "hi": "माइक्रोकंट्रोलर firmware चलाएँ; exceptions, peripherals और interrupt व्यवहार सँभालें।",
+      "ja": "マイクロコントローラのファームウェアと例外処理。",
+      "ko": "마이크로컨트롤러 펌웨어 및 예외 처리.",
+      "de": "Mikrocontroller-Firmware und Ausnahmebehandlung.",
+      "fr": "Firmware de microcontrôleur et gestion des exceptions.",
+      "es": "Firmware de microcontroladores y gestión de excepciones."
+    }
+  },
+  {
+    "id": "usb",
+    "name": "USB",
+    "category": "hardware",
+    "tools": "lsusb, usbmon, Linux",
+    "projects": [
+      "wifi",
+      "audio"
+    ],
+    "related": [
+      "drivers",
+      "wifi",
+      "audio"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Connect hosts and devices through enumeration and endpoints; diagnose transfers and device discovery.",
+      "zh-Hant": "透過列舉與端點連接主機及裝置，診斷傳輸與裝置探索。",
+      "zh-Hans": "通过枚举与端点连接主机及设备，诊断传输与设备发现。",
+      "hi": "enumeration और endpoints से होस्ट और डिवाइस जोड़ें; ट्रांसफ़र और पहचान की समस्याएँ जाँचें।",
+      "ja": "列挙とエンドポイントを通じた機器接続とデータ転送。",
+      "ko": "열거 및 엔드포인트를 통한 장치 연결과 데이터 전송.",
+      "de": "Geräteanbindung und Datentransfer über Enumeration und Endpunkte.",
+      "fr": "Connexion et transfert via énumération et points de terminaison.",
+      "es": "Conexión y transferencia mediante enumeración y endpoints."
+    }
+  },
+  {
+    "id": "interfaces",
+    "name": "I2C / SPI / UART / GPIO",
+    "category": "hardware",
+    "tools": "Logic analyzer, serial console",
+    "projects": [
+      "bsp"
+    ],
+    "related": [
+      "devicetree",
+      "arm",
+      "drivers"
+    ],
+    "applied": false,
+    "description": {
+      "en": "Use serial buses and digital pins for peripheral communication, board control and debug consoles.",
+      "zh-Hant": "使用序列匯流排與數位接腳進行周邊通訊、板端控制及除錯主控台。",
+      "zh-Hans": "使用串行总线与数字引脚进行外设通信、板端控制及调试控制台。",
+      "hi": "सीरियल बस और डिजिटल पिन से peripheral संचार, बोर्ड नियंत्रण और debug console चलाएँ।",
+      "ja": "シリアルバスとデジタルピンによる周辺機器の通信。",
+      "ko": "직렬 버스와 디지털 핀을 통한 주변 장치 통신.",
+      "de": "Peripheriekommunikation über serielle Busse und digitale Pins.",
+      "fr": "Communication périphérique par bus série et broches numériques.",
+      "es": "Comunicación periférica mediante buses serie y pines digitales."
+    }
+  },
+  {
+    "id": "dma",
+    "name": "DMA / Interrupts",
+    "category": "hardware",
+    "tools": "Embedded C, GDB",
+    "projects": [
+      "bsp"
+    ],
+    "related": [
+      "arm",
+      "kernel",
+      "audio"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Move data with limited CPU intervention and respond to hardware events; coordinate buffers and interrupt handlers.",
+      "zh-Hant": "降低 CPU 介入的資料搬移並回應硬體事件，協調緩衝區與中斷處理。",
+      "zh-Hans": "减少 CPU 介入的数据搬移并响应硬件事件，协调缓冲区与中断处理。",
+      "hi": "कम CPU हस्तक्षेप से डेटा स्थानांतरित करें और हार्डवेयर इवेंट पर प्रतिक्रिया दें; buffers और interrupt handlers सँभालें।",
+      "ja": "CPU負荷を抑えたデータ転送とハードウェアイベント応答。",
+      "ko": "CPU 부담을 줄인 데이터 전송 및 하드웨어 이벤트 응답.",
+      "de": "Datentransfer mit geringer CPU-Last und Reaktion auf Hardwareereignisse.",
+      "fr": "Transfert à faible charge CPU et réponse aux événements matériels.",
+      "es": "Transferencia con baja carga de CPU y respuesta a eventos de hardware."
+    }
+  },
+  {
+    "id": "jtag",
+    "name": "JTAG / GDB",
+    "category": "hardware",
+    "tools": "GDB, hardware debugger",
+    "projects": [
+      "bsp",
+      "wifi"
+    ],
+    "related": [
+      "arm",
+      "drivers",
+      "soc"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Inspect target execution and memory; use breakpoints and hardware access to isolate firmware faults.",
+      "zh-Hant": "檢查目標執行與記憶體，透過中斷點及硬體存取定位韌體問題。",
+      "zh-Hans": "检查目标执行与内存，通过断点及硬件访问定位固件问题。",
+      "hi": "लक्ष्य execution और memory देखें; breakpoints और हार्डवेयर एक्सेस से firmware दोष अलग करें।",
+      "ja": "ブレークポイント、メモリ、実行状態から不具合を特定。",
+      "ko": "중단점, 메모리, 실행 상태로 결함 분석.",
+      "de": "Fehler anhand von Haltepunkten, Speicher und Ausführungszustand analysieren.",
+      "fr": "Analyser les défauts par points d’arrêt, mémoire et état d’exécution.",
+      "es": "Analizar fallos con puntos de ruptura, memoria y estado de ejecución."
+    }
+  },
+  {
+    "id": "c",
+    "name": "C / Embedded C",
+    "category": "software",
+    "tools": "GCC, GDB, make",
+    "projects": [
+      "bsp"
+    ],
+    "related": [
+      "arm",
+      "drivers",
+      "dma"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Express low-level control and data structures; implement firmware, register access and resource ownership.",
+      "zh-Hant": "表達底層控制與資料結構，實作韌體、暫存器存取及資源管理。",
+      "zh-Hans": "表达底层控制与数据结构，实现固件、寄存器访问及资源管理。",
+      "hi": "लो-लेवल नियंत्रण और डेटा संरचना लिखें; firmware, register access और resource ownership लागू करें।",
+      "ja": "レジスタ操作、メモリ管理、組み込み制御を実装。",
+      "ko": "레지스터 접근, 메모리 관리 및 임베디드 제어 구현.",
+      "de": "Registerzugriff, Speicherverwaltung und eingebettete Steuerung implementieren.",
+      "fr": "Implémenter accès aux registres, mémoire et contrôle embarqué.",
+      "es": "Implementar acceso a registros, memoria y control embebido."
+    }
+  },
+  {
+    "id": "python",
+    "name": "Python / Pytest",
+    "category": "software",
+    "tools": "Python, pytest, tox",
+    "projects": [
+      "eaedk",
+      "mongo-pkg"
+    ],
+    "related": [
+      "validation",
+      "ci",
+      "api"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Automate repeatable checks with fixtures and assertions; parse logs and validate APIs or hardware workflows.",
+      "zh-Hant": "透過測試前置設定與斷言自動化重複檢查，解析記錄並驗證 API 或硬體流程。",
+      "zh-Hans": "通过测试夹具与断言自动化重复检查，解析日志并验证 API 或硬件流程。",
+      "hi": "fixtures और assertions से दोहराए जाने वाले परीक्षण स्वचालित करें; लॉग, API और हार्डवेयर वर्कफ़्लो जाँचें।",
+      "ja": "テスト、ログ解析、ハードウェア検証を自動化。",
+      "ko": "테스트, 로그 분석 및 하드웨어 검증 자동화.",
+      "de": "Tests, Log-Auswertung und Hardwarevalidierung automatisieren.",
+      "fr": "Automatiser tests, analyse de journaux et validation matérielle.",
+      "es": "Automatizar pruebas, análisis de registros y validación de hardware."
+    }
+  },
+  {
+    "id": "cpp",
+    "name": "C++",
+    "category": "software",
+    "tools": "C++, compiler, debugger",
+    "projects": [],
+    "related": [
+      "c",
+      "python"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Use typed abstractions and resource lifetimes for systems software; support data processing and native components.",
+      "zh-Hant": "以型別抽象與資源生命週期開發系統軟體，支援資料處理及原生元件。",
+      "zh-Hans": "以类型抽象与资源生命周期开发系统软件，支持数据处理及原生组件。",
+      "hi": "सिस्टम सॉफ़्टवेयर में typed abstractions और resource lifetimes उपयोग करें; डेटा प्रोसेसिंग और native components बनाएँ।",
+      "ja": "型とリソース寿命を使うシステム・データ処理開発。",
+      "ko": "타입과 자원 수명 기반 시스템 및 데이터 처리 개발.",
+      "de": "System- und Datenverarbeitung mit Typen und Ressourcenlebensdauer.",
+      "fr": "Développement système et données avec types et durée de vie des ressources.",
+      "es": "Desarrollo de sistemas y datos con tipos y ciclos de vida de recursos."
+    }
+  },
+  {
+    "id": "shell",
+    "name": "Bash / Linux CLI",
+    "category": "software",
+    "tools": "Bash, grep, journalctl",
+    "projects": [
+      "bsp"
+    ],
+    "related": [
+      "yocto",
+      "ci",
+      "network"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Compose command-line tools for inspection and repeatable automation; collect logs and control build workflows.",
+      "zh-Hant": "組合命令列工具以檢查及自動化重複作業，收集記錄並控制建置流程。",
+      "zh-Hans": "组合命令行工具以检查及自动化重复任务，收集日志并控制构建流程。",
+      "hi": "निरीक्षण और ऑटोमेशन के लिए कमांड-लाइन टूल जोड़ें; लॉग एकत्र करें और बिल्ड वर्कफ़्लो चलाएँ।",
+      "ja": "ログ収集、環境調査、ビルド作業をコマンドで自動化。",
+      "ko": "명령줄로 로그 수집, 환경 조사 및 빌드 자동화.",
+      "de": "Logs, Systemanalyse und Builds per Kommandozeile automatisieren.",
+      "fr": "Automatiser journaux, diagnostic et builds en ligne de commande.",
+      "es": "Automatizar registros, diagnóstico y compilaciones por consola."
+    }
+  },
+  {
+    "id": "web",
+    "name": "Flask / FastAPI",
+    "category": "software",
+    "tools": "Python, HTTP, OpenAPI",
+    "projects": [
+      "eaedk"
+    ],
+    "related": [
+      "python",
+      "sqlite",
+      "api"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Expose Python functionality through HTTP services; define request validation and API contracts.",
+      "zh-Hant": "透過 HTTP 服務提供 Python 功能，定義請求驗證與 API 契約。",
+      "zh-Hans": "通过 HTTP 服务提供 Python 功能，定义请求验证与 API 契约。",
+      "hi": "HTTP सेवाओं से Python कार्यक्षमता उपलब्ध करें; request validation और API contracts परिभाषित करें।",
+      "ja": "Pythonの機能を検証可能なHTTP APIとして提供。",
+      "ko": "Python 기능을 검증 가능한 HTTP API로 제공.",
+      "de": "Python-Funktionen als validierbare HTTP-APIs bereitstellen.",
+      "fr": "Exposer les fonctions Python par des API HTTP validables.",
+      "es": "Exponer funciones Python mediante API HTTP validables."
+    }
+  },
+  {
+    "id": "sqlite",
+    "name": "SQLite",
+    "category": "software",
+    "tools": "SQL, Python sqlite3",
+    "projects": [
+      "eaedk"
+    ],
+    "related": [
+      "python",
+      "web"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Store structured data in an embedded transactional database; query local application state without a separate server.",
+      "zh-Hant": "在嵌入式交易資料庫儲存結構化資料，不需獨立伺服器即可查詢本機應用狀態。",
+      "zh-Hans": "在嵌入式事务数据库存储结构化数据，无需独立服务器即可查询本地应用状态。",
+      "hi": "एम्बेडेड transactional database में संरचित डेटा रखें; अलग सर्वर के बिना स्थानीय एप्लिकेशन स्थिति क्वेरी करें।",
+      "ja": "専用サーバーなしでローカルデータをトランザクション保存。",
+      "ko": "별도 서버 없이 로컬 데이터를 트랜잭션으로 저장.",
+      "de": "Lokale Daten transaktional ohne separaten Server speichern.",
+      "fr": "Stocker les données locales par transactions sans serveur distinct.",
+      "es": "Guardar datos locales mediante transacciones sin servidor separado."
+    }
+  },
+  {
+    "id": "validation",
+    "name": "Embedded System Validation",
+    "category": "validation",
+    "tools": "Python, logs, test plans",
+    "projects": [
+      "bsp"
+    ],
+    "related": [
+      "python",
+      "android",
+      "ci"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Check integrated hardware and software against expected behavior; reproduce failures and record regressions.",
+      "zh-Hant": "依預期行為檢查整合後的硬體與軟體，重現問題並記錄迴歸。",
+      "zh-Hans": "按预期行为检查集成后的硬件与软件，复现问题并记录回归。",
+      "hi": "एकीकृत हार्डवेयर और सॉफ़्टवेयर को अपेक्षित व्यवहार से जाँचें; विफलता दोहराएँ और regression दर्ज करें।",
+      "ja": "ハードウェアとソフトウェアの統合動作を検証。",
+      "ko": "하드웨어와 소프트웨어의 통합 동작 검증.",
+      "de": "Integriertes Verhalten von Hardware und Software validieren.",
+      "fr": "Valider le comportement intégré du matériel et du logiciel.",
+      "es": "Validar el comportamiento integrado de hardware y software."
+    }
+  },
+  {
+    "id": "android",
+    "name": "Android / ADB",
+    "category": "validation",
+    "tools": "ADB, logcat, Python",
+    "projects": [],
+    "related": [
+      "validation",
+      "python"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Inspect Android devices through a debug bridge; collect logs and automate application or system checks.",
+      "zh-Hant": "透過除錯橋接檢查 Android 裝置，收集記錄並自動化應用或系統檢查。",
+      "zh-Hans": "通过调试桥检查 Android 设备，收集日志并自动化应用或系统检查。",
+      "hi": "debug bridge से Android डिवाइस जाँचें; लॉग एकत्र करें और एप्लिकेशन या सिस्टम जाँच स्वचालित करें।",
+      "ja": "ADBとログでAndroid機器の診断・テストを実施。",
+      "ko": "ADB와 로그로 Android 기기 진단 및 테스트.",
+      "de": "Android-Geräte mit ADB und Logs diagnostizieren und testen.",
+      "fr": "Diagnostiquer et tester Android avec ADB et les journaux.",
+      "es": "Diagnosticar y probar Android con ADB y registros."
+    }
+  },
+  {
+    "id": "git",
+    "name": "Git / Gerrit",
+    "category": "validation",
+    "tools": "Git, Gerrit",
+    "projects": [
+      "eaedk",
+      "bsp"
+    ],
+    "related": [
+      "ci",
+      "yocto"
+    ],
+    "applied": false,
+    "description": {
+      "en": "Track changes and review patches; keep development history and integrate reviewed contributions.",
+      "zh-Hant": "追蹤變更並審查修補程式，保留開發歷史及整合已審核的貢獻。",
+      "zh-Hans": "跟踪变更并审查补丁，保留开发历史及集成已审核的贡献。",
+      "hi": "बदलाव ट्रैक करें और patches की समीक्षा करें; विकास इतिहास और समीक्षा किए योगदान सुरक्षित रखें।",
+      "ja": "変更履歴を管理し、パッチをレビュー・統合。",
+      "ko": "변경 이력 관리 및 패치 검토·통합.",
+      "de": "Änderungen versionieren, Patches prüfen und integrieren.",
+      "fr": "Versionner les changements, revoir et intégrer les correctifs.",
+      "es": "Versionar cambios, revisar e integrar parches."
+    }
+  },
+  {
+    "id": "ci",
+    "name": "Jenkins / CI/CD",
+    "category": "validation",
+    "tools": "Jenkins, Git, test runners",
+    "projects": [
+      "mongo-pkg"
+    ],
+    "related": [
+      "git",
+      "python",
+      "validation"
+    ],
+    "applied": false,
+    "description": {
+      "en": "Run builds and checks automatically after changes; make release gates repeatable and visible.",
+      "zh-Hant": "變更後自動執行建置與檢查，使發布關卡可重現且透明。",
+      "zh-Hans": "变更后自动运行构建与检查，使发布门禁可重复且透明。",
+      "hi": "बदलाव के बाद बिल्ड और जाँच स्वचालित चलाएँ; release gates दोहराने योग्य और स्पष्ट बनाएँ।",
+      "ja": "変更ごとにビルドと検証を繰り返し実行。",
+      "ko": "변경마다 빌드와 검증을 반복 실행.",
+      "de": "Builds und Prüfungen bei Änderungen reproduzierbar ausführen.",
+      "fr": "Exécuter builds et contrôles reproductibles à chaque changement.",
+      "es": "Ejecutar compilaciones y controles reproducibles tras cada cambio."
+    }
+  },
+  {
+    "id": "api",
+    "name": "API Testing / Postman",
+    "category": "validation",
+    "tools": "HTTP, Postman, pytest",
+    "projects": [
+      "eaedk"
+    ],
+    "related": [
+      "web",
+      "python",
+      "validation"
+    ],
+    "applied": false,
+    "description": {
+      "en": "Verify API contracts, errors and authorization; exercise endpoints with controlled inputs.",
+      "zh-Hant": "驗證 API 契約、錯誤與授權，以受控輸入測試端點。",
+      "zh-Hans": "验证 API 契约、错误与授权，以受控输入测试端点。",
+      "hi": "API contracts, errors और authorization जाँचें; नियंत्रित इनपुट से endpoints परखें।",
+      "ja": "APIの契約、エラー、認可を制御された入力で検証。",
+      "ko": "제어된 입력으로 API 계약, 오류 및 권한 검증.",
+      "de": "API-Verträge, Fehler und Autorisierung mit kontrollierten Eingaben prüfen.",
+      "fr": "Vérifier contrats, erreurs et autorisations d’API par entrées contrôlées.",
+      "es": "Verificar contratos, errores y autorización de API con entradas controladas."
+    }
+  },
+  {
+    "id": "network",
+    "name": "Networking / iperf3",
+    "category": "validation",
+    "tools": "ip, iw, iperf3",
+    "projects": [
+      "wifi"
+    ],
+    "related": [
+      "wifi",
+      "usb",
+      "shell"
+    ],
+    "applied": false,
+    "description": {
+      "en": "Inspect addressing, routing and throughput; separate link faults from transport or application behavior.",
+      "zh-Hant": "檢查定址、路由及吞吐量，區分連線故障與傳輸層或應用行為。",
+      "zh-Hans": "检查寻址、路由及吞吐量，区分链路故障与传输层或应用行为。",
+      "hi": "addressing, routing और throughput जाँचें; link दोष को transport या application व्यवहार से अलग करें।",
+      "ja": "アドレス、経路、スループットから接続不具合を調査。",
+      "ko": "주소, 경로, 처리량으로 연결 문제 분석.",
+      "de": "Verbindungsprobleme über Adressen, Routen und Durchsatz untersuchen.",
+      "fr": "Analyser la connectivité par adresses, routes et débit.",
+      "es": "Analizar conectividad mediante direcciones, rutas y rendimiento."
+    }
+  },
+  {
+    "id": "llm",
+    "name": "Ollama / Local LLMs",
+    "category": "ai",
+    "tools": "Ollama, Python",
+    "projects": [
+      "eaedk",
+      "pdf-tutor"
+    ],
+    "related": [
+      "evaluation",
+      "python"
+    ],
+    "applied": true,
+    "description": {
+      "en": "Run language models locally for assistance; keep generated explanations separate from deterministic checks.",
+      "zh-Hant": "在本機執行語言模型以提供協助，將生成說明與確定性檢查分開。",
+      "zh-Hans": "在本地运行语言模型以提供协助，将生成说明与确定性检查分开。",
+      "hi": "सहायता के लिए भाषा मॉडल स्थानीय रूप से चलाएँ; जनरेट किए विवरण को deterministic checks से अलग रखें।",
+      "ja": "ローカル言語モデルを利用し、説明と確定的な検証を分離。",
+      "ko": "로컬 언어 모델을 사용하고 설명과 결정적 검증을 분리.",
+      "de": "Lokale Sprachmodelle einsetzen; Erklärungen von deterministischer Prüfung trennen.",
+      "fr": "Utiliser des modèles locaux en séparant explication et validation déterministe.",
+      "es": "Usar modelos locales separando explicaciones y validación determinista."
+    }
+  },
+  {
+    "id": "pdf",
+    "name": "PyMuPDF",
+    "category": "ai",
+    "tools": "Python, PDF",
+    "projects": [
+      "pdf-tutor"
+    ],
+    "related": [
+      "python",
+      "llm"
+    ],
+    "applied": false,
+    "description": {
+      "en": "Extract text and page structure from PDF documents; prepare content for search and learning tools.",
+      "zh-Hant": "擷取 PDF 文件的文字及頁面結構，為搜尋與學習工具準備內容。",
+      "zh-Hans": "提取 PDF 文档的文字及页面结构，为搜索与学习工具准备内容。",
+      "hi": "PDF से पाठ और पृष्ठ संरचना निकालें; खोज और शिक्षण टूल के लिए सामग्री तैयार करें।",
+      "ja": "PDFの文章と構造を抽出し、検索・学習ツールに利用。",
+      "ko": "PDF 텍스트와 구조를 추출해 검색·학습 도구에 활용.",
+      "de": "PDF-Text und Struktur für Such- und Lernwerkzeuge extrahieren.",
+      "fr": "Extraire texte et structure PDF pour des outils de recherche et d’étude.",
+      "es": "Extraer texto y estructura PDF para herramientas de búsqueda y estudio."
+    }
+  },
+  {
+    "id": "evaluation",
+    "name": "AI Model Evaluation",
+    "category": "ai",
+    "tools": "Test datasets, Python",
+    "projects": [
+      "eaedk"
+    ],
+    "related": [
+      "llm",
+      "python",
+      "validation"
+    ],
+    "applied": false,
+    "description": {
+      "en": "Evaluate model behavior against defined cases; separate output quality from reproducible engineering facts.",
+      "zh-Hant": "依定義的案例評估模型行為，區分輸出品質與可重現的工程事實。",
+      "zh-Hans": "按定义的案例评估模型行为，区分输出质量与可复现的工程事实。",
+      "hi": "परिभाषित मामलों से मॉडल व्यवहार जाँचें; आउटपुट गुणवत्ता और दोहराने योग्य इंजीनियरिंग तथ्यों में अंतर रखें।",
+      "ja": "定義済みケースでモデル出力の品質と信頼性を評価。",
+      "ko": "정의된 사례로 모델 출력 품질과 신뢰성 평가.",
+      "de": "Modellausgaben anhand definierter Fälle auf Qualität und Zuverlässigkeit prüfen.",
+      "fr": "Évaluer qualité et fiabilité des sorties sur des cas définis.",
+      "es": "Evaluar calidad y fiabilidad de resultados con casos definidos."
+    }
+  }
+]

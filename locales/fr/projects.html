@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projets · Ashutosh Tiwari</title>
+<meta name="description" content="Ingénieur logiciel embarqué — Embedded Linux | Firmware | BSP | Device Drivers | Validation système | Automatisation">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/projects.html">
+<meta property="og:title" content="Projets · Ashutosh Tiwari">
+<meta property="og:description" content="Embedded Linux | Firmware | BSP | Device Drivers | Validation système | Automatisation">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "Ingénieur logiciel embarqué", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/projects.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/projects.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/projects.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/projects.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/projects.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/projects.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/projects.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/projects.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/v2.css">
+</head>
+<body data-page="projects" data-root="../../">
+<a class="skip-link" href="#main">Aller au contenu</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>Ingénieur logiciel embarqué</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">Langue</label>
+<select id="language">
+<option value="en">English</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr" selected>Français</option>
+<option value="es">Español</option>
+<option value="hi">हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="Suspendre les animations" data-off="Reprendre les animations">Suspendre les animations</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">Consulter le CV</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<nav id="primary-nav" aria-label="Explorer les domaines techniques">
+<a href="index.html">Accueil</a>
+<a href="about.html">À propos</a>
+<a href="skills.html">Compétences</a>
+<a href="about.html#experience">Expérience</a>
+<a href="projects.html" aria-current="page">Projets</a>
+<a href="resume.html">CV</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">$ projects</p>
+<h1>Projets</h1>
+</header>
+<p class="lead">Réalisations sélectionnées</p>
+<div class="project-index">
+<a href="#eaedk">EAEDK</a>
+<a href="#bsp">BSP Linux embarqué et mise en service de cartes</a>
+<a href="#wifi">Intégration de pilote USB Wi-Fi</a>
+<a href="#audio">Audio Linux et streaming</a>
+<a href="#pdf-tutor">PDF Tutor</a>
+<a href="#yt-dubber">YouTube Dubber</a>
+<a href="#mongo-pkg">MongoDB Connector</a>
+</div>
+<label class="project-filter">Catégorie<select id="project-category">
+<option value="all">Toutes les catégories</option>
+<option value="embedded">Systèmes embarqués</option>
+<option value="software">Logiciels et outils d’ingénierie</option>
+</select>
+</label>
+<div class="case-studies">
+<article class="case-study" data-category="software" id="eaedk">
+<p class="eyebrow">Python · FastAPI · SQLite · Ollama</p>
+<h2>EAEDK</h2>
+<h3>Problème technique</h3>
+<p>Assister la validation firmware sans s’appuyer sur des affirmations matérielles générées.</p>
+<details>
+<summary>Détails techniques</summary>
+<h3>Ma contribution</h3>
+<p>Moteurs locaux de validation et de risque avec FastAPI et SQLite. Les explications Ollama restent séparées des contrôles ; profils de cartes, analyse de logs et export de builds sont pris en charge.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#web">Flask / FastAPI</a>
+<a class="skill-tag-pill" href="skills.html#sqlite">SQLite</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+<a class="skill-tag-pill" href="skills.html#evaluation">AI Model Evaluation</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/eaedk" target="_blank" rel="noopener">Dépôt du code source</a>
+<button type="button" class="repo-load" data-repo="eaedk" data-loading="Chargement…" data-error="Données indisponibles. Utilisez le lien du dépôt." data-updated="Dernière mise à jour publique">Charger les données publiques GitHub</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="bsp">
+<p class="eyebrow">Yocto 5.0 · ADSP-SC598 · Linux · JTAG</p>
+<h2>BSP Linux embarqué et mise en service de cartes</h2>
+<h3>Problème technique</h3>
+<p>Intégrer la carte et Linux dans un système débogable.</p>
+<details>
+<summary>Détails techniques</summary>
+<h3>Ma contribution</h3>
+<p>Contributions documentées : BSP et couches Yocto, mise en service et intégration de pilotes sur ADSP-SC598, avec configuration matérielle, logs et débogage.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#kernel">Linux Kernel</a>
+<a class="skill-tag-pill" href="skills.html#devicetree">Device Tree</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="wifi">
+<p class="eyebrow">BCM4373 · brcmfmac · USB · Yocto</p>
+<h2>Intégration de pilote USB Wi-Fi</h2>
+<h3>Problème technique</h3>
+<p>Intégrer le Wi-Fi USB BCM4373 dans une plateforme audio Linux embarquée.</p>
+<details>
+<summary>Détails techniques</summary>
+<h3>Ma contribution</h3>
+<p>Portage brcmfmac et intégration Yocto sur ADSP-SC598, avec diagnostic distinct de la détection USB, du firmware et de la connexion réseau.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#wifi">brcmfmac / Wi-Fi</a>
+<a class="skill-tag-pill" href="skills.html#drivers">Device Drivers</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="audio">
+<p class="eyebrow">ALSA · SHARC · AirPlay · ADSP-SC598</p>
+<h2>Audio Linux et streaming</h2>
+<h3>Problème technique</h3>
+<p>Intégrer et diagnostiquer les chemins audio entre Linux, DSP et réseau.</p>
+<details>
+<summary>Détails techniques</summary>
+<h3>Ma contribution</h3>
+<p>Expérience documentée en débogage SHARC-ALSA et AirPlay, portant sur les chemins PCM, buffers et horloges.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#audio">ALSA / ASoC</a>
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#dma">DMA / Interrupts</a>
+</div>
+</article>
+<article class="case-study" data-category="software" id="pdf-tutor">
+<p class="eyebrow">Python · Tkinter · Ollama · PDF</p>
+<h2>PDF Tutor</h2>
+<h3>Problème technique</h3>
+<p>Transformer les PDF techniques en différents supports d’étude.</p>
+<details>
+<summary>Détails techniques</summary>
+<h3>Ma contribution</h3>
+<p>Outil de bureau Python/Tkinter offrant des modes visuel, auditif, écrit et pratique, avec Ollama et export Anki/Markdown.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#pdf">PyMuPDF</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/pdf-tutor" target="_blank" rel="noopener">Dépôt du code source</a>
+<button type="button" class="repo-load" data-repo="pdf-tutor" data-loading="Chargement…" data-error="Données indisponibles. Utilisez le lien du dépôt." data-updated="Dernière mise à jour publique">Charger les données publiques GitHub</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="software" id="yt-dubber">
+<p class="eyebrow">Python · Electron · Whisper · edge-TTS · mpv</p>
+<h2>YouTube Dubber</h2>
+<h3>Problème technique</h3>
+<p>Traduire et synthétiser la parole vidéo en synchronisant la lecture.</p>
+<details>
+<summary>Détails techniques</summary>
+<h3>Ma contribution</h3>
+<p>Pipeline de sous-titres ou transcription, traduction par segments, synthèse vocale et lecture mpv. Un cache limite le retraitement.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/youtube-dubber" target="_blank" rel="noopener">Dépôt du code source</a>
+<button type="button" class="repo-load" data-repo="youtube-dubber" data-loading="Chargement…" data-error="Données indisponibles. Utilisez le lien du dépôt." data-updated="Dernière mise à jour publique">Charger les données publiques GitHub</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="software" id="mongo-pkg">
+<p class="eyebrow">Python · MongoDB Atlas · pytest · tox</p>
+<h2>MongoDB Connector</h2>
+<h3>Problème technique</h3>
+<p>Rendre les opérations CRUD MongoDB réutilisables et testables.</p>
+<details>
+<summary>Détails techniques</summary>
+<h3>Ma contribution</h3>
+<p>mymongoo-automate expose insertion, recherche, mise à jour et suppression en Python. Packaging pyproject.toml et tests tox, pytest/unittest.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#ci">Jenkins / CI/CD</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/mongodb_connectorpkg" target="_blank" rel="noopener">Dépôt du code source</a>
+<button type="button" class="repo-load" data-repo="mongodb_connectorpkg" data-loading="Chargement…" data-error="Données indisponibles. Utilisez le lien du dépôt." data-updated="Dernière mise à jour publique">Charger les données publiques GitHub</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+</div>
+<p class="muted">Les données publiques du dépôt sont chargées sur demande, sans compte ni jeton.</p>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">Écrire à Ashutosh</button>
+<section id="chat-panel" class="chat-panel" aria-label="Écrire à Ashutosh" hidden data-ready="Vous pouvez envoyer un message. Les réponses s’affichent ici ; le délai peut varier." data-error="Connexion indisponible. Votre brouillon est conservé. Réessayez ou utilisez l’e-mail." data-sending="Envoi…" data-sent="Transmis au Telegram d’Ashutosh.">
+<div class="chat-heading">
+<h2>Écrire à Ashutosh</h2>
+<button type="button" id="chat-close" aria-label="Fermer">×</button>
+</div>
+<p id="chat-status" role="status">La messagerie est indisponible. Utilisez l’e-mail.</p>
+<p>
+<a href="mailto:ash945512@gmail.com">Rédiger un e-mail</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">Nom</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">E-mail (facultatif)</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">Votre message</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">Votre nom et vos messages sont transmis à Ashutosh via Telegram. L’adresse e-mail est facultative. Les copies du site expirent après 7 jours ; celles de Telegram suivent une politique distincte. Ne partagez pas d’informations sensibles.</p>
+<button type="submit" id="chat-send">Envoyer le message</button>
+<button type="button" id="chat-delete">Supprimer la conversation</button>
+</form>
+<button type="button" id="chat-retry" hidden>Réessayer la connexion</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>Fondé sur le matériel. Validé par le logiciel.</span>
+<a href="contact.html">Contact</a>
+</footer>
+<script src="../../js/matrix.js">
+</script>
+<script src="../../js/site.js">
+</script>
+<script src="../../js/chat-config.js">
+</script>
+<script src="../../js/chat.js">
+</script>
+<script src="../../js/projects.js">
+</script>
+</body>
+</html>
