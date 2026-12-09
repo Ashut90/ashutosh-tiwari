@@ -1,0 +1,113 @@
+name: Portfolio quality checks
+on:
+  push:
+    branches: [main, portfolio-v2-development]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and check generated output
+        run: |
+          python3 scripts/build_site.py
+          git diff --exit-code -- '*.html' sitemap.xml robots.txt js/chat-config.js
+          python3 tests/check_local_links.py
+          for file in js/*.js; do node --check "$file" || exit 1; done
+          node tests/sec-001.test.cjs
+          node tests/matrix.test.cjs
+          python3 tests/test_chat.py
+          python3 tests/test_chat_http.py
+      - name: Install QA tools
+        run: |
+          npm install --prefix /tmp/portfolio-qa playwright@1.65.2 axe-core@4.14.1 html-validate@11.27.0
+          /tmp/portfolio-qa/node_modules/.bin/playwright install --with-deps ${{ matrix.browser }}
+      - name: Validate HTML and browser behavior
+        env:
+          PLAYWRIGHT_MODULE: /tmp/portfolio-qa/node_modules/playwright
+          AXE_PATH: /tmp/portfolio-qa/node_modules/axe-core/axe.min.js
+          BROWSER: ${{ matrix.browser }}
+        run: |
+          /tmp/portfolio-qa/node_modules/.bin/html-validate '*.html' 'locales/*/*.html'
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/portfolio-preview.log 2>&1 &
+          trap 'kill $!' EXIT
+          node tests/browser.cjs
+
+  package:
+    name: Prepare GitHub Pages artifact
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build website
+        run: python3 scripts/build_site.py
+
+      - name: Prepare public website
+        run: |
+          bash scripts/prepare_pages.sh "$RUNNER_TEMP/public-site"
+
+      - name: Validate public website
+        run: |
+          SITE="$RUNNER_TEMP/public-site"
+
+          mkdir -p "$SITE/tests"
+          cp tests/check_local_links.py "$SITE/tests/"
+
+          (
+              cd "$SITE"
+              python3 tests/check_local_links.py
+          )
+
+          rm "$SITE/tests/check_local_links.py"
+          rmdir "$SITE/tests"
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/public-site
+
+  deploy:
+    name: Deploy portfolio to GitHub Pages
+    needs: package
+
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+
+    concurrency:
+      group: portfolio-pages
+      cancel-in-progress: false
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4

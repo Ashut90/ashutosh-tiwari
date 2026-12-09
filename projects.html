@@ -1,99 +1,273 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects — Ashutosh Tiwari</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/projects.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Ashutosh Tiwari</title>
+<meta name="description" content="Embedded Software Engineer — Embedded Linux | Firmware | BSP | Device Drivers | System Validation | Automation">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<meta property="og:title" content="Projects · Ashutosh Tiwari">
+<meta property="og:description" content="Embedded Linux | Firmware | BSP | Device Drivers | System Validation | Automation">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "Embedded Software Engineer", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/projects.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/projects.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/projects.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/projects.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/projects.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/projects.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/projects.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/projects.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/v2.css">
 </head>
-<body>
-  <canvas id="matrix-canvas"></canvas>
-  <a href="index.html" class="back-home">home</a>
-  <span class="page-indicator">projects.html [4/6]</span>
-  <span class="page-label">// REPOSITORY: PROJECTS — git log --all</span>
-
-  <!-- Neon connector SVG — fixed overlay -->
-  <svg id="proj-conn-svg" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="pconn-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%"   stop-color="#00FFCC" stop-opacity="0.95"/>
-        <stop offset="100%" stop-color="#00FF41" stop-opacity="0.45"/>
-      </linearGradient>
-    </defs>
-  </svg>
-
-  <div class="subpage-wrapper">
-    <div class="git-header">$ git log --all --oneline --graph</div>
-
-    <div class="proj-layout">
-
-      <!-- LEFT: square cards -->
-      <div class="proj-cards-col">
-
-        <div class="proj-sq-card" data-id="eaedk" id="psc-eaedk">
-          <span class="psc-cmd">$ git show b236994</span>
-          <h4>EAEDK</h4>
-          <p>Firmware mentor &middot; 23 validation rules<br>Offline &middot; Ollama &middot; 14 boards &middot; v4.1.0</p>
-          <div class="psc-tags">
-            <span class="psc-tag">[Python]</span><span class="psc-tag">[Embedded AI]</span>
-          </div>
-        </div>
-
-        <div class="proj-sq-card" data-id="pdf-tutor" id="psc-pdf-tutor">
-          <span class="psc-cmd">$ git show c1a8f33</span>
-          <h4>PDF Tutor</h4>
-          <p>VARK learning modes &middot; Anki export<br>Ollama / Gemini / Groq &middot; MIT</p>
-          <div class="psc-tags">
-            <span class="psc-tag">[PyPI]</span><span class="psc-tag">[OpenSource]</span>
-          </div>
-        </div>
-
-        <div class="proj-sq-card" data-id="yt-dubber" id="psc-yt-dubber">
-          <span class="psc-cmd">$ git show d4c7b21</span>
-          <h4>YouTube Dubber</h4>
-          <p>Whisper &rarr; LLaMA &rarr; edge-TTS<br>21 languages &middot; Live Dub &middot; GPL-3.0</p>
-          <div class="psc-tags">
-            <span class="psc-tag">[PyPI]</span><span class="psc-tag">[NLP]</span>
-          </div>
-        </div>
-
-        <div class="proj-sq-card" data-id="mongo-pkg" id="psc-mongo-pkg">
-          <span class="psc-cmd">$ git show f2a1d09</span>
-          <h4>MongoDB Connector</h4>
-          <p>Atlas CRUD &middot; CI/CD ready<br>pip install mymongoo-automate</p>
-          <div class="psc-tags">
-            <span class="psc-tag">[PyPI]</span><span class="psc-tag">[MongoDB]</span>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- RIGHT: detail panel -->
-      <div class="proj-detail-col">
-        <div class="proj-detail-panel" id="proj-detail-panel">
-
-          <div class="proj-detail-empty" id="proj-detail-empty">
-            <span class="pde-prompt">// select a project</span><span class="cursor">_</span>
-          </div>
-
-          <div class="proj-detail-content" id="proj-detail-content"></div>
-
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <div class="prev-next">
-    <a href="skills.html">&#8592; Skills</a>
-    <a href="resume.html">Resume &#8594;</a>
-  </div>
-
-  <script src="js/matrix.js"></script>
-  <script src="js/projects.js"></script>
+<body data-page="projects" data-root="">
+<a class="skip-link" href="#main">Skip to content</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>Embedded Software Engineer</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">Language</label>
+<select id="language">
+<option value="en" selected>English</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="hi">हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="Pause animations" data-off="Resume animations">Pause animations</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">View CV</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<nav id="primary-nav" aria-label="Explore the engineering stack">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="skills.html">Skills</a>
+<a href="about.html#experience">Experience</a>
+<a href="projects.html" aria-current="page">Projects</a>
+<a href="resume.html">Resume</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">$ projects</p>
+<h1>Projects</h1>
+</header>
+<p class="lead">Selected engineering work</p>
+<div class="project-index">
+<a href="#eaedk">EAEDK</a>
+<a href="#bsp">Embedded Linux BSP &amp; Board Bring-up</a>
+<a href="#wifi">USB Wi-Fi Driver Integration</a>
+<a href="#audio">Linux Audio &amp; Streaming</a>
+<a href="#pdf-tutor">PDF Tutor</a>
+<a href="#yt-dubber">YouTube Dubber</a>
+<a href="#mongo-pkg">MongoDB Connector</a>
+</div>
+<label class="project-filter">Category<select id="project-category">
+<option value="all">All categories</option>
+<option value="embedded">Embedded systems</option>
+<option value="software">Software &amp; engineering tools</option>
+</select>
+</label>
+<div class="case-studies">
+<article class="case-study" data-category="software" id="eaedk">
+<p class="eyebrow">Python · FastAPI · SQLite · Ollama</p>
+<h2>EAEDK</h2>
+<h3>Engineering problem</h3>
+<p>Make firmware guidance useful without treating generated hardware statements as facts.</p>
+<details>
+<summary>Technical details</summary>
+<h3>My contribution</h3>
+<p>Deterministic validation and risk engines run locally. An optional Ollama model explains results outside the validation boundary. The recorded tool includes board profiles, boot-log triage and build-file export.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#web">Flask / FastAPI</a>
+<a class="skill-tag-pill" href="skills.html#sqlite">SQLite</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+<a class="skill-tag-pill" href="skills.html#evaluation">AI Model Evaluation</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/eaedk" target="_blank" rel="noopener">Source repository</a>
+<button type="button" class="repo-load" data-repo="eaedk" data-loading="Loading…" data-error="Repository metadata is unavailable. Use the source link." data-updated="Last public update">Load public GitHub activity</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="bsp">
+<p class="eyebrow">Yocto 5.0 · ADSP-SC598 · Linux · JTAG</p>
+<h2>Embedded Linux BSP &amp; Board Bring-up</h2>
+<h3>Engineering problem</h3>
+<p>Bring board hardware and the Linux software stack into a coherent, debuggable system.</p>
+<details>
+<summary>Technical details</summary>
+<h3>My contribution</h3>
+<p>The existing experience record covers Yocto BSP and recipe layers, SoC bring-up and driver integration on ADSP-SC598. Board descriptions, boot logs and hardware debugging are the key boundaries to inspect.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#kernel">Linux Kernel</a>
+<a class="skill-tag-pill" href="skills.html#devicetree">Device Tree</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="wifi">
+<p class="eyebrow">BCM4373 · brcmfmac · USB · Yocto</p>
+<h2>USB Wi-Fi Driver Integration</h2>
+<h3>Engineering problem</h3>
+<p>Integrate a BCM4373 USB wireless device with an embedded Linux audio platform.</p>
+<details>
+<summary>Technical details</summary>
+<h3>My contribution</h3>
+<p>Recorded work includes brcmfmac porting and Yocto integration on ADSP-SC598. USB enumeration, firmware loading and network association form separate diagnostic stages.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#wifi">brcmfmac / Wi-Fi</a>
+<a class="skill-tag-pill" href="skills.html#drivers">Device Drivers</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="audio">
+<p class="eyebrow">ALSA · SHARC · AirPlay · ADSP-SC598</p>
+<h2>Linux Audio &amp; Streaming</h2>
+<h3>Engineering problem</h3>
+<p>Understand audio paths across Linux, DSP processing and network streaming.</p>
+<details>
+<summary>Technical details</summary>
+<h3>My contribution</h3>
+<p>The existing portfolio records SHARC-ALSA and AirPlay stream debugging. PCM routing, buffer boundaries and clocks are useful investigation points; USB-specific implementation details still need confirmation.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#audio">ALSA / ASoC</a>
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#dma">DMA / Interrupts</a>
+</div>
+</article>
+<article class="case-study" data-category="software" id="pdf-tutor">
+<p class="eyebrow">Python · Tkinter · Ollama · PDF</p>
+<h2>PDF Tutor</h2>
+<h3>Engineering problem</h3>
+<p>Turn technical PDF material into multiple forms of study and revision.</p>
+<details>
+<summary>Technical details</summary>
+<h3>My contribution</h3>
+<p>A desktop application organizes chapters into visual, auditory, reading/writing and practical study modes. Local Ollama support and Anki/Markdown exports are described in the existing portfolio.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#pdf">PyMuPDF</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/pdf-tutor" target="_blank" rel="noopener">Source repository</a>
+<button type="button" class="repo-load" data-repo="pdf-tutor" data-loading="Loading…" data-error="Repository metadata is unavailable. Use the source link." data-updated="Last public update">Load public GitHub activity</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="software" id="yt-dubber">
+<p class="eyebrow">Python · Electron · Whisper · edge-TTS · mpv</p>
+<h2>YouTube Dubber</h2>
+<h3>Engineering problem</h3>
+<p>Translate and synthesize video speech while keeping playback aligned.</p>
+<details>
+<summary>Technical details</summary>
+<h3>My contribution</h3>
+<p>The recorded pipeline retrieves captions or transcribes speech, translates segments, synthesizes audio and plays through mpv. Cached segments reduce repeated processing.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/youtube-dubber" target="_blank" rel="noopener">Source repository</a>
+<button type="button" class="repo-load" data-repo="youtube-dubber" data-loading="Loading…" data-error="Repository metadata is unavailable. Use the source link." data-updated="Last public update">Load public GitHub activity</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="software" id="mongo-pkg">
+<p class="eyebrow">Python · MongoDB Atlas · pytest · tox</p>
+<h2>MongoDB Connector</h2>
+<h3>Engineering problem</h3>
+<p>Make repeated MongoDB CRUD operations easier to reuse and test.</p>
+<details>
+<summary>Technical details</summary>
+<h3>My contribution</h3>
+<p>The mymongoo-automate package wraps insert, find, update and delete operations behind a Python interface. Packaging and tests use pyproject.toml, tox and pytest/unittest.</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#ci">Jenkins / CI/CD</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/mongodb_connectorpkg" target="_blank" rel="noopener">Source repository</a>
+<button type="button" class="repo-load" data-repo="mongodb_connectorpkg" data-loading="Loading…" data-error="Repository metadata is unavailable. Use the source link." data-updated="Last public update">Load public GitHub activity</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+</div>
+<p class="muted">Loads public repository metadata only when requested. No account or token is used.</p>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">Message Ashutosh</button>
+<section id="chat-panel" class="chat-panel" aria-label="Message Ashutosh" hidden data-ready="You can send a message. Replies appear here; response time may vary." data-error="Connection unavailable. Your draft is preserved. Retry or use email." data-sending="Sending…" data-sent="Delivered to Ashutosh’s Telegram.">
+<div class="chat-heading">
+<h2>Message Ashutosh</h2>
+<button type="button" id="chat-close" aria-label="Close">×</button>
+</div>
+<p id="chat-status" role="status">Live messaging is unavailable. Please use email.</p>
+<p>
+<a href="mailto:ash945512@gmail.com">Compose email</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">Name</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">Email (optional)</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">Your message</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">Your name and messages are shared with Ashutosh through Telegram. Email is optional. Website copies expire after 7 days; Telegram copies have separate retention. Do not share sensitive information.</p>
+<button type="submit" id="chat-send">Send message</button>
+<button type="button" id="chat-delete">Delete conversation</button>
+</form>
+<button type="button" id="chat-retry" hidden>Retry connection</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>Built around hardware. Validated through software.</span>
+<a href="contact.html">Contact</a>
+</footer>
+<script src="js/matrix.js">
+</script>
+<script src="js/site.js">
+</script>
+<script src="js/chat-config.js">
+</script>
+<script src="js/chat.js">
+</script>
+<script src="js/projects.js">
+</script>
 </body>
 </html>

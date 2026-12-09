@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>專案 · Ashutosh Tiwari</title>
+<meta name="description" content="嵌入式軟體工程師 — 嵌入式 Linux | 韌體 | BSP | 裝置驅動 | 系統驗證 | 自動化">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/projects.html">
+<meta property="og:title" content="專案 · Ashutosh Tiwari">
+<meta property="og:description" content="嵌入式 Linux | 韌體 | BSP | 裝置驅動 | 系統驗證 | 自動化">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "嵌入式軟體工程師", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/projects.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/projects.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/projects.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/projects.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/projects.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/projects.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/projects.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/projects.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/v2.css">
+</head>
+<body data-page="projects" data-root="../../">
+<a class="skip-link" href="#main">跳至主要內容</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>嵌入式軟體工程師</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">語言</label>
+<select id="language">
+<option value="en">English</option>
+<option value="zh-Hant" selected>繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="hi">हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="暫停動畫" data-off="恢復動畫">暫停動畫</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">查看履歷</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">選單</button>
+<nav id="primary-nav" aria-label="探索工程技術堆疊">
+<a href="index.html">首頁</a>
+<a href="about.html">關於我</a>
+<a href="skills.html">技術能力</a>
+<a href="about.html#experience">工作經歷</a>
+<a href="projects.html" aria-current="page">專案</a>
+<a href="resume.html">履歷</a>
+<a href="contact.html">聯絡</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">$ projects</p>
+<h1>專案</h1>
+</header>
+<p class="lead">精選工程專案</p>
+<div class="project-index">
+<a href="#eaedk">EAEDK</a>
+<a href="#bsp">嵌入式 Linux BSP 與開發板啟動</a>
+<a href="#wifi">USB Wi-Fi 驅動整合</a>
+<a href="#audio">Linux 音訊與串流</a>
+<a href="#pdf-tutor">PDF Tutor</a>
+<a href="#yt-dubber">YouTube Dubber</a>
+<a href="#mongo-pkg">MongoDB Connector</a>
+</div>
+<label class="project-filter">類別<select id="project-category">
+<option value="all">所有類別</option>
+<option value="embedded">嵌入式系統</option>
+<option value="software">軟體與工程工具</option>
+</select>
+</label>
+<div class="case-studies">
+<article class="case-study" data-category="software" id="eaedk">
+<p class="eyebrow">Python · FastAPI · SQLite · Ollama</p>
+<h2>EAEDK</h2>
+<h3>工程問題</h3>
+<p>讓韌體指引實用，同時避免將生成的硬體敘述視為事實。</p>
+<details>
+<summary>技術細節</summary>
+<h3>我的貢獻</h3>
+<p>確定性驗證與風險引擎在本機執行；選用的 Ollama 模型在驗證邊界之外解釋結果。已記錄功能包括開發板設定檔、開機記錄分析及建置檔匯出。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#web">Flask / FastAPI</a>
+<a class="skill-tag-pill" href="skills.html#sqlite">SQLite</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+<a class="skill-tag-pill" href="skills.html#evaluation">AI Model Evaluation</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/eaedk" target="_blank" rel="noopener">原始碼儲存庫</a>
+<button type="button" class="repo-load" data-repo="eaedk" data-loading="載入中…" data-error="儲存庫資料暫時無法取得，請使用原始碼連結。" data-updated="最近公開更新">載入公開 GitHub 活動</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="bsp">
+<p class="eyebrow">Yocto 5.0 · ADSP-SC598 · Linux · JTAG</p>
+<h2>嵌入式 Linux BSP 與開發板啟動</h2>
+<h3>工程問題</h3>
+<p>整合板端硬體與 Linux 軟體堆疊，形成一致且可除錯的系統。</p>
+<details>
+<summary>技術細節</summary>
+<h3>我的貢獻</h3>
+<p>既有經歷涵蓋 ADSP-SC598 的 Yocto BSP 與配方層、SoC 啟動及驅動整合。板端描述、開機記錄與硬體除錯是主要檢查邊界。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#kernel">Linux Kernel</a>
+<a class="skill-tag-pill" href="skills.html#devicetree">Device Tree</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="wifi">
+<p class="eyebrow">BCM4373 · brcmfmac · USB · Yocto</p>
+<h2>USB Wi-Fi 驅動整合</h2>
+<h3>工程問題</h3>
+<p>將 BCM4373 USB 無線裝置整合至嵌入式 Linux 音訊平台。</p>
+<details>
+<summary>技術細節</summary>
+<h3>我的貢獻</h3>
+<p>已記錄工作包含 ADSP-SC598 的 brcmfmac 移植與 Yocto 整合。USB 列舉、韌體載入及網路關聯分別構成診斷階段。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#wifi">brcmfmac / Wi-Fi</a>
+<a class="skill-tag-pill" href="skills.html#drivers">Device Drivers</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="audio">
+<p class="eyebrow">ALSA · SHARC · AirPlay · ADSP-SC598</p>
+<h2>Linux 音訊與串流</h2>
+<h3>工程問題</h3>
+<p>理解 Linux、DSP 處理與網路串流之間的音訊路徑。</p>
+<details>
+<summary>技術細節</summary>
+<h3>我的貢獻</h3>
+<p>既有作品集記錄 SHARC-ALSA 與 AirPlay 串流除錯。PCM 路由、緩衝區邊界及時脈是調查重點；USB 專屬實作細節仍待確認。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#audio">ALSA / ASoC</a>
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#dma">DMA / Interrupts</a>
+</div>
+</article>
+<article class="case-study" data-category="software" id="pdf-tutor">
+<p class="eyebrow">Python · Tkinter · Ollama · PDF</p>
+<h2>PDF Tutor</h2>
+<h3>工程問題</h3>
+<p>將技術 PDF 內容轉為多種學習與複習方式。</p>
+<details>
+<summary>技術細節</summary>
+<h3>我的貢獻</h3>
+<p>桌面應用程式依視覺、聽覺、讀寫及實作模式整理章節。既有作品集記錄本機 Ollama 支援及 Anki/Markdown 匯出。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#pdf">PyMuPDF</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/pdf-tutor" target="_blank" rel="noopener">原始碼儲存庫</a>
+<button type="button" class="repo-load" data-repo="pdf-tutor" data-loading="載入中…" data-error="儲存庫資料暫時無法取得，請使用原始碼連結。" data-updated="最近公開更新">載入公開 GitHub 活動</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="software" id="yt-dubber">
+<p class="eyebrow">Python · Electron · Whisper · edge-TTS · mpv</p>
+<h2>YouTube Dubber</h2>
+<h3>工程問題</h3>
+<p>翻譯並合成影片語音，同時維持播放同步。</p>
+<details>
+<summary>技術細節</summary>
+<h3>我的貢獻</h3>
+<p>已記錄流程擷取字幕或轉錄語音、翻譯片段、合成音訊並透過 mpv 播放；快取片段可減少重複處理。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/youtube-dubber" target="_blank" rel="noopener">原始碼儲存庫</a>
+<button type="button" class="repo-load" data-repo="youtube-dubber" data-loading="載入中…" data-error="儲存庫資料暫時無法取得，請使用原始碼連結。" data-updated="最近公開更新">載入公開 GitHub 活動</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="software" id="mongo-pkg">
+<p class="eyebrow">Python · MongoDB Atlas · pytest · tox</p>
+<h2>MongoDB Connector</h2>
+<h3>工程問題</h3>
+<p>讓重複的 MongoDB CRUD 操作更容易重用與測試。</p>
+<details>
+<summary>技術細節</summary>
+<h3>我的貢獻</h3>
+<p>mymongoo-automate 套件透過 Python 介面封裝新增、查詢、更新及刪除操作；封裝與測試使用 pyproject.toml、tox 及 pytest/unittest。</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#ci">Jenkins / CI/CD</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/mongodb_connectorpkg" target="_blank" rel="noopener">原始碼儲存庫</a>
+<button type="button" class="repo-load" data-repo="mongodb_connectorpkg" data-loading="載入中…" data-error="儲存庫資料暫時無法取得，請使用原始碼連結。" data-updated="最近公開更新">載入公開 GitHub 活動</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+</div>
+<p class="muted">僅在要求時載入公開儲存庫資料，不使用帳號或權杖。</p>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">傳訊給 Ashutosh</button>
+<section id="chat-panel" class="chat-panel" aria-label="傳訊給 Ashutosh" hidden data-ready="您可以傳送訊息，回覆將顯示於此；回覆時間可能不同。" data-error="連線無法使用，草稿已保留。請重試或使用電子郵件。" data-sending="傳送中…" data-sent="已送達 Ashutosh 的 Telegram。">
+<div class="chat-heading">
+<h2>傳訊給 Ashutosh</h2>
+<button type="button" id="chat-close" aria-label="關閉">×</button>
+</div>
+<p id="chat-status" role="status">即時訊息暫停使用，請透過電子郵件聯絡。</p>
+<p>
+<a href="mailto:ash945512@gmail.com">撰寫電子郵件</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">姓名</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">電子郵件（選填）</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">您的訊息</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">您的姓名與訊息會透過 Telegram 傳送給 Ashutosh。電子郵件為選填。網站副本會在 7 天後到期；Telegram 副本另有保留政策。請勿提供敏感資訊。</p>
+<button type="submit" id="chat-send">傳送訊息</button>
+<button type="button" id="chat-delete">刪除對話</button>
+</form>
+<button type="button" id="chat-retry" hidden>重新連線</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>以硬體為基礎，透過軟體驗證。</span>
+<a href="contact.html">聯絡</a>
+</footer>
+<script src="../../js/matrix.js">
+</script>
+<script src="../../js/site.js">
+</script>
+<script src="../../js/chat-config.js">
+</script>
+<script src="../../js/chat.js">
+</script>
+<script src="../../js/projects.js">
+</script>
+</body>
+</html>

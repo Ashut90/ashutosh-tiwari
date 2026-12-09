@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /ashutoshtiwari.github.io/admin.html
+Sitemap: https://ashut90.github.io/ashutoshtiwari.github.io/sitemap.xml

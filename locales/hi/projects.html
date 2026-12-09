@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>परियोजनाएँ · Ashutosh Tiwari</title>
+<meta name="description" content="एम्बेडेड सॉफ़्टवेयर इंजीनियर — Embedded Linux | Firmware | BSP | Device Drivers | सिस्टम सत्यापन | ऑटोमेशन">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/projects.html">
+<meta property="og:title" content="परियोजनाएँ · Ashutosh Tiwari">
+<meta property="og:description" content="Embedded Linux | Firmware | BSP | Device Drivers | सिस्टम सत्यापन | ऑटोमेशन">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "एम्बेडेड सॉफ़्टवेयर इंजीनियर", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/projects.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/projects.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/projects.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/projects.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/projects.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/projects.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/projects.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/projects.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/projects.html">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/v2.css">
+</head>
+<body data-page="projects" data-root="../../">
+<a class="skip-link" href="#main">मुख्य सामग्री पर जाएँ</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>एम्बेडेड सॉफ़्टवेयर इंजीनियर</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">भाषा</label>
+<select id="language">
+<option value="en">English</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="hi" selected>हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="एनिमेशन रोकें" data-off="एनिमेशन चलाएँ">एनिमेशन रोकें</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">CV देखें</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">मेन्यू</button>
+<nav id="primary-nav" aria-label="इंजीनियरिंग स्टैक देखें">
+<a href="index.html">मुखपृष्ठ</a>
+<a href="about.html">परिचय</a>
+<a href="skills.html">कौशल</a>
+<a href="about.html#experience">अनुभव</a>
+<a href="projects.html" aria-current="page">परियोजनाएँ</a>
+<a href="resume.html">अनुभव</a>
+<a href="contact.html">संपर्क</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">$ projects</p>
+<h1>परियोजनाएँ</h1>
+</header>
+<p class="lead">चुनिंदा इंजीनियरिंग कार्य</p>
+<div class="project-index">
+<a href="#eaedk">EAEDK</a>
+<a href="#bsp">Embedded Linux BSP और बोर्ड ब्रिंग-अप</a>
+<a href="#wifi">USB Wi-Fi ड्राइवर इंटीग्रेशन</a>
+<a href="#audio">Linux ऑडियो और स्ट्रीमिंग</a>
+<a href="#pdf-tutor">PDF Tutor</a>
+<a href="#yt-dubber">YouTube Dubber</a>
+<a href="#mongo-pkg">MongoDB Connector</a>
+</div>
+<label class="project-filter">श्रेणी<select id="project-category">
+<option value="all">सभी श्रेणियाँ</option>
+<option value="embedded">एम्बेडेड सिस्टम</option>
+<option value="software">सॉफ़्टवेयर और इंजीनियरिंग टूल</option>
+</select>
+</label>
+<div class="case-studies">
+<article class="case-study" data-category="software" id="eaedk">
+<p class="eyebrow">Python · FastAPI · SQLite · Ollama</p>
+<h2>EAEDK</h2>
+<h3>इंजीनियरिंग समस्या</h3>
+<p>जनरेट किए हार्डवेयर कथनों को तथ्य माने बिना उपयोगी firmware मार्गदर्शन दें।</p>
+<details>
+<summary>तकनीकी विवरण</summary>
+<h3>मेरा योगदान</h3>
+<p>deterministic validation और risk engines स्थानीय चलती हैं। वैकल्पिक Ollama मॉडल सत्यापन सीमा के बाहर परिणाम समझाता है। दर्ज सुविधाओं में बोर्ड प्रोफ़ाइल, boot-log जाँच और build-file export हैं।</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#web">Flask / FastAPI</a>
+<a class="skill-tag-pill" href="skills.html#sqlite">SQLite</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+<a class="skill-tag-pill" href="skills.html#evaluation">AI Model Evaluation</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/eaedk" target="_blank" rel="noopener">सोर्स रिपॉज़िटरी</a>
+<button type="button" class="repo-load" data-repo="eaedk" data-loading="लोड हो रहा है…" data-error="रिपॉज़िटरी डेटा उपलब्ध नहीं है। सोर्स लिंक उपयोग करें।" data-updated="अंतिम सार्वजनिक अपडेट">सार्वजनिक GitHub गतिविधि लोड करें</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="bsp">
+<p class="eyebrow">Yocto 5.0 · ADSP-SC598 · Linux · JTAG</p>
+<h2>Embedded Linux BSP और बोर्ड ब्रिंग-अप</h2>
+<h3>इंजीनियरिंग समस्या</h3>
+<p>बोर्ड हार्डवेयर और Linux स्टैक को सुसंगत, डिबग करने योग्य सिस्टम में जोड़ें।</p>
+<details>
+<summary>तकनीकी विवरण</summary>
+<h3>मेरा योगदान</h3>
+<p>दर्ज अनुभव में ADSP-SC598 पर Yocto BSP, recipe layers, SoC bring-up और driver integration हैं। बोर्ड विवरण, boot logs और hardware debugging मुख्य जाँच बिंदु हैं।</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#kernel">Linux Kernel</a>
+<a class="skill-tag-pill" href="skills.html#devicetree">Device Tree</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="wifi">
+<p class="eyebrow">BCM4373 · brcmfmac · USB · Yocto</p>
+<h2>USB Wi-Fi ड्राइवर इंटीग्रेशन</h2>
+<h3>इंजीनियरिंग समस्या</h3>
+<p>BCM4373 USB वायरलेस डिवाइस को एम्बेडेड Linux ऑडियो प्लेटफ़ॉर्म में जोड़ें।</p>
+<details>
+<summary>तकनीकी विवरण</summary>
+<h3>मेरा योगदान</h3>
+<p>दर्ज कार्य में ADSP-SC598 पर brcmfmac पोर्टिंग और Yocto इंटीग्रेशन हैं। USB enumeration, firmware loading और network association अलग निदान चरण हैं।</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#wifi">brcmfmac / Wi-Fi</a>
+<a class="skill-tag-pill" href="skills.html#drivers">Device Drivers</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#yocto">Yocto / OpenEmbedded</a>
+<a class="skill-tag-pill" href="skills.html#jtag">JTAG / GDB</a>
+</div>
+</article>
+<article class="case-study" data-category="embedded" id="audio">
+<p class="eyebrow">ALSA · SHARC · AirPlay · ADSP-SC598</p>
+<h2>Linux ऑडियो और स्ट्रीमिंग</h2>
+<h3>इंजीनियरिंग समस्या</h3>
+<p>Linux, DSP processing और नेटवर्क स्ट्रीमिंग के बीच ऑडियो पथ समझें।</p>
+<details>
+<summary>तकनीकी विवरण</summary>
+<h3>मेरा योगदान</h3>
+<p>मौजूदा पोर्टफोलियो में SHARC-ALSA और AirPlay stream debugging दर्ज है। PCM routing, buffer boundaries और clocks जाँच बिंदु हैं; USB-विशिष्ट कार्यान्वयन की पुष्टि शेष है।</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#audio">ALSA / ASoC</a>
+<a class="skill-tag-pill" href="skills.html#soc">ADSP-SC598 / SHARC</a>
+<a class="skill-tag-pill" href="skills.html#usb">USB</a>
+<a class="skill-tag-pill" href="skills.html#dma">DMA / Interrupts</a>
+</div>
+</article>
+<article class="case-study" data-category="software" id="pdf-tutor">
+<p class="eyebrow">Python · Tkinter · Ollama · PDF</p>
+<h2>PDF Tutor</h2>
+<h3>इंजीनियरिंग समस्या</h3>
+<p>तकनीकी PDF सामग्री को अलग-अलग अध्ययन और पुनरावृत्ति रूपों में बदलें।</p>
+<details>
+<summary>तकनीकी विवरण</summary>
+<h3>मेरा योगदान</h3>
+<p>डेस्कटॉप ऐप अध्यायों को दृश्य, श्रवण, पढ़ने/लिखने और व्यावहारिक अध्ययन में बाँटता है। स्थानीय Ollama और Anki/Markdown export मौजूदा पोर्टफोलियो में दर्ज हैं।</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#pdf">PyMuPDF</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/pdf-tutor" target="_blank" rel="noopener">सोर्स रिपॉज़िटरी</a>
+<button type="button" class="repo-load" data-repo="pdf-tutor" data-loading="लोड हो रहा है…" data-error="रिपॉज़िटरी डेटा उपलब्ध नहीं है। सोर्स लिंक उपयोग करें।" data-updated="अंतिम सार्वजनिक अपडेट">सार्वजनिक GitHub गतिविधि लोड करें</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="software" id="yt-dubber">
+<p class="eyebrow">Python · Electron · Whisper · edge-TTS · mpv</p>
+<h2>YouTube Dubber</h2>
+<h3>इंजीनियरिंग समस्या</h3>
+<p>प्लेबैक तालमेल रखते हुए वीडियो भाषण का अनुवाद और संश्लेषण करें।</p>
+<details>
+<summary>तकनीकी विवरण</summary>
+<h3>मेरा योगदान</h3>
+<p>दर्ज पाइपलाइन captions लेती या speech transcribe करती है, segments अनुवाद करती है, ऑडियो बनाती है और mpv से चलाती है। cache दोबारा प्रोसेसिंग घटाता है।</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#llm">Ollama / Local LLMs</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/youtube-dubber" target="_blank" rel="noopener">सोर्स रिपॉज़िटरी</a>
+<button type="button" class="repo-load" data-repo="youtube-dubber" data-loading="लोड हो रहा है…" data-error="रिपॉज़िटरी डेटा उपलब्ध नहीं है। सोर्स लिंक उपयोग करें।" data-updated="अंतिम सार्वजनिक अपडेट">सार्वजनिक GitHub गतिविधि लोड करें</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+<article class="case-study" data-category="software" id="mongo-pkg">
+<p class="eyebrow">Python · MongoDB Atlas · pytest · tox</p>
+<h2>MongoDB Connector</h2>
+<h3>इंजीनियरिंग समस्या</h3>
+<p>दोहराए MongoDB CRUD कार्यों को पुनः उपयोग और परीक्षण में आसान बनाएँ।</p>
+<details>
+<summary>तकनीकी विवरण</summary>
+<h3>मेरा योगदान</h3>
+<p>mymongoo-automate पैकेज Python इंटरफ़ेस में insert, find, update और delete समेटता है। packaging और tests में pyproject.toml, tox और pytest/unittest हैं।</p>
+</details>
+<div class="tag-list">
+<a class="skill-tag-pill" href="skills.html#python">Python / Pytest</a>
+<a class="skill-tag-pill" href="skills.html#ci">Jenkins / CI/CD</a>
+</div>
+<div class="repo-links">
+<a href="https://github.com/Ashut90/mongodb_connectorpkg" target="_blank" rel="noopener">सोर्स रिपॉज़िटरी</a>
+<button type="button" class="repo-load" data-repo="mongodb_connectorpkg" data-loading="लोड हो रहा है…" data-error="रिपॉज़िटरी डेटा उपलब्ध नहीं है। सोर्स लिंक उपयोग करें।" data-updated="अंतिम सार्वजनिक अपडेट">सार्वजनिक GitHub गतिविधि लोड करें</button>
+<p class="repo-result" aria-live="polite">
+</p>
+</div>
+</article>
+</div>
+<p class="muted">अनुरोध पर केवल सार्वजनिक रिपॉज़िटरी डेटा लोड होता है। खाते या टोकन की आवश्यकता नहीं।</p>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">Ashutosh को संदेश भेजें</button>
+<section id="chat-panel" class="chat-panel" aria-label="Ashutosh को संदेश भेजें" hidden data-ready="आप संदेश भेज सकते हैं। उत्तर यहाँ दिखेंगे; जवाब आने में समय लग सकता है।" data-error="कनेक्शन उपलब्ध नहीं। ड्राफ़्ट सुरक्षित है। फिर कोशिश करें या ईमेल करें।" data-sending="भेज रहे हैं…" data-sent="Ashutosh के Telegram पर पहुँच गया।">
+<div class="chat-heading">
+<h2>Ashutosh को संदेश भेजें</h2>
+<button type="button" id="chat-close" aria-label="बंद करें">×</button>
+</div>
+<p id="chat-status" role="status">लाइव मैसेजिंग उपलब्ध नहीं है। कृपया ईमेल उपयोग करें।</p>
+<p>
+<a href="mailto:ash945512@gmail.com">ईमेल लिखें</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">नाम</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">ईमेल (वैकल्पिक)</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">आपका संदेश</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">आपका नाम और संदेश Telegram के माध्यम से Ashutosh के साथ साझा किए जाते हैं। ईमेल वैकल्पिक है। वेबसाइट की प्रतियाँ 7 दिनों बाद समाप्त होती हैं; Telegram की प्रतियों के लिए अलग प्रतिधारण नीति है। संवेदनशील जानकारी साझा न करें।</p>
+<button type="submit" id="chat-send">संदेश भेजें</button>
+<button type="button" id="chat-delete">बातचीत हटाएँ</button>
+</form>
+<button type="button" id="chat-retry" hidden>फिर कनेक्ट करें</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>हार्डवेयर पर आधारित। सॉफ़्टवेयर से सत्यापित।</span>
+<a href="contact.html">संपर्क</a>
+</footer>
+<script src="../../js/matrix.js">
+</script>
+<script src="../../js/site.js">
+</script>
+<script src="../../js/chat-config.js">
+</script>
+<script src="../../js/chat.js">
+</script>
+<script src="../../js/projects.js">
+</script>
+</body>
+</html>

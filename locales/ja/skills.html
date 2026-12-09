@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術スキル · Ashutosh Tiwari</title>
+<meta name="description" content="組み込みソフトウェアエンジニア — Embedded Linux | Firmware | BSP | Device Drivers | システム検証 | 自動化">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/skills.html">
+<meta property="og:title" content="技術スキル · Ashutosh Tiwari">
+<meta property="og:description" content="Embedded Linux | Firmware | BSP | Device Drivers | システム検証 | 自動化">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "組み込みソフトウェアエンジニア", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/skills.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/skills.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/skills.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/skills.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/skills.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/skills.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/skills.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/skills.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/skills.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/skills.html">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/skills.css">
+<link rel="stylesheet" href="../../css/v2.css">
+</head>
+<body data-page="skills" data-root="../../">
+<a class="skip-link" href="#main">本文へ移動</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>組み込みソフトウェアエンジニア</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">言語</label>
+<select id="language">
+<option value="en">English</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja" selected>日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="hi">हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="アニメーションを停止" data-off="アニメーションを再開">アニメーションを停止</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">CVを見る</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">メニュー</button>
+<nav id="primary-nav" aria-label="専門分野を見る">
+<a href="index.html">ホーム</a>
+<a href="about.html">プロフィール</a>
+<a href="skills.html" aria-current="page">技術スキル</a>
+<a href="about.html#experience">職務経歴</a>
+<a href="projects.html">プロジェクト</a>
+<a href="resume.html">経歴書</a>
+<a href="contact.html">お問い合わせ</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">$ lsmod --explore</p>
+<h1>技術スキル</h1>
+</header>
+<p class="lead">スキルを選ぶと実務経験と関連技術が表示されます。ツール名でも検索できます。</p>
+<div class="skill-filters">
+<label>技術・ツール・用途を検索<input type="search" id="skill-search">
+</label>
+<label>カテゴリ<select id="skill-category">
+<option value="all">すべてのカテゴリ</option>
+<option value="kernel">カーネルとBSP</option>
+<option value="hardware">ハードウェアとインターフェース</option>
+<option value="software">ソフトウェアと自動化</option>
+<option value="validation">検証とDevOps</option>
+<option value="ai">AIとエンジニアリングツール</option>
+</select>
+</label>
+</div>
+<p id="skill-count" aria-live="polite">
+</p>
+<p id="skill-empty" hidden>該当するスキルがありません。別の語句で検索してください。</p>
+<svg id="pcb-traces" aria-hidden="true">
+</svg>
+<div class="skills-map">
+<details class="skill-node" id="yocto" data-category="kernel" data-related="kernel devicetree uboot">
+<summary class="skill-chip">Yocto / OpenEmbedded<span>カーネルとBSP</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>ADSP-SC598でYocto 5.0 BSPとレシピレイヤー、Linuxボード立ち上げ、Device Tree統合に取り組みました。</p>
+<h3>用途の概要</h3>
+<p>レシピとレイヤーでLinuxイメージとボード対応を構成。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>BitBake, OpenEmbedded, Linux</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#kernel">Linux Kernel</a>
+<a href="#devicetree">Device Tree</a>
+<a href="#uboot">U-Boot</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSPとボード立ち上げ</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="kernel" data-category="kernel" data-related="drivers dma devicetree">
+<summary class="skill-chip">Linux Kernel<span>カーネルとBSP</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>ADSP-SC598でYocto 5.0 BSPとレシピレイヤー、Linuxボード立ち上げ、Device Tree統合に取り組みました。</p>
+<h3>用途の概要</h3>
+<p>メモリ、プロセス、ハードウェアを管理するOS基盤。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>dmesg, Kconfig, make</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#drivers">Device Drivers</a>
+<a href="#dma">DMA / Interrupts</a>
+<a href="#devicetree">Device Tree</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSPとボード立ち上げ</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="drivers" data-category="kernel" data-related="kernel usb jtag">
+<summary class="skill-chip">Device Drivers<span>カーネルとBSP</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>ADSP-SC598向けBCM4373 USB Wi-Fi立ち上げとbrcmfmacドライバ移植に取り組みました。</p>
+<h3>用途の概要</h3>
+<p>カーネルと機器を接続し、I/Oとリソースを管理。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Linux, C, sysfs</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#kernel">Linux Kernel</a>
+<a href="#usb">USB</a>
+<a href="#jtag">JTAG / GDB</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">USB Wi-Fiドライバ統合</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="wifi" data-category="kernel" data-related="usb drivers network">
+<summary class="skill-chip">brcmfmac / Wi-Fi<span>カーネルとBSP</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>ADSP-SC598向けBCM4373 USB Wi-Fi立ち上げとbrcmfmacドライバ移植に取り組みました。</p>
+<h3>用途の概要</h3>
+<p>Broadcom Wi-Fi機器のファームウェア読み込みと接続を統合。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>brcmfmac, iw, dmesg</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#usb">USB</a>
+<a href="#drivers">Device Drivers</a>
+<a href="#network">Networking / iperf3</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">USB Wi-Fiドライバ統合</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="devicetree" data-category="kernel" data-related="drivers yocto uboot">
+<summary class="skill-chip">Device Tree<span>カーネルとBSP</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>ADSP-SC598でYocto 5.0 BSPとレシピレイヤー、Linuxボード立ち上げ、Device Tree統合に取り組みました。</p>
+<h3>用途の概要</h3>
+<p>周辺機器、クロック、ピンの構成をOSに記述。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>dtc, DTS, Linux</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#drivers">Device Drivers</a>
+<a href="#yocto">Yocto / OpenEmbedded</a>
+<a href="#uboot">U-Boot</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSPとボード立ち上げ</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="uboot" data-category="kernel" data-related="devicetree kernel">
+<summary class="skill-chip">U-Boot<span>カーネルとBSP</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">個人の使用経験は未確認</p>
+<p>関連分野として掲載しています。根拠がない個人の使用経験は主張しません。</p>
+<h3>用途の概要</h3>
+<p>ハードウェアを初期化し、OSイメージを読み込む。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>U-Boot, serial console</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#devicetree">Device Tree</a>
+<a href="#kernel">Linux Kernel</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSPとボード立ち上げ</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="audio" data-category="kernel" data-related="soc dma usb">
+<summary class="skill-chip">ALSA / ASoC<span>カーネルとBSP</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>SHARC-ALSAとAirPlayストリームのデバッグ経験を記載。PCM経路、バッファ境界、クロックを調査対象とします。</p>
+<h3>用途の概要</h3>
+<p>LinuxのPCM経路、クロック、SoC音声接続を構成。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>ALSA, aplay, arecord</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#soc">ADSP-SC598 / SHARC</a>
+<a href="#dma">DMA / Interrupts</a>
+<a href="#usb">USB</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#audio">Linux音声とストリーミング</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="soc" data-category="hardware" data-related="yocto audio jtag">
+<summary class="skill-chip">ADSP-SC598 / SHARC<span>ハードウェアとインターフェース</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>ADSP-SC598のUSB Wi-Fi統合、Yocto BSP、brcmfmac移植、JTAG/GDBデバッグ、Python検証。</p>
+<h3>用途の概要</h3>
+<p>アプリケーション処理とSHARC DSPの音声処理を連携。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Yocto, JTAG, ALSA</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#yocto">Yocto / OpenEmbedded</a>
+<a href="#audio">ALSA / ASoC</a>
+<a href="#jtag">JTAG / GDB</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#audio">Linux音声とストリーミング</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="arm" data-category="hardware" data-related="c dma jtag">
+<summary class="skill-chip">ARM Cortex-M<span>ハードウェアとインターフェース</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>既存の経歴書にはARM Cortex-M4ブートローダー、割り込み、DMA、メモリ管理の実務が記載されています。</p>
+<h3>用途の概要</h3>
+<p>マイクロコントローラのファームウェアと例外処理。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Embedded C, GDB, JTAG</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#c">C / Embedded C</a>
+<a href="#dma">DMA / Interrupts</a>
+<a href="#jtag">JTAG / GDB</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSPとボード立ち上げ</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="usb" data-category="hardware" data-related="drivers wifi audio">
+<summary class="skill-chip">USB<span>ハードウェアとインターフェース</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>ADSP-SC598向けBCM4373 USB Wi-Fi立ち上げとbrcmfmacドライバ移植に取り組みました。</p>
+<h3>用途の概要</h3>
+<p>列挙とエンドポイントを通じた機器接続とデータ転送。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>lsusb, usbmon, Linux</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#drivers">Device Drivers</a>
+<a href="#wifi">brcmfmac / Wi-Fi</a>
+<a href="#audio">ALSA / ASoC</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">USB Wi-Fiドライバ統合</a>
+<a href="projects.html#audio">Linux音声とストリーミング</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="interfaces" data-category="hardware" data-related="devicetree arm drivers">
+<summary class="skill-chip">I2C / SPI / UART / GPIO<span>ハードウェアとインターフェース</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">個人の使用経験は未確認</p>
+<p>関連分野として掲載しています。根拠がない個人の使用経験は主張しません。</p>
+<h3>用途の概要</h3>
+<p>シリアルバスとデジタルピンによる周辺機器の通信。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Logic analyzer, serial console</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#devicetree">Device Tree</a>
+<a href="#arm">ARM Cortex-M</a>
+<a href="#drivers">Device Drivers</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSPとボード立ち上げ</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="dma" data-category="hardware" data-related="arm kernel audio">
+<summary class="skill-chip">DMA / Interrupts<span>ハードウェアとインターフェース</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>既存の経歴書にはARM Cortex-M4ブートローダー、割り込み、DMA、メモリ管理の実務が記載されています。</p>
+<h3>用途の概要</h3>
+<p>CPU負荷を抑えたデータ転送とハードウェアイベント応答。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Embedded C, GDB</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#arm">ARM Cortex-M</a>
+<a href="#kernel">Linux Kernel</a>
+<a href="#audio">ALSA / ASoC</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSPとボード立ち上げ</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="jtag" data-category="hardware" data-related="arm drivers soc">
+<summary class="skill-chip">JTAG / GDB<span>ハードウェアとインターフェース</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>ADSP-SC598のUSB Wi-Fi統合、Yocto BSP、brcmfmac移植、JTAG/GDBデバッグ、Python検証。</p>
+<h3>用途の概要</h3>
+<p>ブレークポイント、メモリ、実行状態から不具合を特定。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>GDB, hardware debugger</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#arm">ARM Cortex-M</a>
+<a href="#drivers">Device Drivers</a>
+<a href="#soc">ADSP-SC598 / SHARC</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSPとボード立ち上げ</a>
+<a href="projects.html#wifi">USB Wi-Fiドライバ統合</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="c" data-category="software" data-related="arm drivers dma">
+<summary class="skill-chip">C / Embedded C<span>ソフトウェアと自動化</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>既存の経歴書にはARM Cortex-M4ブートローダー、割り込み、DMA、メモリ管理の実務が記載されています。</p>
+<h3>用途の概要</h3>
+<p>レジスタ操作、メモリ管理、組み込み制御を実装。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>GCC, GDB, make</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#arm">ARM Cortex-M</a>
+<a href="#drivers">Device Drivers</a>
+<a href="#dma">DMA / Interrupts</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSPとボード立ち上げ</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="python" data-category="software" data-related="validation ci api">
+<summary class="skill-chip">Python / Pytest<span>ソフトウェアと自動化</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>Android AI機器のPython検証、ADB経由のGPS APIテスト、Linux CI/CD。</p>
+<h3>用途の概要</h3>
+<p>テスト、ログ解析、ハードウェア検証を自動化。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Python, pytest, tox</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#validation">Embedded System Validation</a>
+<a href="#ci">Jenkins / CI/CD</a>
+<a href="#api">API Testing / Postman</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+<a href="projects.html#mongo-pkg">MongoDB Connector</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="cpp" data-category="software" data-related="c python">
+<summary class="skill-chip">C++<span>ソフトウェアと自動化</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>PythonとC++によるCNNパターン認識、信号処理、データパイプライン開発。</p>
+<h3>用途の概要</h3>
+<p>型とリソース寿命を使うシステム・データ処理開発。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>C++, compiler, debugger</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#c">C / Embedded C</a>
+<a href="#python">Python / Pytest</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="shell" data-category="software" data-related="yocto ci network">
+<summary class="skill-chip">Bash / Linux CLI<span>ソフトウェアと自動化</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>Android AI機器のPython検証、ADB経由のGPS APIテスト、Linux CI/CD。</p>
+<h3>用途の概要</h3>
+<p>ログ収集、環境調査、ビルド作業をコマンドで自動化。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Bash, grep, journalctl</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#yocto">Yocto / OpenEmbedded</a>
+<a href="#ci">Jenkins / CI/CD</a>
+<a href="#network">Networking / iperf3</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSPとボード立ち上げ</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="web" data-category="software" data-related="python sqlite api">
+<summary class="skill-chip">Flask / FastAPI<span>ソフトウェアと自動化</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>EAEDKでFastAPIを使用。Flaskは元のスキル一覧にありますが、具体的な実装は未確認です。</p>
+<h3>用途の概要</h3>
+<p>Pythonの機能を検証可能なHTTP APIとして提供。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Python, HTTP, OpenAPI</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#sqlite">SQLite</a>
+<a href="#api">API Testing / Postman</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="sqlite" data-category="software" data-related="python web">
+<summary class="skill-chip">SQLite<span>ソフトウェアと自動化</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>ローカルの検証・リスクエンジンを中心に、FastAPIとSQLiteを使用。Ollamaによる説明は検証処理と分離し、ボード設定、ログ解析、ビルドファイル出力を扱います。</p>
+<h3>用途の概要</h3>
+<p>専用サーバーなしでローカルデータをトランザクション保存。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>SQL, Python sqlite3</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#web">Flask / FastAPI</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="validation" data-category="validation" data-related="python android ci">
+<summary class="skill-chip">Embedded System Validation<span>検証とDevOps</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>Android AI機器のPython検証、ADB経由のGPS APIテスト、Linux CI/CD。</p>
+<h3>用途の概要</h3>
+<p>ハードウェアとソフトウェアの統合動作を検証。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Python, logs, test plans</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#android">Android / ADB</a>
+<a href="#ci">Jenkins / CI/CD</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#bsp">Embedded Linux BSPとボード立ち上げ</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="android" data-category="validation" data-related="validation python">
+<summary class="skill-chip">Android / ADB<span>検証とDevOps</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>Android AI機器のPython検証、ADB経由のGPS APIテスト、Linux CI/CD。</p>
+<h3>用途の概要</h3>
+<p>ADBとログでAndroid機器の診断・テストを実施。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>ADB, logcat, Python</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#validation">Embedded System Validation</a>
+<a href="#python">Python / Pytest</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="git" data-category="validation" data-related="ci yocto">
+<summary class="skill-chip">Git / Gerrit<span>検証とDevOps</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">個人の使用経験は未確認</p>
+<p>関連分野として掲載しています。根拠がない個人の使用経験は主張しません。</p>
+<h3>用途の概要</h3>
+<p>変更履歴を管理し、パッチをレビュー・統合。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Git, Gerrit</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#ci">Jenkins / CI/CD</a>
+<a href="#yocto">Yocto / OpenEmbedded</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+<a href="projects.html#bsp">Embedded Linux BSPとボード立ち上げ</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="ci" data-category="validation" data-related="git python validation">
+<summary class="skill-chip">Jenkins / CI/CD<span>検証とDevOps</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">個人の使用経験は未確認</p>
+<p>関連分野として掲載しています。根拠がない個人の使用経験は主張しません。</p>
+<h3>用途の概要</h3>
+<p>変更ごとにビルドと検証を繰り返し実行。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Jenkins, Git, test runners</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#git">Git / Gerrit</a>
+<a href="#python">Python / Pytest</a>
+<a href="#validation">Embedded System Validation</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#mongo-pkg">MongoDB Connector</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="api" data-category="validation" data-related="web python validation">
+<summary class="skill-chip">API Testing / Postman<span>検証とDevOps</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">個人の使用経験は未確認</p>
+<p>関連分野として掲載しています。根拠がない個人の使用経験は主張しません。</p>
+<h3>用途の概要</h3>
+<p>APIの契約、エラー、認可を制御された入力で検証。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>HTTP, Postman, pytest</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#web">Flask / FastAPI</a>
+<a href="#python">Python / Pytest</a>
+<a href="#validation">Embedded System Validation</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="network" data-category="validation" data-related="wifi usb shell">
+<summary class="skill-chip">Networking / iperf3<span>検証とDevOps</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">個人の使用経験は未確認</p>
+<p>関連分野として掲載しています。根拠がない個人の使用経験は主張しません。</p>
+<h3>用途の概要</h3>
+<p>アドレス、経路、スループットから接続不具合を調査。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>ip, iw, iperf3</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#wifi">brcmfmac / Wi-Fi</a>
+<a href="#usb">USB</a>
+<a href="#shell">Bash / Linux CLI</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#wifi">USB Wi-Fiドライバ統合</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="llm" data-category="ai" data-related="evaluation python">
+<summary class="skill-chip">Ollama / Local LLMs<span>AIとエンジニアリングツール</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">実務での活用経験</p>
+<p>ローカルの検証・リスクエンジンを中心に、FastAPIとSQLiteを使用。Ollamaによる説明は検証処理と分離し、ボード設定、ログ解析、ビルドファイル出力を扱います。</p>
+<h3>用途の概要</h3>
+<p>ローカル言語モデルを利用し、説明と確定的な検証を分離。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Ollama, Python</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#evaluation">AI Model Evaluation</a>
+<a href="#python">Python / Pytest</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+<a href="projects.html#pdf-tutor">PDF Tutor</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="pdf" data-category="ai" data-related="python llm">
+<summary class="skill-chip">PyMuPDF<span>AIとエンジニアリングツール</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">個人の使用経験は未確認</p>
+<p>関連分野として掲載しています。根拠がない個人の使用経験は主張しません。</p>
+<h3>用途の概要</h3>
+<p>PDFの文章と構造を抽出し、検索・学習ツールに利用。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Python, PDF</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#python">Python / Pytest</a>
+<a href="#llm">Ollama / Local LLMs</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#pdf-tutor">PDF Tutor</a>
+</div>
+</div>
+</details>
+<details class="skill-node" id="evaluation" data-category="ai" data-related="llm python validation">
+<summary class="skill-chip">AI Model Evaluation<span>AIとエンジニアリングツール</span>
+</summary>
+<div class="skill-description">
+<h3>経験の区分</h3>
+<p class="classification">個人の使用経験は未確認</p>
+<p>関連分野として掲載しています。根拠がない個人の使用経験は主張しません。</p>
+<h3>用途の概要</h3>
+<p>定義済みケースでモデル出力の品質と信頼性を評価。</p>
+<a href="resume.html">関連する経歴</a>
+<h3>関連ツール</h3>
+<p>Test datasets, Python</p>
+<h3>関連スキル</h3>
+<div class="tag-list">
+<a href="#llm">Ollama / Local LLMs</a>
+<a href="#python">Python / Pytest</a>
+<a href="#validation">Embedded System Validation</a>
+</div>
+<h3>関連プロジェクト</h3>
+<div class="tag-list">
+<a href="projects.html#eaedk">EAEDK</a>
+</div>
+</div>
+</details>
+</div>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">Ashutoshにメッセージ</button>
+<section id="chat-panel" class="chat-panel" aria-label="Ashutoshにメッセージ" hidden data-ready="メッセージを送信できます。返信はここに表示されます。返信時間は状況によります。" data-error="接続できません。下書きは保持されています。再試行するかメールをご利用ください。" data-sending="送信中…" data-sent="AshutoshのTelegramに届きました。">
+<div class="chat-heading">
+<h2>Ashutoshにメッセージ</h2>
+<button type="button" id="chat-close" aria-label="閉じる">×</button>
+</div>
+<p id="chat-status" role="status">ライブメッセージは利用できません。メールをご利用ください。</p>
+<p>
+<a href="mailto:ash945512@gmail.com">メールを作成</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">お名前</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">メールアドレス（任意）</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">メッセージ</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">お名前とメッセージは Telegram を通じて Ashutosh に共有されます。メールアドレスは任意です。サイト上のコピーは7日後に期限切れとなり、Telegram のコピーには別の保存方針が適用されます。機密情報は送信しないでください。</p>
+<button type="submit" id="chat-send">メッセージを送信</button>
+<button type="button" id="chat-delete">会話を削除</button>
+</form>
+<button type="button" id="chat-retry" hidden>接続を再試行</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>ハードウェアを基盤に、ソフトウェアで検証。</span>
+<a href="contact.html">お問い合わせ</a>
+</footer>
+<script src="../../js/matrix.js">
+</script>
+<script src="../../js/site.js">
+</script>
+<script src="../../js/chat-config.js">
+</script>
+<script src="../../js/chat.js">
+</script>
+<script src="../../js/skills.js">
+</script>
+</body>
+</html>

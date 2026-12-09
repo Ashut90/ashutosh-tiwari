@@ -1,198 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About — Ashutosh Tiwari</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/about.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Ashutosh Tiwari</title>
+<meta name="description" content="Embedded Software Engineer — Embedded Linux | Firmware | BSP | Device Drivers | System Validation | Automation">
+<link rel="canonical" href="https://ashut90.github.io/ashutoshtiwari.github.io/about.html">
+<meta property="og:title" content="About · Ashutosh Tiwari">
+<meta property="og:description" content="Embedded Linux | Firmware | BSP | Device Drivers | System Validation | Automation">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ashutosh Tiwari", "jobTitle": "Embedded Software Engineer", "url": "https://ashut90.github.io/ashutoshtiwari.github.io/", "sameAs": ["https://github.com/Ashut90", "https://www.linkedin.com/in/ashutosh-tiwari94/"]}</script>
+<link rel="alternate" hreflang="en" href="https://ashut90.github.io/ashutoshtiwari.github.io/about.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hant/about.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/zh-Hans/about.html">
+<link rel="alternate" hreflang="ja" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ja/about.html">
+<link rel="alternate" hreflang="ko" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/ko/about.html">
+<link rel="alternate" hreflang="de" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/de/about.html">
+<link rel="alternate" hreflang="fr" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/fr/about.html">
+<link rel="alternate" hreflang="es" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/es/about.html">
+<link rel="alternate" hreflang="hi" href="https://ashut90.github.io/ashutoshtiwari.github.io/locales/hi/about.html">
+<link rel="alternate" hreflang="x-default" href="https://ashut90.github.io/ashutoshtiwari.github.io/about.html">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/about.css">
+<link rel="stylesheet" href="css/v2.css">
 </head>
-<body>
-  <canvas id="matrix-canvas"></canvas>
-  <a href="index.html" class="back-home">home</a>
-  <span class="page-indicator">about.html [2/6]</span>
-  <span class="page-label">// SUBSYSTEM: ABOUT &#8212; ENGINEER PROFILE</span>
-
-  <div class="subpage-wrapper">
-
-    <!-- Quick boot header -->
-    <div class="about-prompt" id="about-prompt"></div>
-
-    <!-- Main layout -->
-    <div class="about-cols" id="about-cols">
-
-      <!-- ═══ LEFT COLUMN ═══ -->
-      <div class="about-left">
-
-        <!-- Who I Am -->
-        <div class="asec" id="asec-who">
-          <div class="asec-label">// WHO I AM</div>
-          <p class="about-bio">
-            Firmware developer with 4.5+ years building embedded Linux systems —
-            SoC bring-up, BSP development, and kernel driver work. Currently at
-            Elytone Electronics in Taiwan building the WiFi subsystem for an audio
-            DSP platform: BCM4373 USB WiFi bring-up, brcmfmac driver porting,
-            Yocto&nbsp;5.0 BSP, and AirPlay streaming on ADSP-SC598.
-          </p>
-          <p class="about-bio">
-            Before firmware I spent three years in test automation and SQA — Android
-            automotive, GPS systems — which gave me strong debugging instincts and
-            CI/CD habits that carry into every BSP task.
-          </p>
-          <div class="about-open">
-            <span class="open-dot"></span>
-            Open to BSP&nbsp;/&nbsp;Embedded Linux roles &mdash; Taiwan or remote
-          </div>
-        </div>
-
-        <!-- What I Build -->
-        <div class="asec" id="asec-build">
-          <div class="asec-label">// WHAT I BUILD</div>
-          <ul class="build-list">
-            <li>SoC bring-up &mdash; ADSP-SC598 / AMP140C4</li>
-            <li>Yocto&nbsp;5.0 / OpenEmbedded BSP &amp; recipe layers</li>
-            <li>Linux kernel driver porting &mdash; brcmfmac / USB WiFi</li>
-            <li>Bootloader design &middot; device tree &middot; JTAG/GDB</li>
-            <li>AirPlay &middot; SHARC-ALSA audio streaming stack</li>
-            <li>Python test automation &middot; CI/CD pipelines</li>
-          </ul>
-        </div>
-
-        <!-- Stat counters -->
-        <div class="stat-boxes" id="stat-boxes">
-          <div class="stat-box">
-            <span class="stat-num" data-target="4.5" data-decimal="1" data-suffix="+">0</span>
-            <span class="stat-lbl">Years exp.</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-num" data-target="3">0</span>
-            <span class="stat-lbl">Companies</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-num" data-target="2">0</span>
-            <span class="stat-lbl">Countries</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-num" data-target="2">0</span>
-            <span class="stat-lbl">OSS projects</span>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- ═══ RIGHT COLUMN ═══ -->
-      <div class="about-right">
-
-        <!-- Career timeline -->
-        <div class="asec" id="asec-career">
-          <div class="asec-label">// CAREER LOG</div>
-          <div class="career-tl">
-
-            <div class="tl-entry">
-              <div class="tl-dot tl-dot--active"></div>
-              <div class="tl-body">
-                <div class="tl-period">Jun&nbsp;2024 &mdash; May&nbsp;2026</div>
-                <div class="tl-co">Elytone Electronics <span class="tl-loc">New Taipei, TW</span></div>
-                <div class="tl-role">Embedded Linux Engineer</div>
-                <div class="tl-chips">
-                  <span>BCM4373</span><span>Yocto&nbsp;5.0</span><span>ADSP-SC598</span>
-                  <span>brcmfmac</span><span>AirPlay</span><span>Dolby/Auro-3D</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="tl-entry">
-              <div class="tl-dot"></div>
-              <div class="tl-body">
-                <div class="tl-period">Sep&nbsp;2021 &mdash; May&nbsp;2023</div>
-                <div class="tl-co">Truetel Taiwan <span class="tl-loc">New Taipei, TW</span></div>
-                <div class="tl-role">Test Automation Engineer</div>
-                <div class="tl-chips">
-                  <span>Python</span><span>GPS API</span><span>CI/CD</span><span>ADB</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="tl-entry">
-              <div class="tl-dot"></div>
-              <div class="tl-body">
-                <div class="tl-period">Nov&nbsp;2020 &mdash; Sep&nbsp;2021</div>
-                <div class="tl-co">CIeNET Technologies <span class="tl-loc">Beijing, CN</span></div>
-                <div class="tl-role">SQA Engineer</div>
-                <div class="tl-chips">
-                  <span>Android Automotive</span><span>ADB</span><span>Test Plans</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="tl-entry tl-entry--last">
-              <div class="tl-dot"></div>
-              <div class="tl-body">
-                <div class="tl-period">Jul&nbsp;2018 &mdash; Nov&nbsp;2020</div>
-                <div class="tl-co">Tamkang University <span class="tl-loc">New Taipei, TW</span></div>
-                <div class="tl-role">Research Assistant &mdash; M.Sc. ECE</div>
-                <div class="tl-chips">
-                  <span>CNN</span><span>Python</span><span>C++</span><span>Signal Processing</span>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <!-- Education -->
-        <div class="asec" id="asec-edu">
-          <div class="asec-label">// EDUCATION</div>
-          <div class="edu-list">
-            <div class="edu-entry">
-              <span class="edu-deg">M.Sc. Electronics &amp; Communication Engineering</span>
-              <span class="edu-school">Tamkang University &nbsp;&middot;&nbsp; New Taipei, Taiwan</span>
-              <span class="edu-year">2018 &mdash; 2020</span>
-            </div>
-            <div class="edu-entry">
-              <span class="edu-deg">B.Tech Electronics &amp; Communication Engineering</span>
-              <span class="edu-school">Vel Tech University &nbsp;&middot;&nbsp; Chennai, India</span>
-              <span class="edu-year">2014 &mdash; 2018</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- How I work -->
-        <div class="asec" id="asec-how">
-          <div class="asec-label">// HOW I WORK</div>
-          <div class="how-cards">
-            <div class="how-card">
-              <span class="how-num">01</span>
-              <span class="how-title">JTAG before printk</span>
-              <span class="how-desc">Hardware debugger first. Console floods obscure the real fault; breakpoints find it.</span>
-            </div>
-            <div class="how-card">
-              <span class="how-num">02</span>
-              <span class="how-title">Datasheet-driven</span>
-              <span class="how-desc">Hardware constraints set the rules. Every software decision traces back to the spec.</span>
-            </div>
-            <div class="how-card">
-              <span class="how-num">03</span>
-              <span class="how-title">CI on every layer</span>
-              <span class="how-desc">Yocto layer changes get tested before merge. Broken builds don't reach the team.</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-
-  <div class="prev-next">
-    <a href="index.html">&#8592; Home</a>
-    <a href="skills.html">Skills &#8594;</a>
-  </div>
-
-  <script src="js/matrix.js"></script>
-  <script src="js/about.js"></script>
+<body data-page="about" data-root="">
+<a class="skip-link" href="#main">Skip to content</a>
+<canvas id="matrix-canvas" aria-hidden="true">
+</canvas>
+<header class="v2-header">
+<a class="brand" href="index.html">
+<span class="brand-chip">AT</span>
+<span>Ashutosh Tiwari<small>Embedded Software Engineer</small>
+</span>
+</a>
+<div class="header-tools">
+<label for="language">Language</label>
+<select id="language">
+<option value="en" selected>English</option>
+<option value="zh-Hant">繁體中文</option>
+<option value="zh-Hans">简体中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="hi">हिन्दी</option>
+</select>
+<button type="button" id="motion-toggle" aria-pressed="false" data-on="Pause animations" data-off="Resume animations">Pause animations</button>
+</div>
+<a class="button header-cv" href="https://drive.google.com/file/d/1OAQTz8U2K9yv7TomwkzeROwLyrXAwVQ4/view?usp=drive_link" target="_blank" rel="noopener">View CV</a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<nav id="primary-nav" aria-label="Explore the engineering stack">
+<a href="index.html">Home</a>
+<a href="about.html" aria-current="page">About</a>
+<a href="skills.html">Skills</a>
+<a href="about.html#experience">Experience</a>
+<a href="projects.html">Projects</a>
+<a href="resume.html">Resume</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-heading">
+<p class="eyebrow">$ whoami</p>
+<h1>About</h1>
+</header>
+<div class="about-cols visible">
+<div class="about-left">
+<section class="asec visible">
+<h2>Embedded Software Engineer</h2>
+<p class="lead">My work spans board bring-up, Linux integration and test automation. The portfolio records engineering experience at Elytone Electronics, Truetel Taiwan and CIeNET, alongside research at Tamkang University.</p>
+</section>
+<section class="asec visible">
+<h2>How I work</h2>
+<p>Read the hardware constraints. Reproduce the failure. Inspect logs and signals. Make one change. Validate the result.</p>
+</section>
+<section class="asec visible">
+<h2>Education</h2>
+<p>M.Sc. Electronics &amp; Communication Engineering · Tamkang University · 2018–2020</p>
+<p>B.Tech Electronics &amp; Communication Engineering · Vel Tech University · 2014–2018</p>
+</section>
+</div>
+<section class="about-right" id="experience">
+<h2>Experience</h2>
+<div class="timeline">
+<article class="tl-entry">
+<p class="tl-date">2024-06 — 2026-05</p>
+<h3>Elytone Electronics</h3>
+<p class="accent">Software Engineer · Embedded Systems &amp; Validation</p>
+<p>USB Wi-Fi integration on ADSP-SC598, Yocto BSP, brcmfmac porting, JTAG/GDB debugging and Python validation.</p>
+</article>
+<article class="tl-entry">
+<p class="tl-date">2021-09 — 2023-05</p>
+<h3>Truetel Taiwan</h3>
+<p class="accent">Software Development Engineer · Test Automation</p>
+<p>Python validation for Android AI devices, GPS APIs over ADB and Linux CI/CD workflows.</p>
+</article>
+<article class="tl-entry">
+<p class="tl-date">2020-11 — 2021-09</p>
+<h3>CIeNET Technologies</h3>
+<p class="accent">SQA Engineer</p>
+<p>Android automotive infotainment validation, performance testing and defect analysis with ADB and Python.</p>
+</article>
+<article class="tl-entry">
+<p class="tl-date">2018-07 — 2020-11</p>
+<h3>Tamkang University</h3>
+<p class="accent">Research Assistant · Deep Learning &amp; Computer Vision</p>
+<p>CNN pattern recognition, signal processing and data pipelines using Python and C++.</p>
+</article>
+</div>
+</section>
+</div>
+</main>
+<button type="button" id="chat-launch" class="chat-launch" aria-expanded="false" aria-controls="chat-panel">Message Ashutosh</button>
+<section id="chat-panel" class="chat-panel" aria-label="Message Ashutosh" hidden data-ready="You can send a message. Replies appear here; response time may vary." data-error="Connection unavailable. Your draft is preserved. Retry or use email." data-sending="Sending…" data-sent="Delivered to Ashutosh’s Telegram.">
+<div class="chat-heading">
+<h2>Message Ashutosh</h2>
+<button type="button" id="chat-close" aria-label="Close">×</button>
+</div>
+<p id="chat-status" role="status">Live messaging is unavailable. Please use email.</p>
+<p>
+<a href="mailto:ash945512@gmail.com">Compose email</a>
+</p>
+<div id="chat-messages" role="log" aria-live="polite">
+</div>
+<form id="chat-form" hidden>
+<label for="chat-name">Name</label>
+<input type="text" id="chat-name" maxlength="80" autocomplete="name" required>
+<label for="chat-email">Email (optional)</label>
+<input type="email" id="chat-email" maxlength="254" autocomplete="email">
+<label for="chat-message">Your message</label>
+<textarea id="chat-message" rows="3" maxlength="2000" required>
+</textarea>
+<p class="chat-privacy">Your name and messages are shared with Ashutosh through Telegram. Email is optional. Website copies expire after 7 days; Telegram copies have separate retention. Do not share sensitive information.</p>
+<button type="submit" id="chat-send">Send message</button>
+<button type="button" id="chat-delete">Delete conversation</button>
+</form>
+<button type="button" id="chat-retry" hidden>Retry connection</button>
+</section>
+<footer class="v2-footer">
+<span>© Ashutosh Tiwari</span>
+<span>Built around hardware. Validated through software.</span>
+<a href="contact.html">Contact</a>
+</footer>
+<script src="js/matrix.js">
+</script>
+<script src="js/site.js">
+</script>
+<script src="js/chat-config.js">
+</script>
+<script src="js/chat.js">
+</script>
 </body>
 </html>
